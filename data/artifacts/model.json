@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "generated_at": "2026-11-24T02:14:19Z",
+  "generated_at": "2026-11-30T03:52:22Z",
   "is_demo_data": false,
   "production": {
     "model_name": "move-xgb",
@@ -17,44 +17,39 @@
       "NVDA",
       "AAPL"
     ],
-    "test_start": "2025-12-29",
-    "test_end": "2026-11-13",
-    "n_test": 660
+    "test_start": "2026-01-02",
+    "test_end": "2026-11-19",
+    "n_test": 668
   },
   "metrics": {
-    "directional_accuracy": 0.5303,
-    "precision": 0.4861,
-    "recall": 0.5216,
-    "f1": 0.5032,
+    "directional_accuracy": 0.515,
+    "precision": 0.4675,
+    "recall": 0.5232,
+    "f1": 0.4938,
     "sharpe_ratio": null,
     "max_drawdown": null,
-    "inference_latency_ms": 1.0145,
+    "inference_latency_ms": 0.8879,
     "cost_per_request_usd": null
   },
   "baselines": [
     {
       "name": "always_quiet",
-      "directional_accuracy": 0.5439
+      "directional_accuracy": 0.5479
     },
     {
       "name": "previous_move",
-      "directional_accuracy": 0.5591
+      "directional_accuracy": 0.5629
     }
   ],
   "gate": {
     "metric": "directional_accuracy",
     "threshold": 0.52,
-    "passed": true
+    "passed": false
   },
   "weekly_accuracy": [
     {
-      "week_start": "2026-08-24",
-      "accuracy": 0.2667,
-      "n": 15
-    },
-    {
       "week_start": "2026-08-31",
-      "accuracy": 0.2667,
+      "accuracy": 0.3333,
       "n": 15
     },
     {
@@ -64,12 +59,12 @@
     },
     {
       "week_start": "2026-09-14",
-      "accuracy": 0.4667,
+      "accuracy": 0.5333,
       "n": 15
     },
     {
       "week_start": "2026-09-21",
-      "accuracy": 0.6,
+      "accuracy": 0.6667,
       "n": 15
     },
     {
@@ -79,7 +74,7 @@
     },
     {
       "week_start": "2026-10-05",
-      "accuracy": 0.5333,
+      "accuracy": 0.6667,
       "n": 15
     },
     {
@@ -94,21 +89,37 @@
     },
     {
       "week_start": "2026-10-26",
-      "accuracy": 0.4,
+      "accuracy": 0.4667,
       "n": 15
     },
     {
       "week_start": "2026-11-02",
-      "accuracy": 0.6667,
+      "accuracy": 0.6,
       "n": 15
     },
     {
       "week_start": "2026-11-09",
       "accuracy": 0.6,
       "n": 15
+    },
+    {
+      "week_start": "2026-11-16",
+      "accuracy": 0.5,
+      "n": 12
     }
   ],
   "versions": [
+    {
+      "version": "18",
+      "model_name": "move-xgb",
+      "algorithm": "xgboost",
+      "trained_at": "2026-11-30T03:52:22Z",
+      "directional_accuracy": 0.515,
+      "gate_passed": false,
+      "status": "rejected",
+      "mlflow_run_id": "c5ca3295f34348e4b0c69fda86a12d5c",
+      "task": "move"
+    },
     {
       "version": "17",
       "model_name": "move-xgb",
