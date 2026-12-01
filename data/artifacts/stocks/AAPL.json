@@ -2,19 +2,15 @@
   "schema_version": "1.1",
   "symbol": "AAPL",
   "name": "Apple Inc.",
-  "generated_at": "2026-11-30T03:52:22Z",
+  "generated_at": "2026-12-01T10:22:42Z",
   "is_demo_data": false,
   "quote": {
-    "price": 358.54,
-    "change_pct": 0.83,
-    "as_of": "2026-11-27",
+    "price": 354.0,
+    "change_pct": -1.27,
+    "as_of": "2026-11-30",
     "currency": "USD"
   },
   "prices": [
-    {
-      "date": "2026-06-09",
-      "close": 290.08
-    },
     {
       "date": "2026-06-10",
       "close": 291.11
@@ -490,9 +486,24 @@
     {
       "date": "2026-11-27",
       "close": 358.54
+    },
+    {
+      "date": "2026-11-30",
+      "close": 354.0
     }
   ],
-  "forecast": null,
+  "forecast": {
+    "horizon_days": 5,
+    "move": "quiet",
+    "prob_large": 0.2756,
+    "typical_move_pct": 3.5179,
+    "confidence": 0.7243999999999999,
+    "made_at": "2026-12-01T10:22:42Z",
+    "as_of_date": "2026-11-30",
+    "target_date": "2026-12-07",
+    "model_name": "move-xgb",
+    "model_version": "17"
+  },
   "sentiment": {
     "window_days": 7,
     "sources": [
@@ -501,15 +512,15 @@
         "display_name": "Wall Street analysts",
         "score": 26,
         "label": "bullish",
-        "doc_count": 45,
-        "note": "45 analysts, Nov 2026",
+        "doc_count": 44,
+        "note": "44 analysts, Dec 2026",
         "method": "ratings",
         "previous_score": 24
       },
       {
         "source": "news",
         "display_name": "News media",
-        "score": -5,
+        "score": 0,
         "label": "neutral",
         "doc_count": 50,
         "note": "50 articles, last 7 days",
@@ -518,7 +529,7 @@
       }
     ],
     "gap": {
-      "points": 31,
+      "points": 26,
       "most_bullish": "analysts",
       "most_bearish": "news",
       "summary": "Wall Street analysts lean bullish while News media are neutral."
@@ -526,304 +537,304 @@
   },
   "headlines": [
     {
-      "id": "894213e4847a",
+      "id": "bbe57facdc70",
       "source": "analysts",
       "publisher": "Yahoo Finance",
-      "title": "Consensus: 26 buy, 13 hold, 6 sell (Nov 2026)",
+      "title": "Consensus: 26 buy, 12 hold, 6 sell (Dec 2026)",
       "url": null,
-      "published_at": "2026-11-30T03:52:22Z",
+      "published_at": "2026-12-01T10:22:42Z",
       "score": 26,
       "label": "bullish"
     },
     {
-      "id": "023a2d9a07b5",
+      "id": "c89c39b3b037",
       "source": "news",
-      "publisher": "Stocktwits",
-      "title": "SPCX, AAPL, NVDA, VZ, PLTR: Why Retail Traders Couldn\u2019t Take Their Eyes Off These Stocks Last Week",
-      "url": "https://stocktwits.com/news-articles/markets/equity/spcx-aapl-nvda-vz-pltr-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cNREUoaR9nF",
-      "published_at": "2026-11-30T01:48:02Z",
-      "score": -6,
+      "publisher": "Motley Fool",
+      "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 4 Pick.",
+      "url": "https://www.fool.com/investing/2026/12/01/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-4-pick/",
+      "published_at": "2026-12-01T10:05:02Z",
+      "score": 10,
       "label": "neutral"
     },
     {
-      "id": "e03d5802dc5c",
+      "id": "42c5a62ff4a7",
       "source": "news",
-      "publisher": "TheStreet",
-      "title": "OpenAI just fired back at Apple with a serious claim",
-      "url": "https://www.thestreet.com/investing/stocks/openai-just-fired-back-at-apple-with-a-serious-claim",
-      "published_at": "2026-11-30T01:03:00Z",
-      "score": -40,
-      "label": "bearish"
-    },
-    {
-      "id": "c842e02613b3",
-      "source": "news",
-      "publisher": "TheStreet",
-      "title": "Apple, Microsoft, and Google share their best Cyber Monday deals",
-      "url": "https://www.thestreet.com/retail/apple-microsoft-and-google-share-their-best-cyber-monday-deals",
-      "published_at": "2026-11-29T19:17:00Z",
-      "score": 73,
+      "publisher": "Reuters",
+      "title": "Analysis-US investors seek protection from market falls as tech risks multiply\u200b",
+      "url": "https://finance.yahoo.com/markets/options/articles/analysis-us-investors-seek-protection-100342777.html",
+      "published_at": "2026-12-01T10:03:42Z",
+      "score": 30,
       "label": "bullish"
     },
     {
-      "id": "3edb6f88a330",
+      "id": "2d0c6135602f",
       "source": "news",
-      "publisher": "Insider Monkey",
-      "title": "What Is Billionaire Richard Chilton Buying? His 5 Biggest Stock Holdings",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-richard-chilton-buying-5-163926089.html",
-      "published_at": "2026-11-29T16:37:51Z",
-      "score": -3,
+      "publisher": "Motley Fool",
+      "title": "Warren Buffett's Berkshire Hathaway Holds These 2 Tech Stocks. Should You Buy Them?",
+      "url": "https://www.fool.com/investing/2026/12/01/warren-buffett-berkshire-hathaway-hold-tech-stocks-should-you-buy-apple-alphabet/",
+      "published_at": "2026-12-01T09:35:02Z",
+      "score": 1,
       "label": "neutral"
     },
     {
-      "id": "80323bb8daf1",
+      "id": "625e5a6b41a4",
       "source": "news",
-      "publisher": "The Hustle",
-      "title": "The Phone Company That Started Building Cars",
-      "url": "https://thehustle.videonest.co/videos/2499230/the-phone-company-that-started-building-cars-_uzgW4yRte",
-      "published_at": "2026-11-29T15:32:49Z",
-      "score": 3,
-      "label": "neutral"
-    },
-    {
-      "id": "09a2a95d1bd4",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Apple Just Closed at a Record High. The 700 Shares a 66-Year-Old Bought 10 Years Ago Are Now Worth $1 Million and Pay Him $252 a Month. Selling It All at Once Would Cost $183,000 in Federal Tax",
-      "url": "https://247wallst.com/investing/2026/11/28/apple-just-closed-at-a-record-high-the-700-shares-a-66-year-old-bought-10-years-ago-are-now-worth-1-million-and-pay-him-252-a-month-selling-it-all-at-once-would-cost-183000-in-federal-tax/",
-      "published_at": "2026-11-29T04:23:00Z",
-      "score": 0,
-      "label": "neutral"
-    },
-    {
-      "id": "c1c9a95a4d3b",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "OpenAI Countersues Apple, Saying It Pushed Suppliers to Shun Its Jony Ive Devices. Here\u2019s What\u2019s at Stake",
-      "url": "https://www.tikr.com/blog/openai-countersues-apple-saying-it-pushed-suppliers-to-shun-its-jony-ive-devices-heres-whats-at-stake?ref=yahoofinance&tlnk=yf-261129-3284fwwp",
-      "published_at": "2026-11-29T04:12:40Z",
-      "score": -28,
-      "label": "bearish"
-    },
-    {
-      "id": "c2b3f297b0e3",
-      "source": "news",
-      "publisher": "Simply Wall St.",
-      "title": "Apple (AAPL) Faces Trade Secret And Supplier Interference Countersuit",
-      "url": "https://finance.yahoo.com/technology/ai/articles/apple-aapl-faces-trade-secret-220807321.html",
-      "published_at": "2026-11-28T22:08:07Z",
+      "publisher": "MT Newswires",
+      "title": "Market Chatter: Apple Alleges OpenAI Stole at Least 481 Trade Secrets",
+      "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-apple-alleges-openai-085936455.html",
+      "published_at": "2026-12-01T08:59:36Z",
       "score": -72,
       "label": "bearish"
     },
     {
-      "id": "72d58856fd3a",
+      "id": "a2f2f4fb2205",
       "source": "news",
-      "publisher": "TIKR",
-      "title": "Qualcomm and Nvidia Soar 20% in a Week as Chips Rebound. Qualcomm Just Set CEO Award Hurdles Up to $500",
-      "url": "https://www.tikr.com/blog/qualcomm-and-nvidia-soar-20-in-a-week-as-chips-rebound-qualcomm-just-set-ceo-award-hurdles-up-to-500?ref=yahoofinance&tlnk=yf-261128-4r98xjvr",
-      "published_at": "2026-11-28T20:38:24Z",
-      "score": 48,
+      "publisher": "Motley Fool",
+      "title": "Warren Buffett\u2019s Successor, Greg Abel, Has 37% of Berkshire Hathaway\u2019s $304 Billion Portfolio Invested in These 2 Artificial Intelligence (AI) Stocks",
+      "url": "https://www.fool.com/investing/2026/12/01/warren-buffett-s-successor-greg-abel-has-37-of-berkshire-hathaway-s-usd304-billion-portfolio-invested-in-these-2-artificial-intelligence-ai-stocks/",
+      "published_at": "2026-12-01T07:38:02Z",
+      "score": 4,
+      "label": "neutral"
+    },
+    {
+      "id": "c5c8b628dcaa",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 5 Pick.",
+      "url": "https://www.fool.com/investing/2026/11/30/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-5-pick/",
+      "published_at": "2026-12-01T02:35:02Z",
+      "score": 10,
+      "label": "neutral"
+    },
+    {
+      "id": "2946aa5a3252",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 6 Pick.",
+      "url": "https://www.fool.com/investing/2026/11/30/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-6-pick/",
+      "published_at": "2026-12-01T00:05:01Z",
+      "score": 9,
+      "label": "neutral"
+    },
+    {
+      "id": "b80cf114e9b9",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "QQQE\u2019s Equal-Weight Nasdaq Gave Up $81,210 on $300,000 Against QQQ Over Five Years",
+      "url": "https://247wallst.com/investing/etf/2026/11/30/qqqes-equal-weight-nasdaq-gave-up-81210-on-300000-against-qqq-over-five-years/",
+      "published_at": "2026-12-01T00:03:19Z",
+      "score": 88,
       "label": "bullish"
     },
     {
-      "id": "af04ba86a1ff",
+      "id": "01b3c5687ab8",
       "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "The Big Long? Michael Burry Closes Nasdaq-100 Short, Says His Portfolio Is Now Almost Entirely Long",
-      "url": "https://247wallst.com/investing/2026/11/28/the-big-long-michael-burry-closes-nasdaq-100-short-says-his-portfolio-is-now-almost-entirely-long/",
-      "published_at": "2026-11-28T15:55:02Z",
-      "score": -43,
-      "label": "bearish"
+      "publisher": "My First Million",
+      "title": "Why Moving Fast is the Secret",
+      "url": "https://myfirstmillion.videonest.co/videos/2509689/why-moving-fast-is-the-secret-aJRtLCdOT4",
+      "published_at": "2026-11-30T23:34:58Z",
+      "score": 0,
+      "label": "neutral"
     },
     {
-      "id": "5dcf7b08dd4b",
+      "id": "9919b842d3f3",
       "source": "news",
-      "publisher": "MarketBeat",
-      "title": "Apple's Biggest Advantage in the AI Agent Race Could Be Meta's Biggest Risk",
-      "url": "https://www.marketbeat.com/articles/apples-biggest-advantage-in-the-ai-agent-race-could-be-metas-biggest-risk/?utm_source=yahoofinance&utm_medium=yahoofinance",
-      "published_at": "2026-11-28T15:55:00Z",
+      "publisher": "Insider Monkey",
+      "title": "Apple Inc. (AAPL) is Officially the #12 Stock Among Hedge Funds",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-inc-aapl-officially-12-224514330.html",
+      "published_at": "2026-11-30T22:45:14Z",
       "score": 16,
       "label": "neutral"
+    },
+    {
+      "id": "1ee1e0ee5c07",
+      "source": "news",
+      "publisher": "Stocktwits",
+      "title": "Michael Burry Plans To Bet Against PANW and CRWD, While Revealing 10 Short Positions",
+      "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-plans-to-bet-against-panw-and-crwd-while-revealing-10-short-positions/cNR4AKTR98O",
+      "published_at": "2026-11-30T21:00:25Z",
+      "score": 6,
+      "label": "neutral"
+    },
+    {
+      "id": "b37ce2bcc69e",
+      "source": "news",
+      "publisher": "Simply Wall St.",
+      "title": "3 AI Stocks Retail Investors May Watch If SpaceX And Tesla Merge",
+      "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-retail-investors-200959692.html",
+      "published_at": "2026-11-30T20:09:59Z",
+      "score": 6,
+      "label": "neutral"
+    },
+    {
+      "id": "7ba467334140",
+      "source": "news",
+      "publisher": "Simply Wall St.",
+      "title": "Should Buy Rating Require Action From Coinbase (COIN) Investors?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/buy-rating-require-action-coinbase-190837327.html",
+      "published_at": "2026-11-30T19:08:37Z",
+      "score": 3,
+      "label": "neutral"
+    },
+    {
+      "id": "c25143f68fa3",
+      "source": "news",
+      "publisher": "Yahoo Finance Video",
+      "title": "Is Jensen Huang's week in Washington a clearing event?",
+      "url": "https://finance.yahoo.com/video/is-jensen-huangs-week-in-washington-a-clearing-event-185517801.html",
+      "published_at": "2026-11-30T18:55:17Z",
+      "score": -7,
+      "label": "neutral"
+    },
+    {
+      "id": "ddc8243e87bc",
+      "source": "news",
+      "publisher": "GuruFocus.com",
+      "title": "Apple Partners With CNN, BBC and AP to Upgrade Siri AI",
+      "url": "https://finance.yahoo.com/technology/ai/articles/apple-partners-cnn-bbc-ap-175623965.html",
+      "published_at": "2026-11-30T17:56:23Z",
+      "score": 88,
+      "label": "bullish"
+    },
+    {
+      "id": "0a028d233696",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "Microsoft Has Grown Its Dividend Over 650% Since 2009. These 3 Tech Stocks Keep Paying More",
+      "url": "https://247wallst.com/investing/2026/11/30/microsoft-has-grown-its-dividend-over-650-since-2009-these-3-tech-stocks-keep-paying-more/",
+      "published_at": "2026-11-30T16:47:01Z",
+      "score": 91,
+      "label": "bullish"
     },
     {
       "id": "ed05e8c02c16",
       "source": "news",
       "publisher": "Investor's Business Daily",
-      "title": "Apple, Amgen Lead 5 Dow Jones Stocks Near Buy Points",
+      "title": "Apple, Amgen Lead 5 Dow Jones Stocks Holding In Or Near Buy Zones",
       "url": "https://www.investors.com/news/apple-stock-amgen-dow-jones-stocks-buy-points-bullish-traits/?src=A00220&yptr=yahoo",
-      "published_at": "2026-11-28T13:00:43Z",
-      "score": 34,
+      "published_at": "2026-11-30T16:01:18Z",
+      "score": 43,
       "label": "bullish"
     },
     {
-      "id": "da0b10bd7da9",
+      "id": "aa88102cceec",
       "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "OpenAI Countersues Apple, Accusing It of \u201cCoercing and Threatening\u201d Suppliers",
-      "url": "https://247wallst.com/investing/2026/11/28/openai-countersues-apple-accusing-it-of-coercing-and-threatening-suppliers/",
-      "published_at": "2026-11-28T12:57:41Z",
-      "score": -87,
+      "publisher": "Investing.com",
+      "title": "Citi\u2019s Top Global Smartphone Stocks to Watch in a Downcycle",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/citi-top-global-smartphone-stocks-155351684.html",
+      "published_at": "2026-11-30T15:53:51Z",
+      "score": -85,
       "label": "bearish"
     },
     {
-      "id": "35b57fdd4789",
+      "id": "8e7be1be4e5d",
       "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Apple\u2019s COO Has Now Filed to Sell $39 Million of Stock in 3 Days",
-      "url": "https://247wallst.com/investing/2026/11/28/apples-coo-has-now-filed-to-sell-39-million-of-stock-in-3-days/",
-      "published_at": "2026-11-28T12:18:37Z",
-      "score": -6,
+      "publisher": "TIKR",
+      "title": "Micron Soars 7% as Memory Rebound Extends: KB Securities Says AI Demand Is \u201cStill Being Underestimated\u201d",
+      "url": "https://www.tikr.com/blog/micron-soars-7-as-memory-rebound-extends-kb-securities-says-ai-demand-is-still-being-underestimated?ref=yahoofinance&tlnk=yf-261130-g7v63cvw",
+      "published_at": "2026-11-30T15:22:10Z",
+      "score": -40,
+      "label": "bearish"
+    },
+    {
+      "id": "648c7692449a",
+      "source": "news",
+      "publisher": "Trefis",
+      "title": "Can Qualcomm Keep Paying More Than It Brings In?",
+      "url": "https://www.trefis.com/stock/qcom/articles/629728/can-qualcomm-keep-paying-more-than-it-brings-in/2026-11-30",
+      "published_at": "2026-11-30T15:11:00Z",
+      "score": 1,
       "label": "neutral"
     },
     {
-      "id": "4f8b29218fd1",
+      "id": "1003ef5fabab",
       "source": "news",
       "publisher": "Motley Fool",
-      "title": "Apple Is Beating the Rest of the \"Magnificent Seven\" in 2026. Can It Do It Again in 2027?",
-      "url": "https://www.fool.com/investing/2026/11/27/apple-is-beating-the-rest-of-the-magnificent-seven-in-2026-can-it-do-it-again-in-2027/",
-      "published_at": "2026-11-28T01:19:10Z",
-      "score": 15,
-      "label": "neutral"
-    },
-    {
-      "id": "a2892dd30ae3",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Vanguard's Growth ETF Has 3 Stocks Making Up More Than a Third of It. Only 1 Has Held Up in the Tech Sell-Off.",
-      "url": "https://www.fool.com/investing/2026/11/27/vanguard-s-growth-etf-has-3-stocks-making-up-more-than-a-third-of-it-only-1-has-held-up-in-the-tech-sell-off/",
-      "published_at": "2026-11-28T01:09:02Z",
+      "title": "Is Apple Stock Still a Buy After Its 32% Run?",
+      "url": "https://www.fool.com/investing/2026/11/30/is-stock-still-a-buy-after-its-run/",
+      "published_at": "2026-11-30T14:17:01Z",
       "score": 17,
       "label": "neutral"
     },
     {
-      "id": "b25e1202ac82",
-      "source": "news",
-      "publisher": "Moneywise",
-      "title": "OpenAI says a spy handed Apple secret plans for AI devices that could 'outcompete' the iPhone maker on its 'own turf'",
-      "url": "https://finance.yahoo.com/technology/ai/articles/openai-says-spy-handed-apple-010000370.html",
-      "published_at": "2026-11-28T01:00:00Z",
-      "score": -57,
-      "label": "bearish"
-    },
-    {
-      "id": "4633898b00aa",
-      "source": "news",
-      "publisher": "Investing.com",
-      "title": "2027 smartphone market outlook: Apple to outperform as shipments fall 5%",
-      "url": "https://finance.yahoo.com/technology/articles/2027-smartphone-market-outlook-apple-003322633.html",
-      "published_at": "2026-11-28T00:33:22Z",
-      "score": -96,
-      "label": "bearish"
-    },
-    {
-      "id": "e2e4661f2bb7",
-      "source": "news",
-      "publisher": "Stocktwits",
-      "title": "S&P 500, Nasdaq End Best Week In Over A Year As AI Optimism Makes Comeback \u2014 VZ, ANT, ADBE, TSLA In Focus",
-      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-best-week-in-over-a-year-as-ai-optimism-makes-comeback/cNb6EtcR9VK",
-      "published_at": "2026-11-27T21:29:46Z",
-      "score": 60,
-      "label": "bullish"
-    },
-    {
-      "id": "6f2802139a51",
-      "source": "news",
-      "publisher": "Investing.com",
-      "title": "AI Chip Stocks Swung Wildly\u2014While Warren Buffett\u2019s Apple Climbed 26%",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ai-chip-stocks-swung-wildly-204129003.html",
-      "published_at": "2026-11-27T20:41:29Z",
-      "score": 47,
-      "label": "bullish"
-    },
-    {
-      "id": "c60802be444f",
-      "source": "news",
-      "publisher": "Stocktwits",
-      "title": "OpenAI Reportedly Fires Back At Apple Over Trade Secrets And Hardware Suppliers",
-      "url": "https://stocktwits.com/news-articles/markets/equity/open-ai-reportedly-fires-back-at-apple-over-trade-secrets-and-hardware-suppliers/cNb65s2R9Vi",
-      "published_at": "2026-11-27T20:13:53Z",
-      "score": -93,
-      "label": "bearish"
-    },
-    {
-      "id": "a706be0af51d",
-      "source": "news",
-      "publisher": "GuruFocus.com",
-      "title": "Amazon, Target and Walmart Chase Holiday Toy Spending",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-target-walmart-chase-holiday-195308961.html",
-      "published_at": "2026-11-27T19:53:08Z",
-      "score": 0,
-      "label": "neutral"
-    },
-    {
-      "id": "20bd8eac8d43",
-      "source": "news",
-      "publisher": "TheStreet",
-      "title": "New $799 smart glasses challenge Apple, but with a major catch",
-      "url": "https://www.thestreet.com/technology/new-orrorin-799-smart-glasses-challenge-apple-but-dont-offer-all-features",
-      "published_at": "2026-11-27T17:17:00Z",
-      "score": 80,
-      "label": "bullish"
-    },
-    {
-      "id": "778e45b84684",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Qualcomm Is Betting Big on a $5 Billion Opportunity. Here\u2019s What It Could Mean for the Stock",
-      "url": "https://247wallst.com/investing/2026/11/27/qualcomm-is-betting-big-on-a-5-billion-opportunity-heres-what-it-could-mean-for-the-stock/",
-      "published_at": "2026-11-27T16:33:19Z",
-      "score": 3,
-      "label": "neutral"
-    },
-    {
-      "id": "cef79a3fc353",
+      "id": "18d65d4e7298",
       "source": "news",
       "publisher": "Trefis",
-      "title": "Is Walmart Stock Priced Like 1999 Again?",
-      "url": "https://www.trefis.com/stock/wmt/articles/629160/walmart-is-priced-almost-like-1999-holders-then-waited-12-years/2026-11-27",
-      "published_at": "2026-11-27T15:42:20Z",
-      "score": 3,
-      "label": "neutral"
+      "title": "What Has Apple Stopped Talking About?",
+      "url": "https://www.trefis.com/stock/aapl/articles/629737/what-has-apple-stopped-talking-about/2026-11-30",
+      "published_at": "2026-11-30T14:11:52Z",
+      "score": -26,
+      "label": "bearish"
     },
     {
-      "id": "fde9ef88c826",
+      "id": "5734ad9b2650",
       "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "SoFi\u2019s 500-Stock ETF Doesn\u2019t Weight Strictly by Size. SFY Tilts America\u2019s Biggest Companies Toward Growth",
-      "url": "https://247wallst.com/investing/etf/2026/11/27/sofis-500-stock-etf-doesnt-weight-strictly-by-size-sfy-tilts-americas-biggest-companies-toward-growth/",
-      "published_at": "2026-11-27T15:32:40Z",
-      "score": 14,
-      "label": "neutral"
+      "publisher": "TechCrunch",
+      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "url": "https://finance.yahoo.com/technology/ai/articles/next-gen-cpu-startup-nuvacore-141143202.html",
+      "published_at": "2026-11-30T14:11:43Z",
+      "score": 58,
+      "label": "bullish"
     },
     {
-      "id": "9078d553fe9f",
+      "id": "2bff66bff289",
       "source": "news",
-      "publisher": "Barrons.com",
-      "title": "Apple Stock Isn\u2019t Just an Anti-AI Haven. It\u2019s an All-Purpose Winner.",
-      "url": "https://www.barrons.com/articles/apple-stock-price-ai-winner-d9e7198e?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-11-27T15:18:00Z",
-      "score": 14,
-      "label": "neutral"
-    },
-    {
-      "id": "07fe49205012",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "The Nasdaq Needs Two Huge Days to Dodge Its Worst November Since 2008",
-      "url": "https://247wallst.com/investing/2026/11/27/the-nasdaq-needs-two-huge-days-to-dodge-its-worst-november-since-2008/",
-      "published_at": "2026-11-27T14:52:33Z",
+      "publisher": "TIKR",
+      "title": "Memory Costs Hand Apple 57% of U.S. Smartphone Shipments. That\u2019s a Problem for Qualcomm",
+      "url": "https://www.tikr.com/blog/qualcomm-stock-apple-smartphone-share-memory-costs?ref=yahoofinance&tlnk=yf-261130-wghwmw3g",
+      "published_at": "2026-11-30T14:08:31Z",
       "score": -93,
       "label": "bearish"
     },
     {
-      "id": "dbfe8732d0d0",
+      "id": "23e4e52509d2",
       "source": "news",
-      "publisher": "Yahoo Finance",
-      "title": "Apple gains smartphone share as memory crunch squeezes budget Android phones",
-      "url": "https://finance.yahoo.com/technology/article/apple-gains-smartphone-share-as-memory-crunch-squeezes-budget-android-phones-134124966.html",
-      "published_at": "2026-11-27T13:41:24Z",
-      "score": -27,
-      "label": "bearish"
+      "publisher": "Axios",
+      "title": "Ex-Apple veterans hit $2.2B valuation with backing from Arm for AI chip startup",
+      "url": "https://www.axios.com/2026/11/30/ex-apple-founders-nuvacore-funding-arm#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI",
+      "published_at": "2026-11-30T13:00:04Z",
+      "score": 85,
+      "label": "bullish"
+    },
+    {
+      "id": "a57656ed594b",
+      "source": "news",
+      "publisher": "Zacks",
+      "title": "Apple Inc. (AAPL) is Attracting Investor Attention: Here is What You Should Know",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-inc-aapl-attracting-investor-130002579.html",
+      "published_at": "2026-11-30T13:00:02Z",
+      "score": 4,
+      "label": "neutral"
+    },
+    {
+      "id": "984b2950bde1",
+      "source": "news",
+      "publisher": "Insider Monkey",
+      "title": "Apple Revenue Rose 12%, but the Stock Gained 32%. What Has to Go Right Next?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-revenue-rose-12-stock-125621047.html",
+      "published_at": "2026-11-30T12:56:21Z",
+      "score": -4,
+      "label": "neutral"
+    },
+    {
+      "id": "07874beee464",
+      "source": "news",
+      "publisher": "The Wall Street Journal",
+      "title": "Companies With Wide Moats Are the Holy Grail of Investing",
+      "url": "https://www.wsj.com/finance/stocks/companies-with-wide-moats-are-the-holy-grail-of-investing-d43ab1d3?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-11-30T11:29:00Z",
+      "score": -2,
+      "label": "neutral"
+    },
+    {
+      "id": "4297fa39cf3a",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "SK hynix Is Growing More Than 10 Times Faster Than Apple. But Which Stock Is the Better Buy for 2027?",
+      "url": "https://www.fool.com/coverage/better-buy/2026/11/30/sk-hynix-is-growing-more-than-10-times-faster-than-apple-but-which-stock-is-the-better-buy-for-2027/",
+      "published_at": "2026-11-30T10:40:02Z",
+      "score": 10,
+      "label": "neutral"
     }
   ]
 }
