@@ -2,505 +2,505 @@
   "schema_version": "1.1",
   "symbol": "NVDA",
   "name": "NVIDIA Corporation",
-  "generated_at": "2026-12-02T17:14:40Z",
+  "generated_at": "2026-12-03T21:20:04Z",
   "is_demo_data": false,
   "quote": {
-    "price": 156.67,
-    "change_pct": 2.7,
-    "as_of": "2026-12-01",
+    "price": 150.57,
+    "change_pct": -0.76,
+    "as_of": "2026-12-03",
     "currency": "USD"
   },
   "prices": [
     {
-      "date": "2026-06-11",
-      "close": 204.64
-    },
-    {
-      "date": "2026-06-12",
-      "close": 204.96
-    },
-    {
       "date": "2026-06-15",
-      "close": 212.21
+      "close": 211.87
     },
     {
       "date": "2026-06-16",
-      "close": 207.18
+      "close": 206.85
     },
     {
       "date": "2026-06-17",
-      "close": 204.42
+      "close": 204.1
     },
     {
       "date": "2026-06-18",
-      "close": 210.45
+      "close": 210.12
     },
     {
       "date": "2026-06-22",
-      "close": 208.42
+      "close": 208.08
     },
     {
       "date": "2026-06-23",
-      "close": 199.82
+      "close": 199.5
     },
     {
       "date": "2026-06-24",
-      "close": 198.78
+      "close": 198.46
     },
     {
       "date": "2026-06-25",
-      "close": 195.52
+      "close": 195.21
     },
     {
       "date": "2026-06-26",
-      "close": 192.31
+      "close": 192.01
     },
     {
       "date": "2026-06-29",
-      "close": 194.75
+      "close": 194.44
     },
     {
       "date": "2026-06-30",
-      "close": 199.87
+      "close": 199.55
     },
     {
       "date": "2026-07-01",
-      "close": 197.36
+      "close": 197.04
     },
     {
       "date": "2026-07-02",
-      "close": 194.61
+      "close": 194.3
     },
     {
       "date": "2026-07-06",
-      "close": 195.33
+      "close": 195.02
     },
     {
       "date": "2026-07-07",
-      "close": 196.71
+      "close": 196.4
     },
     {
       "date": "2026-07-08",
-      "close": 203.89
+      "close": 203.57
     },
     {
       "date": "2026-07-09",
-      "close": 202.55
+      "close": 202.23
     },
     {
       "date": "2026-07-10",
-      "close": 210.72
+      "close": 210.39
     },
     {
       "date": "2026-07-13",
-      "close": 203.3
+      "close": 202.98
     },
     {
       "date": "2026-07-14",
-      "close": 211.56
+      "close": 211.23
     },
     {
       "date": "2026-07-15",
-      "close": 212.26
+      "close": 211.92
     },
     {
       "date": "2026-07-16",
-      "close": 207.17
+      "close": 206.84
     },
     {
       "date": "2026-07-17",
-      "close": 202.58
+      "close": 202.26
     },
     {
       "date": "2026-07-20",
-      "close": 203.05
+      "close": 202.73
     },
     {
       "date": "2026-07-21",
-      "close": 207.06
+      "close": 206.73
     },
     {
       "date": "2026-07-22",
-      "close": 211.82
+      "close": 211.48
     },
     {
       "date": "2026-07-23",
-      "close": 208.53
+      "close": 208.19
     },
     {
       "date": "2026-07-24",
-      "close": 206.61
+      "close": 206.28
     },
     {
       "date": "2026-07-27",
-      "close": 196.29
+      "close": 195.98
     },
     {
       "date": "2026-07-28",
-      "close": 196.79
+      "close": 196.48
     },
     {
       "date": "2026-07-29",
-      "close": 189.8
+      "close": 189.49
     },
     {
       "date": "2026-07-30",
-      "close": 194.82
+      "close": 194.51
     },
     {
       "date": "2026-07-31",
-      "close": 200.53
+      "close": 200.21
     },
     {
       "date": "2026-08-03",
-      "close": 206.41
+      "close": 206.08
     },
     {
       "date": "2026-08-04",
-      "close": 211.7
+      "close": 211.37
     },
     {
       "date": "2026-08-05",
-      "close": 218.97
+      "close": 218.63
     },
     {
       "date": "2026-08-06",
-      "close": 218.75
+      "close": 218.4
     },
     {
       "date": "2026-08-07",
-      "close": 223.71
+      "close": 223.35
     },
     {
       "date": "2026-08-10",
-      "close": 217.31
+      "close": 216.96
     },
     {
       "date": "2026-08-11",
-      "close": 217.26
+      "close": 216.91
     },
     {
       "date": "2026-08-12",
-      "close": 223.84
+      "close": 223.48
     },
     {
       "date": "2026-08-13",
-      "close": 225.05
+      "close": 224.69
     },
     {
       "date": "2026-08-14",
-      "close": 224.91
+      "close": 224.55
     },
     {
       "date": "2026-08-17",
-      "close": 224.76
+      "close": 224.4
     },
     {
       "date": "2026-08-18",
-      "close": 219.49
+      "close": 219.14
     },
     {
       "date": "2026-08-19",
-      "close": 217.32
+      "close": 216.97
     },
     {
       "date": "2026-08-20",
-      "close": 216.61
+      "close": 216.26
     },
     {
       "date": "2026-08-21",
-      "close": 214.48
+      "close": 214.14
     },
     {
       "date": "2026-08-24",
-      "close": 208.25
+      "close": 207.91
     },
     {
       "date": "2026-08-25",
-      "close": 212.81
+      "close": 212.47
     },
     {
       "date": "2026-08-26",
-      "close": 209.43
+      "close": 209.09
     },
     {
       "date": "2026-08-27",
-      "close": 227.73
+      "close": 227.36
     },
     {
       "date": "2026-08-28",
-      "close": 217.31
+      "close": 216.96
     },
     {
       "date": "2026-08-31",
-      "close": 220.53
+      "close": 220.18
     },
     {
       "date": "2026-09-01",
-      "close": 217.2
+      "close": 216.85
     },
     {
       "date": "2026-09-02",
-      "close": 224.16
+      "close": 223.8
     },
     {
       "date": "2026-09-03",
-      "close": 228.19
+      "close": 227.83
     },
     {
       "date": "2026-09-04",
-      "close": 230.1
+      "close": 229.74
     },
     {
       "date": "2026-09-08",
-      "close": 225.48
+      "close": 225.12
     },
     {
       "date": "2026-09-09",
-      "close": 223.42
+      "close": 223.06
     },
     {
       "date": "2026-09-10",
-      "close": 218.36
+      "close": 218.01
     },
     {
       "date": "2026-09-11",
-      "close": 218.29
-    },
-    {
-      "date": "2026-09-14",
-      "close": 210.96
-    },
-    {
-      "date": "2026-09-15",
-      "close": 212.17
-    },
-    {
-      "date": "2026-09-16",
-      "close": 213.9
-    },
-    {
-      "date": "2026-09-17",
-      "close": 219.34
-    },
-    {
-      "date": "2026-09-18",
-      "close": 222.27
-    },
-    {
-      "date": "2026-09-21",
-      "close": 227.38
-    },
-    {
-      "date": "2026-09-22",
-      "close": 228.87
-    },
-    {
-      "date": "2026-09-23",
-      "close": 225.51
-    },
-    {
-      "date": "2026-09-24",
-      "close": 224.58
-    },
-    {
-      "date": "2026-09-25",
-      "close": 225.07
-    },
-    {
-      "date": "2026-09-28",
-      "close": 228.86
-    },
-    {
-      "date": "2026-09-29",
-      "close": 227.21
-    },
-    {
-      "date": "2026-09-30",
-      "close": 228.38
-    },
-    {
-      "date": "2026-10-01",
-      "close": 230.86
-    },
-    {
-      "date": "2026-10-02",
-      "close": 233.95
-    },
-    {
-      "date": "2026-10-05",
-      "close": 238.9
-    },
-    {
-      "date": "2026-10-06",
-      "close": 239.24
-    },
-    {
-      "date": "2026-10-07",
-      "close": 237.47
-    },
-    {
-      "date": "2026-10-08",
-      "close": 230.48
-    },
-    {
-      "date": "2026-10-09",
-      "close": 229.28
-    },
-    {
-      "date": "2026-10-12",
-      "close": 226.32
-    },
-    {
-      "date": "2026-10-13",
-      "close": 228.52
-    },
-    {
-      "date": "2026-10-14",
-      "close": 221.3
-    },
-    {
-      "date": "2026-10-15",
-      "close": 217.23
-    },
-    {
-      "date": "2026-10-16",
-      "close": 214.13
-    },
-    {
-      "date": "2026-10-19",
-      "close": 217.09
-    },
-    {
-      "date": "2026-10-20",
-      "close": 216.47
-    },
-    {
-      "date": "2026-10-21",
-      "close": 221.97
-    },
-    {
-      "date": "2026-10-22",
-      "close": 212.21
-    },
-    {
-      "date": "2026-10-23",
-      "close": 210.96
-    },
-    {
-      "date": "2026-10-26",
-      "close": 216.0
-    },
-    {
-      "date": "2026-10-27",
       "close": 217.94
     },
     {
+      "date": "2026-09-14",
+      "close": 210.62
+    },
+    {
+      "date": "2026-09-15",
+      "close": 211.83
+    },
+    {
+      "date": "2026-09-16",
+      "close": 213.56
+    },
+    {
+      "date": "2026-09-17",
+      "close": 218.99
+    },
+    {
+      "date": "2026-09-18",
+      "close": 221.92
+    },
+    {
+      "date": "2026-09-21",
+      "close": 227.02
+    },
+    {
+      "date": "2026-09-22",
+      "close": 228.5
+    },
+    {
+      "date": "2026-09-23",
+      "close": 225.15
+    },
+    {
+      "date": "2026-09-24",
+      "close": 224.22
+    },
+    {
+      "date": "2026-09-25",
+      "close": 224.71
+    },
+    {
+      "date": "2026-09-28",
+      "close": 228.49
+    },
+    {
+      "date": "2026-09-29",
+      "close": 226.85
+    },
+    {
+      "date": "2026-09-30",
+      "close": 228.02
+    },
+    {
+      "date": "2026-10-01",
+      "close": 230.49
+    },
+    {
+      "date": "2026-10-02",
+      "close": 233.58
+    },
+    {
+      "date": "2026-10-05",
+      "close": 238.52
+    },
+    {
+      "date": "2026-10-06",
+      "close": 238.86
+    },
+    {
+      "date": "2026-10-07",
+      "close": 237.09
+    },
+    {
+      "date": "2026-10-08",
+      "close": 230.11
+    },
+    {
+      "date": "2026-10-09",
+      "close": 228.91
+    },
+    {
+      "date": "2026-10-12",
+      "close": 225.96
+    },
+    {
+      "date": "2026-10-13",
+      "close": 228.16
+    },
+    {
+      "date": "2026-10-14",
+      "close": 220.95
+    },
+    {
+      "date": "2026-10-15",
+      "close": 216.88
+    },
+    {
+      "date": "2026-10-16",
+      "close": 213.79
+    },
+    {
+      "date": "2026-10-19",
+      "close": 216.74
+    },
+    {
+      "date": "2026-10-20",
+      "close": 216.12
+    },
+    {
+      "date": "2026-10-21",
+      "close": 221.62
+    },
+    {
+      "date": "2026-10-22",
+      "close": 211.87
+    },
+    {
+      "date": "2026-10-23",
+      "close": 210.62
+    },
+    {
+      "date": "2026-10-26",
+      "close": 215.66
+    },
+    {
+      "date": "2026-10-27",
+      "close": 217.59
+    },
+    {
       "date": "2026-10-28",
-      "close": 215.38
+      "close": 215.04
     },
     {
       "date": "2026-10-29",
-      "close": 213.66
+      "close": 213.32
     },
     {
       "date": "2026-10-30",
-      "close": 204.64
+      "close": 204.31
     },
     {
       "date": "2026-11-02",
-      "close": 202.06
+      "close": 201.74
     },
     {
       "date": "2026-11-03",
-      "close": 206.69
+      "close": 206.36
     },
     {
       "date": "2026-11-04",
-      "close": 200.13
+      "close": 199.81
     },
     {
       "date": "2026-11-05",
-      "close": 181.6
+      "close": 181.31
     },
     {
       "date": "2026-11-06",
-      "close": 186.64
+      "close": 186.34
     },
     {
       "date": "2026-11-09",
-      "close": 178.67
+      "close": 178.38
     },
     {
       "date": "2026-11-10",
-      "close": 168.89
+      "close": 168.62
     },
     {
       "date": "2026-11-11",
-      "close": 173.73
+      "close": 173.45
     },
     {
       "date": "2026-11-12",
-      "close": 166.19
+      "close": 165.92
     },
     {
       "date": "2026-11-13",
-      "close": 162.85
+      "close": 162.59
     },
     {
       "date": "2026-11-16",
-      "close": 156.14
+      "close": 155.89
     },
     {
       "date": "2026-11-17",
-      "close": 155.46
+      "close": 155.21
     },
     {
       "date": "2026-11-18",
-      "close": 150.96
+      "close": 150.72
     },
     {
       "date": "2026-11-19",
-      "close": 145.98
+      "close": 145.75
     },
     {
       "date": "2026-11-20",
-      "close": 125.53
+      "close": 125.33
     },
     {
       "date": "2026-11-23",
-      "close": 165.05
+      "close": 164.79
     },
     {
       "date": "2026-11-24",
-      "close": 155.38
+      "close": 155.13
     },
     {
       "date": "2026-11-25",
-      "close": 149.3
+      "close": 149.06
     },
     {
       "date": "2026-11-27",
-      "close": 150.49
+      "close": 150.25
     },
     {
       "date": "2026-11-30",
-      "close": 152.55
+      "close": 152.31
     },
     {
       "date": "2026-12-01",
-      "close": 156.67
+      "close": 156.42
+    },
+    {
+      "date": "2026-12-02",
+      "close": 151.72
+    },
+    {
+      "date": "2026-12-03",
+      "close": 150.57
     }
   ],
   "forecast": {
     "horizon_days": 5,
     "move": "large",
-    "prob_large": 0.9318,
-    "typical_move_pct": 3.5236,
-    "confidence": 0.9318,
-    "made_at": "2026-12-02T17:14:40Z",
-    "as_of_date": "2026-12-01",
-    "target_date": "2026-12-08",
+    "prob_large": 0.8402,
+    "typical_move_pct": 3.5242,
+    "confidence": 0.8402,
+    "made_at": "2026-12-03T21:20:04Z",
+    "as_of_date": "2026-12-03",
+    "target_date": "2026-12-10",
     "model_name": "move-xgb",
     "model_version": "17"
   },
@@ -520,321 +520,321 @@
       {
         "source": "news",
         "display_name": "News media",
-        "score": -30,
-        "label": "bearish",
-        "doc_count": 50,
-        "note": "50 articles, last 7 days",
+        "score": -11,
+        "label": "neutral",
+        "doc_count": 49,
+        "note": "49 articles, last 7 days",
         "method": "finbert",
         "previous_score": null
       }
     ],
     "gap": {
-      "points": 75,
+      "points": 56,
       "most_bullish": "analysts",
       "most_bearish": "news",
-      "summary": "Wall Street analysts lean bullish while News media lean bearish."
+      "summary": "Wall Street analysts lean bullish while News media are neutral."
     }
   },
   "headlines": [
+    {
+      "id": "a375521702d3",
+      "source": "news",
+      "publisher": "Associated Press",
+      "title": "How major US stock indexes fared Thursday 12/3/2026",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212014343.html",
+      "published_at": "2026-12-03T21:20:14Z",
+      "score": -21,
+      "label": "bearish"
+    },
     {
       "id": "d6069ea0fbc8",
       "source": "analysts",
       "publisher": "Yahoo Finance",
       "title": "Consensus: 49 buy, 12 hold, 2 sell (Dec 2026)",
       "url": null,
-      "published_at": "2026-12-02T17:14:40Z",
+      "published_at": "2026-12-03T21:20:04Z",
       "score": 45,
       "label": "bullish"
     },
     {
-      "id": "bb3ae19a99d6",
+      "id": "be1584a2debb",
       "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Chip Stocks Just Had Their Best Start to December Since 1997",
-      "url": "https://247wallst.com/investing/2026/12/02/chip-stocks-just-had-their-best-start-to-december-since-1997/",
-      "published_at": "2026-12-02T17:03:15Z",
-      "score": 15,
-      "label": "neutral"
-    },
-    {
-      "id": "4634aa424f40",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Wall Street\u2019s AI Wunderkind Lost 67% in One Month. His Latest 167-Page Manifesto Reveals He\u2019s Still Betting Big on AI.",
-      "url": "https://247wallst.com/investing/2026/12/02/wall-streets-ai-wunderkind-lost-67-in-one-month-his-latest-167-page-manifesto-reveals-hes-still-betting-big-on-ai/",
-      "published_at": "2026-12-02T16:59:51Z",
-      "score": -85,
-      "label": "bearish"
-    },
-    {
-      "id": "d07da373ee4a",
-      "source": "news",
-      "publisher": "Proactive",
-      "title": "Nvidia CEO Jensen Huang appears at GTC amid scrutiny over China chip diversions",
-      "url": "https://www.proactiveinvestors.com/companies/news/1102839/nvidia-ceo-jensen-huang-appears-at-gtc-amid-scrutiny-over-china-chip-diversions-1102839.html",
-      "published_at": "2026-12-02T16:58:00Z",
-      "score": -92,
-      "label": "bearish"
-    },
-    {
-      "id": "b9023f93e12c",
-      "source": "news",
-      "publisher": "GuruFocus.com",
-      "title": "IREN stock gets a tough reality check from Wall Street",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/iren-stock-gets-tough-reality-165742524.html",
-      "published_at": "2026-12-02T16:57:42Z",
-      "score": 65,
+      "publisher": "Yahoo Finance",
+      "title": "Nvidia says CEO Huang's testimony shows commitment to 'promote national security'",
+      "url": "https://finance.yahoo.com/technology/article/nvidia-says-ceo-huangs-testimony-shows-commitment-to-promote-national-security-211808178.html",
+      "published_at": "2026-12-03T21:18:08Z",
+      "score": 84,
       "label": "bullish"
     },
     {
-      "id": "2695a0b44989",
+      "id": "23f778608741",
       "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Intel Is Down 58% From Its 52-Week High. Is INTC Stock Destined to Double in 2027?",
-      "url": "https://247wallst.com/investing/2026/12/02/intel-is-down-58-from-its-52-week-high-is-intc-stock-destined-to-double-in-2027/",
-      "published_at": "2026-12-02T16:52:21Z",
+      "publisher": "Investing.com",
+      "title": "Analyst warns Nvidia could face 10-Q filing complications after Senate hearing",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/analyst-warns-nvidia-could-face-211532827.html",
+      "published_at": "2026-12-03T21:15:32Z",
       "score": -96,
       "label": "bearish"
     },
     {
-      "id": "2b46c275396d",
+      "id": "1d7e4169f8cb",
       "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Warren Buffett's Lesson From Holding On as Apple's Stock Price Soared",
-      "url": "https://www.fool.com/investing/2026/12/02/warren-buffett-s-lesson-from-holding-on-as-apple-s-stock-price-soared/",
-      "published_at": "2026-12-02T16:50:02Z",
-      "score": 14,
-      "label": "neutral"
-    },
-    {
-      "id": "e0e2b11accb7",
-      "source": "news",
-      "publisher": "MT Newswires",
-      "title": "Nvidia's Jensen Huang Seems Oblivious to National Security Concerns, US Lawmakers Say",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-apos-jensen-huang-seems-164124898.html",
-      "published_at": "2026-12-02T16:41:24Z",
-      "score": 2,
-      "label": "neutral"
-    },
-    {
-      "id": "bf89779adb6c",
-      "source": "news",
-      "publisher": "Investor's Business Daily",
-      "title": "Stock Market Today: Nasdaq Falls On Nvidia Probe; BAAJA Boosts Energy Stocks (Live Coverage)",
-      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-ceo-huang-okta-credo-marvell-earnings/?src=A00220&yptr=yahoo",
-      "published_at": "2026-12-02T16:41:01Z",
-      "score": -89,
+      "publisher": "Reuters",
+      "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html",
+      "published_at": "2026-12-03T21:14:10Z",
+      "score": -54,
       "label": "bearish"
     },
     {
-      "id": "682bea8bdd72",
+      "id": "54ec6d3e2552",
       "source": "news",
-      "publisher": "GuruFocus.com",
-      "title": "NVDA: December 3 Could Be a Crucial Date for Nvidia Stock Fans",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-december-3-could-crucial-164003196.html",
-      "published_at": "2026-12-02T16:40:03Z",
+      "publisher": "Investing.com",
+      "title": "Nvidia\u2019s policy overhang shifts shape after Huang\u2019s congressional testimony",
+      "url": "https://finance.yahoo.com/economy/policy/articles/nvidia-policy-overhang-shifts-shape-210821304.html",
+      "published_at": "2026-12-03T21:08:21Z",
       "score": 3,
       "label": "neutral"
     },
     {
-      "id": "81dd971a3d06",
+      "id": "79512bbf429a",
       "source": "news",
       "publisher": "Motley Fool",
-      "title": "Is XRP the Best Cryptocurrency You Can Buy Right Now?",
-      "url": "https://www.fool.com/investing/2026/12/02/is-xrp-the-best-cryptocurrency-you-can-buy-right-now/",
-      "published_at": "2026-12-02T16:35:02Z",
-      "score": 8,
+      "title": "Alphabet: Stock to Avoid or Once-in-a-Decade Buying Opportunity?",
+      "url": "https://www.fool.com/investing/2026/12/03/alphabet-stock-to-avoid-or-once-in-a-decade-buying-opportunity/",
+      "published_at": "2026-12-03T21:05:01Z",
+      "score": 0,
       "label": "neutral"
     },
     {
-      "id": "c864f38a61e0",
+      "id": "3692a36a9c08",
+      "source": "news",
+      "publisher": "International Business Times",
+      "title": "Nvidia's Huang Faced a Grilling in Congress. Stocks Were Mixed.",
+      "url": "https://www.ibtimes.com/stocks-mixed-nvidia-testimony-tesla-spacex-merger-3810499",
+      "published_at": "2026-12-03T21:04:24Z",
+      "score": -92,
+      "label": "bearish"
+    },
+    {
+      "id": "d9e79542ea72",
+      "source": "news",
+      "publisher": "The Wall Street Journal",
+      "title": "Sen. John Kennedy Lays Out Lutnick Probe Priorities, Calls for Bessent and Rubio to Testify",
+      "url": "https://www.wsj.com/livecoverage/jensen-huang-senate-hearing-12-03-2026/card/sen-john-kennedy-lays-out-lutnick-probe-priorities-calls-for-bessent-and-rubio-to-testify-p77itdpYLUkKB6qFvBPb?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-03T20:54:54Z",
+      "score": 2,
+      "label": "neutral"
+    },
+    {
+      "id": "1b4009fb755e",
+      "source": "news",
+      "publisher": "MT Newswires",
+      "title": "Sector Update: Tech Stocks Rise Late Afternoon",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-rise-afternoon-205346436.html",
+      "published_at": "2026-12-03T20:53:46Z",
+      "score": 21,
+      "label": "bullish"
+    },
+    {
+      "id": "ced80ca87e5e",
+      "source": "news",
+      "publisher": "Yahoo Finance",
+      "title": "Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony today",
+      "url": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-today-205344790.html",
+      "published_at": "2026-12-03T20:53:44Z",
+      "score": 16,
+      "label": "neutral"
+    },
+    {
+      "id": "cb4de4bca1d9",
+      "source": "news",
+      "publisher": "MT Newswires",
+      "title": "Update: US Equity Indexes Mixed Amid Huang's Senate Hearing; Bitcoin Sinks Amid Cryptography Warning",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-amid-205257406.html",
+      "published_at": "2026-12-03T20:52:57Z",
+      "score": -94,
+      "label": "bearish"
+    },
+    {
+      "id": "e661a6f239e1",
       "source": "news",
       "publisher": "Motley Fool",
-      "title": "Not Anthropic. Not SpaceX. The Real Winners of the Artificial Intelligence (AI) IPO Wave Are These 3 Stocks.",
-      "url": "https://www.fool.com/investing/2026/12/02/not-anthropic-not-spacex-the-real-winners-of-the-artificial-intelligence-ai-ipo-wave-are-these-3-stocks/",
-      "published_at": "2026-12-02T16:34:02Z",
+      "title": "MP Materials Insiders Just Spent Millions Buying the Dip. Peter Lynch Knew What That Means.",
+      "url": "https://www.fool.com/investing/2026/12/03/mp-materials-insiders-just-spent-millions-buying-the-dip-peter-lynch-knew-what-that-means/",
+      "published_at": "2026-12-03T20:41:01Z",
+      "score": 2,
+      "label": "neutral"
+    },
+    {
+      "id": "e9332f4c9ac0",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Jensen Huang Tells Senators \u201cI Don\u2019t Think I\u2019m Irreplaceable.\u201d Now They Want to Subpoena His Board",
+      "url": "https://www.tikr.com/blog/jensen-huang-tells-senators-i-dont-think-im-irreplaceable-now-they-want-to-subpoena-his-board?ref=yahoofinance&tlnk=yf-261203-g795xphv",
+      "published_at": "2026-12-03T20:40:00Z",
+      "score": -34,
+      "label": "bearish"
+    },
+    {
+      "id": "5052bf3c4d38",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Why Netskope Stock Is Rocketing Higher Today",
+      "url": "https://www.fool.com/investing/2026/12/03/why-netskope-stock-is-rocketing-higher-today/",
+      "published_at": "2026-12-03T20:39:15Z",
+      "score": 74,
+      "label": "bullish"
+    },
+    {
+      "id": "3de882c0c1e0",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Pentagon Official: \u201cMore Than 60% of Tokens\u201d in America Run on Chinese Open Models. That\u2019s Amazon\u2019s Opening",
+      "url": "https://www.tikr.com/blog/pentagon-official-more-than-60-of-tokens-in-america-run-on-chinese-open-models-thats-amazons-opening?ref=yahoofinance&tlnk=yf-261203-h48xmcxq",
+      "published_at": "2026-12-03T20:34:22Z",
       "score": 4,
       "label": "neutral"
     },
     {
-      "id": "f801c8fd5e4b",
+      "id": "a5b5eaf415b3",
       "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Why Signet Jewelers Stock Dropped Today",
-      "url": "https://www.fool.com/investing/2026/12/02/why-signet-jewelers-stock-dropped-today/",
-      "published_at": "2026-12-02T16:31:38Z",
+      "publisher": "Investor's Business Daily",
+      "title": "Stock Market Today: Dow Slips As Nasdaq Rebounds; Encryption Fears Spread To Big Banks (Live Coverage)",
+      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-bitcoin-dives-cybersecurity-nvidia-jensen-huang-senate-hearing/?src=A00220&yptr=yahoo",
+      "published_at": "2026-12-03T20:23:42Z",
       "score": -95,
       "label": "bearish"
     },
     {
-      "id": "13d3b440779e",
+      "id": "fdd5d34a5dde",
       "source": "news",
-      "publisher": "Yahoo Finance Video",
-      "title": "Why Amazon could be a bigger threat to Nvidia than AMD or Google",
-      "url": "https://finance.yahoo.com/video/why-amazon-could-bigger-threat-163000924.html",
-      "published_at": "2026-12-02T16:30:00Z",
-      "score": -19,
+      "publisher": "The Wall Street Journal",
+      "title": "Nvidia Lobbyists Asked to Preview Hearing Questions, Says Sen. Banks",
+      "url": "https://www.wsj.com/livecoverage/jensen-huang-senate-hearing-12-03-2026/card/nvidia-lobbyists-asked-to-preview-hearing-questions-says-sen-banks-lpfO6jx82rpJWCLX03Ih?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-03T20:17:43Z",
+      "score": -1,
       "label": "neutral"
     },
     {
-      "id": "80e7095cbdcc",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Warning: AI Spending Just Pushed Alphabet's Free Cash Flow Into the Red",
-      "url": "https://www.fool.com/investing/2026/12/02/warning-ai-spending-push-alphabet-free-cash-flow-into-the-red/",
-      "published_at": "2026-12-02T16:26:49Z",
-      "score": -83,
-      "label": "bearish"
-    },
-    {
-      "id": "f5c09b86b181",
+      "id": "24c0cbb27c3c",
       "source": "news",
       "publisher": "Bloomberg",
-      "title": "Nvidia Is Still a Market Risk, Academy's Tchir Says",
-      "url": "https://finance.yahoo.com/video/nvidia-still-market-risk-academys-162514026.html",
-      "published_at": "2026-12-02T16:25:14Z",
-      "score": -60,
+      "title": "Senator Warren Says Nvidia's Huang Has No Credibility",
+      "url": "https://finance.yahoo.com/video/senator-warren-says-nvidias-huang-201655843.html",
+      "published_at": "2026-12-03T20:16:55Z",
+      "score": -5,
+      "label": "neutral"
+    },
+    {
+      "id": "3277ce553b54",
+      "source": "news",
+      "publisher": "Reuters",
+      "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal",
+      "url": "https://finance.yahoo.com/news/us-senators-grill-nvidia-ceo-110157847.html",
+      "published_at": "2026-12-03T20:16:28Z",
+      "score": -94,
       "label": "bearish"
     },
     {
-      "id": "ec24e97404e9",
+      "id": "eb6364b2eea9",
       "source": "news",
       "publisher": "Motley Fool",
-      "title": "1 Spectacular Growth Stock to Buy Hand Over Fist Heading Into 2027",
-      "url": "https://www.fool.com/investing/2026/12/02/1-spectacular-growth-stock-buy-hand-over-fist-heading-2027/",
-      "published_at": "2026-12-02T16:25:01Z",
-      "score": 19,
-      "label": "neutral"
-    },
-    {
-      "id": "4e7673974fdf",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Is Nvidia a Buy at $157? Here's My Honest Take.",
-      "url": "https://www.fool.com/investing/2026/12/02/is-nvidia-a-buy-at-usd157-here-s-my-honest-take/",
-      "published_at": "2026-12-02T16:21:01Z",
-      "score": 2,
-      "label": "neutral"
-    },
-    {
-      "id": "201840cb4da3",
-      "source": "news",
-      "publisher": "CNN Business",
-      "title": "Jensen Huang makes surprise appearance at Nvidia\u2019s biggest conference",
-      "url": "https://www.cnn.com/2026/12/02/tech/jensen-huang-surprise-gtc-conference",
-      "published_at": "2026-12-02T16:20:08Z",
-      "score": 11,
-      "label": "neutral"
-    },
-    {
-      "id": "5dbb0a9d4ae3",
-      "source": "news",
-      "publisher": "Investor's Business Daily",
-      "title": "SpaceX, Nvidia Partnership Deepens With Orbit-Ready AI Platform. But What Will It Cost?",
-      "url": "https://www.investors.com/news/spacex-nvidia-partnership-kyber-galaxy-ai-chips-orbital-data-centers-starmind-costs-ark-invest/?src=A00220&yptr=yahoo",
-      "published_at": "2026-12-02T16:14:32Z",
-      "score": 25,
+      "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2028",
+      "url": "https://www.fool.com/investing/2026/12/03/prediction-nvidia-stock-will-be-worth-this-much-by-the-end-of-2028/",
+      "published_at": "2026-12-03T20:12:02Z",
+      "score": 53,
       "label": "bullish"
     },
     {
-      "id": "b3b724d7de17",
+      "id": "f9a6962d72cc",
       "source": "news",
-      "publisher": "Reuters",
-      "title": "Stocks mixed as traders weigh AI trade, Fed path",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-bounce-while-dollar-025506646.html",
-      "published_at": "2026-12-02T16:11:52Z",
-      "score": -75,
-      "label": "bearish"
+      "publisher": "24/7 Wall St.",
+      "title": "Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%",
+      "url": "https://247wallst.com/investing/2026/12/03/jim-cramer-picks-micron-over-sk-hynix-as-both-rise-5-sandisk-surges-11/",
+      "published_at": "2026-12-03T20:11:29Z",
+      "score": 89,
+      "label": "bullish"
     },
     {
-      "id": "c501b5b844c1",
+      "id": "7b0041db91c1",
       "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Why Macy's Stock Crashed Today",
-      "url": "https://www.fool.com/investing/2026/12/02/why-macy-s-stock-crashed-today/",
-      "published_at": "2026-12-02T16:11:06Z",
-      "score": -56,
-      "label": "bearish"
-    },
-    {
-      "id": "e02b510ebf1a",
-      "source": "news",
-      "publisher": "Yahoo Finance",
-      "title": "Amazon, Nvidia, and OpenAI can't stay out of each other's business: Chart",
-      "url": "https://finance.yahoo.com/technology/article/amazon-nvidia-and-openai-cant-stay-out-of-each-others-business-chart-160627907.html",
-      "published_at": "2026-12-02T16:06:27Z",
-      "score": -14,
-      "label": "neutral"
-    },
-    {
-      "id": "4cc76f79a95d",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Scott Galloway: \u201cNvidia Has Been Nationalized.\u201d Trump\u2019s Team Now Weighs a Stake, and Intel Shows What Comes Next",
-      "url": "https://www.tikr.com/blog/scott-galloway-nvidia-has-been-nationalized-trumps-team-now-weighs-a-stake-and-intel-shows-what-comes-next?ref=yahoofinance&tlnk=yf-261202-9r37qwv8",
-      "published_at": "2026-12-02T16:05:30Z",
+      "publisher": "Yahoo Finance Video",
+      "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+      "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html",
+      "published_at": "2026-12-03T20:11:23Z",
       "score": 5,
       "label": "neutral"
     },
     {
-      "id": "cd630f165563",
+      "id": "b5151b936cae",
       "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "No One Cares If Nvidia Gets Downgraded",
-      "url": "https://247wallst.com/investing/2026/12/02/no-one-cares-if-nvidia-gets-downgraded/",
-      "published_at": "2026-12-02T16:03:01Z",
-      "score": -37,
+      "publisher": "Bloomberg",
+      "title": "Sen. Coons Calls for Sec. Lutnick to Resign Over Nvidia Exports",
+      "url": "https://finance.yahoo.com/video/sen-coons-calls-sec-lutnick-200621190.html",
+      "published_at": "2026-12-03T20:06:21Z",
+      "score": -87,
       "label": "bearish"
     },
     {
-      "id": "44ec3a2eb170",
-      "source": "news",
-      "publisher": "International Business Times",
-      "title": "Nvidia CEO Jensen Huang Has Been Defended By Trump. But He's Facing Backlash From Republicans Lawmakers.",
-      "url": "https://www.ibtimes.com/jensen-huang-nvidia-congressional-interview-china-export-controls-3810402",
-      "published_at": "2026-12-02T16:02:51Z",
-      "score": -88,
-      "label": "bearish"
-    },
-    {
-      "id": "e7dffe305b96",
+      "id": "a72351ead357",
       "source": "news",
       "publisher": "Motley Fool",
-      "title": "President Trump Held Up to $58 Million of Nvidia Stock. Now He Has Floated a Government Stake.",
-      "url": "https://www.fool.com/investing/2026/12/02/president-trump-held-up-to-usd58-million-of-nvidia-stock-now-he-has-floated-a-government-stake/",
-      "published_at": "2026-12-02T16:02:02Z",
-      "score": 1,
-      "label": "neutral"
-    },
-    {
-      "id": "e5d2d850eafe",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Warren Buffett Said Games Are Won on the Playing Field, Not the Scoreboard. The S&P 500 Came Back From All 28 of Its Earlier 10% Drops Since 1974.",
-      "url": "https://www.fool.com/investing/2026/12/02/warren-buffett-said-games-are-won-on-the-playing-field-not-the-scoreboard-the-s-and-p-500-came-back-from-all-28-of-its-earlier-10-drops-since-1974/",
-      "published_at": "2026-12-02T16:00:01Z",
-      "score": -82,
-      "label": "bearish"
-    },
-    {
-      "id": "d69440ff048e",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "No One Seems To Believe Jensen Huang, Why Should They?",
-      "url": "https://247wallst.com/investing/2026/12/02/no-one-seems-to-believe-jensen-huang-why-should-they/",
-      "published_at": "2026-12-02T15:56:26Z",
-      "score": -14,
-      "label": "neutral"
-    },
-    {
-      "id": "48a23da78acb",
-      "source": "news",
-      "publisher": "Yahoo Finance",
-      "title": "Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says",
-      "url": "https://finance.yahoo.com/technology/article/tesla-discusses-having-intel-make-its-ai-chips-if-spacex-venture-falls-behind-report-says-155338615.html",
-      "published_at": "2026-12-02T15:53:38Z",
+      "title": "Got $1,000? Here's How Many Big Macs You Can Buy With McDonald's Dividend Each Year.",
+      "url": "https://www.fool.com/investing/2026/12/03/got-usd1-000-here-s-how-many-big-macs-you-can-buy-with-mcdonald-s-dividend-each-year/",
+      "published_at": "2026-12-03T20:05:02Z",
       "score": 2,
       "label": "neutral"
+    },
+    {
+      "id": "040a862a2353",
+      "source": "news",
+      "publisher": "Bloomberg",
+      "title": "Congress Won't Relent on Nvidia Scrutiny Warns Sen. Todd Young",
+      "url": "https://finance.yahoo.com/video/congress-wont-relent-nvidia-scrutiny-200313613.html",
+      "published_at": "2026-12-03T20:03:13Z",
+      "score": 23,
+      "label": "bullish"
+    },
+    {
+      "id": "2f3b3d5f42c4",
+      "source": "news",
+      "publisher": "Reuters",
+      "title": "Dollar climbs on Fed rate hike expectations, safe-haven boost",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-climbs-traders-bet-us-004000981.html",
+      "published_at": "2026-12-03T20:03:09Z",
+      "score": 81,
+      "label": "bullish"
+    },
+    {
+      "id": "bf9d6696b388",
+      "source": "news",
+      "publisher": "TechCrunch",
+      "title": "The most important indicator in AI hasn\u2019t turned red yet",
+      "url": "https://finance.yahoo.com/technology/ai/articles/most-important-indicator-ai-hasn-195955388.html",
+      "published_at": "2026-12-03T19:59:55Z",
+      "score": 5,
+      "label": "neutral"
+    },
+    {
+      "id": "31ffa05fcdbb",
+      "source": "news",
+      "publisher": "The Wall Street Journal",
+      "title": "Nvidia\u2019s Accounting Under the Microscope",
+      "url": "https://www.wsj.com/livecoverage/jensen-huang-senate-hearing-12-03-2026/card/nvidia-s-accounting-under-the-microscope-nn2eWiKi32f9SD86X8fX?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-03T19:53:14Z",
+      "score": 2,
+      "label": "neutral"
+    },
+    {
+      "id": "db613155974e",
+      "source": "news",
+      "publisher": "TechCrunch",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain \u2018leakages\u2019 for chip smuggling",
+      "url": "https://finance.yahoo.com/technology/articles/nvidia-ceo-jensen-huang-blamed-195211952.html",
+      "published_at": "2026-12-03T19:52:11Z",
+      "score": -90,
+      "label": "bearish"
     }
   ]
 }

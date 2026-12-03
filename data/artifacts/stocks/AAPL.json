@@ -2,23 +2,15 @@
   "schema_version": "1.1",
   "symbol": "AAPL",
   "name": "Apple Inc.",
-  "generated_at": "2026-12-02T17:14:40Z",
+  "generated_at": "2026-12-03T21:20:04Z",
   "is_demo_data": false,
   "quote": {
-    "price": 351.19,
-    "change_pct": -0.79,
-    "as_of": "2026-12-01",
+    "price": 346.85,
+    "change_pct": -1.17,
+    "as_of": "2026-12-03",
     "currency": "USD"
   },
   "prices": [
-    {
-      "date": "2026-06-11",
-      "close": 295.15
-    },
-    {
-      "date": "2026-06-12",
-      "close": 290.66
-    },
     {
       "date": "2026-06-15",
       "close": 295.94
@@ -490,17 +482,25 @@
     {
       "date": "2026-12-01",
       "close": 351.19
+    },
+    {
+      "date": "2026-12-02",
+      "close": 350.95
+    },
+    {
+      "date": "2026-12-03",
+      "close": 346.85
     }
   ],
   "forecast": {
     "horizon_days": 5,
     "move": "quiet",
-    "prob_large": 0.2468,
-    "typical_move_pct": 3.5236,
-    "confidence": 0.7532,
-    "made_at": "2026-12-02T17:14:40Z",
-    "as_of_date": "2026-12-01",
-    "target_date": "2026-12-08",
+    "prob_large": 0.371,
+    "typical_move_pct": 3.5242,
+    "confidence": 0.629,
+    "made_at": "2026-12-03T21:20:04Z",
+    "as_of_date": "2026-12-03",
+    "target_date": "2026-12-10",
     "model_name": "move-xgb",
     "model_version": "17"
   },
@@ -515,12 +515,12 @@
         "doc_count": 44,
         "note": "44 analysts, Dec 2026",
         "method": "ratings",
-        "previous_score": 24
+        "previous_score": 26
       },
       {
         "source": "news",
         "display_name": "News media",
-        "score": 0,
+        "score": -16,
         "label": "neutral",
         "doc_count": 50,
         "note": "50 articles, last 7 days",
@@ -529,7 +529,7 @@
       }
     ],
     "gap": {
-      "points": 26,
+      "points": 42,
       "most_bullish": "analysts",
       "most_bearish": "news",
       "summary": "Wall Street analysts lean bullish while News media are neutral."
@@ -542,298 +542,298 @@
       "publisher": "Yahoo Finance",
       "title": "Consensus: 26 buy, 12 hold, 6 sell (Dec 2026)",
       "url": null,
-      "published_at": "2026-12-02T17:14:40Z",
+      "published_at": "2026-12-03T21:20:04Z",
       "score": 26,
       "label": "bullish"
     },
     {
-      "id": "eb02d4ad84f2",
-      "source": "news",
-      "publisher": "Yahoo Finance Video",
-      "title": "Warren Buffett's greatest lesson for bitcoin holders",
-      "url": "https://finance.yahoo.com/video/warren-buffetts-greatest-lesson-bitcoin-170000005.html",
-      "published_at": "2026-12-02T17:00:00Z",
-      "score": 4,
-      "label": "neutral"
-    },
-    {
-      "id": "2b46c275396d",
+      "id": "8f00132e4e0e",
       "source": "news",
       "publisher": "Motley Fool",
-      "title": "Warren Buffett's Lesson From Holding On as Apple's Stock Price Soared",
-      "url": "https://www.fool.com/investing/2026/12/02/warren-buffett-s-lesson-from-holding-on-as-apple-s-stock-price-soared/",
-      "published_at": "2026-12-02T16:50:02Z",
-      "score": 14,
+      "title": "What Will Greg Abel Do With Berkshire Hathaway's $377.4 Billion Cash Pile After Warren Buffett?",
+      "url": "https://www.fool.com/investing/2026/12/03/what-will-greg-abel-do-with-berkshire-hathaway-s-usd377-4-billion-cash-pile-after-warren-buffett/",
+      "published_at": "2026-12-03T20:35:01Z",
+      "score": -6,
       "label": "neutral"
     },
     {
-      "id": "f63dde9b819d",
+      "id": "9f367cd74d24",
       "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "T. Rowe Price Runs a Dividend Growth ETF, and It\u2019s Going Head to Head With VIG",
-      "url": "https://247wallst.com/investing/etf/2026/12/02/t-rowe-price-runs-a-dividend-growth-etf-and-its-going-head-to-head-with-vig/",
-      "published_at": "2026-12-02T16:28:03Z",
-      "score": 20,
-      "label": "bullish"
-    },
-    {
-      "id": "4211f7527e39",
-      "source": "news",
-      "publisher": "GuruFocus.com",
-      "title": "Apple Wins Crucial Round in Long-Running Legal Battle",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-wins-crucial-round-long-160109042.html",
-      "published_at": "2026-12-02T16:01:09Z",
-      "score": 58,
-      "label": "bullish"
-    },
-    {
-      "id": "511b36b5c51e",
-      "source": "news",
-      "publisher": "Trefis",
-      "title": "What Would It Take For Qualcomm Stock To Move Higher?",
-      "url": "https://www.trefis.com/stock/qcom/articles/630521/what-would-it-take-for-qualcomm-stock-to-move-higher-2/2026-12-02",
-      "published_at": "2026-12-02T15:56:50Z",
-      "score": 5,
-      "label": "neutral"
-    },
-    {
-      "id": "5e5dba4e164c",
-      "source": "news",
-      "publisher": "Trefis",
-      "title": "What Is The One Risk Every Apple Investor Should Know?",
-      "url": "https://www.trefis.com/stock/aapl/articles/630520/what-is-the-one-risk-every-apple-investor-should-know/2026-12-02",
-      "published_at": "2026-12-02T15:54:45Z",
-      "score": -2,
-      "label": "neutral"
-    },
-    {
-      "id": "f70c150dbb53",
-      "source": "news",
-      "publisher": "Yahoo Finance Video",
-      "title": "What Warren Buffett knew that Jensen Huang still doesn't",
-      "url": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html",
-      "published_at": "2026-12-02T15:48:19Z",
-      "score": 3,
-      "label": "neutral"
-    },
-    {
-      "id": "685599a04ba2",
-      "source": "news",
-      "publisher": "Yahoo Finance Video",
-      "title": "Warren Buffett dies at 96: What the greatest investor taught us",
-      "url": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html",
-      "published_at": "2026-12-02T15:30:56Z",
-      "score": 3,
-      "label": "neutral"
-    },
-    {
-      "id": "61e977b2c73f",
-      "source": "news",
-      "publisher": "Zacks",
-      "title": "Why Is Apple (AAPL) Up 5.8% Since Last Earnings Report?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-apple-aapl-5-8-153004084.html",
-      "published_at": "2026-12-02T15:30:04Z",
-      "score": 64,
-      "label": "bullish"
-    },
-    {
-      "id": "adcc8969845b",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "His Brokerage Will Sell His Oldest Apple Shares First Unless He Changes One Setting. On a $50,000 Sale, That Setting Is the Difference Between a $41,000 Taxable Gain and a $6,000 One",
-      "url": "https://247wallst.com/personal-finance/2026/12/02/his-brokerage-will-sell-his-oldest-apple-shares-first-unless-he-changes-one-setting-on-a-50000-sale-that-setting-is-the-difference-between-a-41000-taxable-gain-and-a-6000-one/",
-      "published_at": "2026-12-02T15:03:30Z",
-      "score": -4,
-      "label": "neutral"
-    },
-    {
-      "id": "8c53630e3c94",
-      "source": "news",
-      "publisher": "Digital Trends",
-      "title": "OpenAI accuses Apple of sabotaging its hardware plans by flexing its supply chain muscle",
-      "url": "https://www.digitaltrends.com/home-theater/openai-apple-supply-chain-dispute/",
-      "published_at": "2026-12-02T15:02:13Z",
-      "score": -94,
-      "label": "bearish"
-    },
-    {
-      "id": "abe82df9b219",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "What $1,000 in Bitcoin Since Buffett\u2019s Rat Poison Remark Is Worth Now",
-      "url": "https://247wallst.com/investing/cryptocurrency/2026/12/02/what-1000-in-bitcoin-since-buffetts-rat-poison-remark-is-worth-now/",
-      "published_at": "2026-12-02T14:33:44Z",
-      "score": 0,
-      "label": "neutral"
-    },
-    {
-      "id": "2f67ba15390f",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Michael Burry Takes a Bearish Position on Apple, One of the Market\u2019s \u201cGenerals.\u201d Here\u2019s What Its Buyback Shows",
-      "url": "https://www.tikr.com/blog/michael-burry-bets-against-apple-one-of-the-markets-generals-heres-what-its-buyback-shows?ref=yahoofinance&tlnk=yf-261202-h35vpvjr",
-      "published_at": "2026-12-02T14:09:09Z",
+      "publisher": "Benzinga",
+      "title": "Dave Ramsey Knows People Who Sold Their Companies to Warren Buffett. Here's What Buffett Did Next",
+      "url": "https://finance.yahoo.com/small-business/articles/dave-ramsey-knows-people-sold-195013565.html",
+      "published_at": "2026-12-03T19:50:13Z",
       "score": 1,
       "label": "neutral"
     },
     {
-      "id": "cdef12dca51a",
+      "id": "aaead75f71b8",
       "source": "news",
-      "publisher": "Stocktwits",
-      "title": "Apple Wins UK Supreme Court Appeal Over $502M Patent Fee, Fresh Royalty Review Ordered",
-      "url": "https://stocktwits.com/news-articles/markets/equity/apple-wins-uk-supreme-court-appeal-over-502-m-patent-fee-fresh-royalty-review-ordered/cN5Tko4R9pl",
-      "published_at": "2026-12-02T13:59:23Z",
-      "score": -76,
+      "publisher": "Moby",
+      "title": "Cloudflare CEO\u2019s Ominous Cryptography Tweet Nukes Bitcoin",
+      "url": "https://app.moby.co/home/news/news-cloudflare-ceos-ominous-cryptography-tweet-nukes-bitcoin?utm_source=yahoo_finance&utm_medium=rss",
+      "published_at": "2026-12-03T19:34:47Z",
+      "score": -19,
+      "label": "neutral"
+    },
+    {
+      "id": "7023fb690ea9",
+      "source": "news",
+      "publisher": "Benzinga",
+      "title": "Mark Cuban Once Picked Up Warren Buffett\u2019s Dairy Queen Tab: \u2018Nothing Was Better Than Eating Ice Cream and Talking About Everything\u2019",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/mark-cuban-once-picked-warren-193005843.html",
+      "published_at": "2026-12-03T19:30:05Z",
+      "score": 1,
+      "label": "neutral"
+    },
+    {
+      "id": "a4835bd4da4c",
+      "source": "news",
+      "publisher": "TheStreet",
+      "title": "Crypto billionaire presses Cloudflare CEO over mysterious government briefing",
+      "url": "https://www.thestreet.com/crypto/markets/crypto-billionaire-presses-cloudflare-ceo-over-mysterious-government-briefing",
+      "published_at": "2026-12-03T19:10:00Z",
+      "score": -63,
       "label": "bearish"
     },
     {
-      "id": "6903306f538c",
+      "id": "083a935d0ab5",
       "source": "news",
-      "publisher": "Yahoo Finance Video",
-      "title": "Wall Street remembers Warren Buffett, whose influence went beyond investing",
-      "url": "https://finance.yahoo.com/video/wall-street-remembers-warren-buffett-whose-influence-went-beyond-investing-135658042.html",
-      "published_at": "2026-12-02T13:56:58Z",
-      "score": 7,
-      "label": "neutral"
-    },
-    {
-      "id": "02e3c404027b",
-      "source": "news",
-      "publisher": "The Telegraph",
-      "title": "The deals that shaped Warren Buffett\u2019s legacy",
-      "url": "https://uk.finance.yahoo.com/news/deals-shaped-warren-buffett-legacy-132541985.html",
-      "published_at": "2026-12-02T13:25:41Z",
-      "score": -1,
-      "label": "neutral"
-    },
-    {
-      "id": "4bdfce5d9337",
-      "source": "news",
-      "publisher": "The Telegraph",
-      "title": "The deals that shaped Warren Buffett\u2019s legacy",
-      "url": "https://www.telegraph.co.uk/business/2026/12/02/the-deals-that-shaped-warren-buffetts-legacy/",
-      "published_at": "2026-12-02T13:25:41Z",
-      "score": -1,
-      "label": "neutral"
-    },
-    {
-      "id": "1f76920f067b",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "JEPQ Pays Like a Dividend Fund. Here\u2019s What You Actually Own.",
-      "url": "https://247wallst.com/investing/etf/2026/12/02/jepq-pays-like-a-dividend-fund-heres-what-you-actually-own/",
-      "published_at": "2026-12-02T13:06:11Z",
+      "publisher": "Yahoo Finance",
+      "title": "Meta considers smartphone and 'constellation' of other AI devices",
+      "url": "https://finance.yahoo.com/technology/article/meta-considers-smartphone-and-constellation-of-other-ai-devices-185735414.html",
+      "published_at": "2026-12-03T18:57:35Z",
       "score": 2,
       "label": "neutral"
     },
     {
-      "id": "fefeb90eaa6e",
+      "id": "ded93e400e7b",
       "source": "news",
-      "publisher": "GuruFocus.com",
-      "title": "Berkshire Hathaway Draws Global Tributes Following Warren Buffett's Death",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-draws-global-tributes-130434347.html",
-      "published_at": "2026-12-02T13:04:34Z",
-      "score": 9,
-      "label": "neutral"
+      "publisher": "CoinDesk",
+      "title": "Quantum warning sends Bitcoin to $52K",
+      "url": "http://videos.coindesk.com/previews/MZP1ak46",
+      "published_at": "2026-12-03T18:34:46Z",
+      "score": -64,
+      "label": "bearish"
     },
     {
-      "id": "951d4b54bbf7",
-      "source": "news",
-      "publisher": "Benzinga",
-      "title": "Michael Burry Shorts Apple, Costco, JPMorgan and 7 Other 'Safe' Stocks He Calls the 'Generals'",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-shorts-apple-costco-130011267.html",
-      "published_at": "2026-12-02T13:00:11Z",
-      "score": 6,
-      "label": "neutral"
-    },
-    {
-      "id": "86c8a87f225d",
-      "source": "news",
-      "publisher": "Zacks",
-      "title": "Invest Like Warren Buffett With These Stocks & ETFs",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/invest-warren-buffett-stocks-etfs-130000650.html",
-      "published_at": "2026-12-02T13:00:00Z",
-      "score": 3,
-      "label": "neutral"
-    },
-    {
-      "id": "dae3f331d01c",
+      "id": "75e92e019a81",
       "source": "news",
       "publisher": "Barrons.com",
-      "title": "The Stock Market\u2019s Fitting Tribute to Warren Buffett",
-      "url": "https://www.barrons.com/articles/stock-market-things-to-know-today-496b55f3?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-02T12:47:00Z",
-      "score": 15,
-      "label": "neutral"
-    },
-    {
-      "id": "c11791690c20",
-      "source": "news",
-      "publisher": "MT Newswires",
-      "title": "Stock Futures Mostly Lower as Wall Street Reflects on Warren Buffett's Legacy",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-mostly-lower-wall-124420934.html",
-      "published_at": "2026-12-02T12:44:20Z",
-      "score": -91,
+      "title": "Wall Street Adds Crypto Risks to Fed and Tech Angst. The December Rally Is at Risk.",
+      "url": "https://www.barrons.com/articles/stock-market-december-rally-bitcoin-nvidia-fed-7b116dd7?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-03T18:01:00Z",
+      "score": -89,
       "label": "bearish"
     },
     {
-      "id": "e58611b6ba74",
+      "id": "ba6006d64bff",
       "source": "news",
       "publisher": "GuruFocus.com",
-      "title": "Apple scores major victory in $502 million legal battle",
-      "url": "https://finance.yahoo.com/technology/articles/apple-scores-major-victory-502-123745355.html",
-      "published_at": "2026-12-02T12:37:45Z",
-      "score": 85,
+      "title": "Apple's HomeView Could Lift Shrinking Wearables, Evercore Says",
+      "url": "https://finance.yahoo.com/technology/articles/apples-homeview-could-lift-shrinking-175934782.html",
+      "published_at": "2026-12-03T17:59:34Z",
+      "score": 91,
       "label": "bullish"
     },
     {
-      "id": "0f055f052547",
+      "id": "0cc5939ca9e1",
       "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Tech Stocks Have Staged a Big Comeback. Here\u2019s What December Has Historically Delivered.",
-      "url": "https://247wallst.com/investing/2026/12/02/tech-stocks-have-staged-a-big-comeback-heres-what-december-has-historically-delivered/",
-      "published_at": "2026-12-02T12:34:28Z",
-      "score": 14,
+      "publisher": "Barrons.com",
+      "title": "Why SpaceX Stockholders Won\u2019t Like a Tesla Merger",
+      "url": "https://www.barrons.com/articles/spacex-stock-price-tesla-merger-f1bf8868?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-03T17:59:00Z",
+      "score": -2,
       "label": "neutral"
     },
     {
-      "id": "ca2b462ce101",
+      "id": "0bd8eef55a8c",
       "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Ranking the \"Magnificent Seven\" From Most to Least Attractive, Based on Future Cash Flow",
-      "url": "https://www.fool.com/investing/2026/12/02/ranking-the-magnificent-seven-from-most-to-least-attractive-based-on-future-cash-flow/",
-      "published_at": "2026-12-02T12:26:02Z",
-      "score": 88,
+      "publisher": "Stocktwits",
+      "title": "ANT Stock Surges Over 9% To Fresh Record High, Up 47% From IPO Price",
+      "url": "https://stocktwits.com/news-articles/markets/equity/ant-stock-surges-over-9-to-fresh-record-high-up-47-from-ipo-price/cN55xbZR9AS",
+      "published_at": "2026-12-03T17:51:30Z",
+      "score": 93,
       "label": "bullish"
     },
     {
-      "id": "93eb91cb9aa2",
+      "id": "896e6cc27217",
       "source": "news",
-      "publisher": "Moneywise",
-      "title": "Michael Burry calls shorting 'a nasty habit' like gambling and cigarettes \u2014 and opens shorts on Apple and 'safe' stocks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-calls-shorting-nasty-114500164.html",
-      "published_at": "2026-12-02T11:45:00Z",
-      "score": -59,
-      "label": "bearish"
+      "publisher": "Motley Fool",
+      "title": "Apple Is Now the Only $5 Trillion Company. But Is It a Buy?",
+      "url": "https://www.fool.com/investing/2026/12/03/apple-is-now-the-only-5-trillion-company-but-is-it-a-buy/",
+      "published_at": "2026-12-03T17:35:03Z",
+      "score": 5,
+      "label": "neutral"
     },
     {
-      "id": "1f8c6ddf0ebf",
+      "id": "9f45ca1b1cdb",
       "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Warren Buffett Expected Berkshire to Rise After His Death. History Shows What Usually Happens When a Legend Leaves.",
-      "url": "https://247wallst.com/investing/2026/12/02/warren-buffett-expected-berkshire-to-rise-after-his-death-history-shows-what-usually-happens-when-a-legend-leaves/",
-      "published_at": "2026-12-02T11:27:33Z",
+      "publisher": "Motley Fool",
+      "title": "Will Greg Abel Keep Berkshire Hathaway\u2019s Stakes in Apple, American Express, Coca-Cola, and Alphabet After Warren Buffett?",
+      "url": "https://www.fool.com/investing/2026/12/03/will-greg-abel-keep-berkshire-hathaway-s-stakes-in-apple-american-express-coca-cola-and-alphabet-after-warren-buffett/",
+      "published_at": "2026-12-03T17:35:02Z",
+      "score": 0,
+      "label": "neutral"
+    },
+    {
+      "id": "38b299b1eeea",
+      "source": "news",
+      "publisher": "Simply Wall St.",
+      "title": "3 Funds With Software Exposure As Post Quantum Encryption Looms",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/3-funds-software-exposure-post-171057868.html",
+      "published_at": "2026-12-03T17:10:57Z",
       "score": -3,
       "label": "neutral"
     },
     {
-      "id": "0f67b5f75623",
+      "id": "415f89dbd137",
+      "source": "news",
+      "publisher": "GuruFocus.com",
+      "title": "Why Anthropic Stock is Climbing Today",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-anthropic-stock-climbing-today-165459870.html",
+      "published_at": "2026-12-03T16:54:59Z",
+      "score": 27,
+      "label": "bullish"
+    },
+    {
+      "id": "fe8a396ae531",
       "source": "news",
       "publisher": "MT Newswires",
-      "title": "Apple Wins Appeal Against $502 Million Patent Fee in Optis Dispute",
-      "url": "https://finance.yahoo.com/technology/articles/apple-wins-appeal-against-502-110336843.html",
-      "published_at": "2026-12-02T11:03:36Z",
-      "score": -64,
+      "title": "Top Midday Stories: Major Tech Firms Back US Push for Post-Quantum Cybersecurity; Meta Faces EU Scrutiny Over Failure to Address Scam Ads",
+      "url": "https://finance.yahoo.com/technology/articles/top-midday-stories-major-tech-165453238.html",
+      "published_at": "2026-12-03T16:54:53Z",
+      "score": -71,
+      "label": "bearish"
+    },
+    {
+      "id": "2229cd6c68f9",
+      "source": "news",
+      "publisher": "The Guardian",
+      "title": "Bitcoin dips to lowest level in two years after encryption warnings stoke fear",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-dips-lowest-level-two-165227174.html",
+      "published_at": "2026-12-03T16:52:27Z",
+      "score": -94,
+      "label": "bearish"
+    },
+    {
+      "id": "52c37ebeb338",
+      "source": "news",
+      "publisher": "Fortune",
+      "title": "Bitcoin tumbles to $51,000 after Anthropic and tech giants back NSA call to prepare for quantum computing",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-tumbles-51-000-anthropic-164652811.html",
+      "published_at": "2026-12-03T16:46:52Z",
+      "score": -92,
+      "label": "bearish"
+    },
+    {
+      "id": "1265e5b97b36",
+      "source": "news",
+      "publisher": "Yahoo Finance Video",
+      "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
+      "url": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
+      "published_at": "2026-12-03T16:33:17Z",
+      "score": -92,
+      "label": "bearish"
+    },
+    {
+      "id": "d02697d2c919",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "Michael Burry Is Betting Against Warren Buffett\u2019s Favorite Stocks. It\u2019s No Longer Just the AI Bubble He\u2019s Targeting.",
+      "url": "https://247wallst.com/investing/2026/12/03/michael-burry-is-betting-against-warren-buffetts-favorite-stocks-its-no-longer-just-the-ai-bubble-hes-targeting/",
+      "published_at": "2026-12-03T16:32:18Z",
+      "score": 3,
+      "label": "neutral"
+    },
+    {
+      "id": "e5b7d1e6d9ae",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "Apple Is Facing Another \u2018Crackgate.\u2019 Is Its $5 Trillion Valuation Beginning to Crack, Too?",
+      "url": "https://247wallst.com/investing/2026/12/03/apple-is-facing-another-crackgate-is-its-5-trillion-valuation-beginning-to-crack-too/",
+      "published_at": "2026-12-03T16:15:23Z",
+      "score": -94,
+      "label": "bearish"
+    },
+    {
+      "id": "f2f295275aaa",
+      "source": "news",
+      "publisher": "Investing.com",
+      "title": "Meta considers smartphone-like device as Muse AI reshapes hardware strategy",
+      "url": "https://finance.yahoo.com/technology/ai/articles/meta-considers-smartphone-device-muse-161511167.html",
+      "published_at": "2026-12-03T16:15:11Z",
+      "score": 10,
+      "label": "neutral"
+    },
+    {
+      "id": "185a16951bf6",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "Jim Cramer Just Weighed In on Warren Buffett\u2019s 5 Biggest Stock Bets. He Likes This One Better Than All of Them.",
+      "url": "https://247wallst.com/investing/2026/12/03/jim-cramer-just-weighed-in-on-warren-buffetts-5-biggest-stock-bets-he-likes-this-one-better-than-all-of-them/",
+      "published_at": "2026-12-03T16:09:20Z",
+      "score": 9,
+      "label": "neutral"
+    },
+    {
+      "id": "0029185f1eda",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "Prediction: Alphabet Stock Could Deliver 30% Gains Over the Next 12 Months",
+      "url": "https://247wallst.com/investing/2026/12/03/prediction-alphabet-stock-could-deliver-30-gains-over-the-next-12-months/",
+      "published_at": "2026-12-03T16:03:30Z",
+      "score": 93,
+      "label": "bullish"
+    },
+    {
+      "id": "ca946b13ce9d",
+      "source": "news",
+      "publisher": "Bloomberg",
+      "title": "Quantum Concerns Rattle Crypto, Prompt Call to Overhaul\u00a0Encryption",
+      "url": "https://finance.yahoo.com/video/quantum-concerns-rattle-crypto-prompt-155848249.html",
+      "published_at": "2026-12-03T15:58:48Z",
+      "score": -40,
+      "label": "bearish"
+    },
+    {
+      "id": "96edcfd83045",
+      "source": "news",
+      "publisher": "GuruFocus.com",
+      "title": "Apple Faces Costly Problem With Its Most Expensive iPhone",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-faces-costly-problem-most-155230079.html",
+      "published_at": "2026-12-03T15:52:30Z",
+      "score": -95,
+      "label": "bearish"
+    },
+    {
+      "id": "41849d986f34",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Target and Uber Both Have Bull Cases. Here's Which Stock I Prefer.",
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/03/target-and-uber-both-have-bull-cases-here-s-which-stock-i-prefer/",
+      "published_at": "2026-12-03T15:49:09Z",
+      "score": 0,
+      "label": "neutral"
+    },
+    {
+      "id": "24a691c96fb0",
+      "source": "news",
+      "publisher": "Yahoo Finance Video",
+      "title": "Cybersecurity stocks pop on new encryption warnings",
+      "url": "https://finance.yahoo.com/video/cybersecurity-stocks-pop-on-new-encryption-warnings-154851297.html",
+      "published_at": "2026-12-03T15:48:51Z",
+      "score": 0,
+      "label": "neutral"
+    },
+    {
+      "id": "a42e5e084faf",
+      "source": "news",
+      "publisher": "GuruFocus.com",
+      "title": "Coinbase CEO Drops Crucial Update as Bitcoin Tumbles",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-ceo-drops-crucial-bitcoin-154819760.html",
+      "published_at": "2026-12-03T15:48:19Z",
+      "score": -71,
       "label": "bearish"
     }
   ]
