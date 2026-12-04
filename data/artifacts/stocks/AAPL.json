@@ -2,7 +2,7 @@
   "schema_version": "1.1",
   "symbol": "AAPL",
   "name": "Apple Inc.",
-  "generated_at": "2026-12-03T21:20:04Z",
+  "generated_at": "2026-12-04T10:55:53Z",
   "is_demo_data": false,
   "quote": {
     "price": 346.85,
@@ -495,10 +495,10 @@
   "forecast": {
     "horizon_days": 5,
     "move": "quiet",
-    "prob_large": 0.371,
-    "typical_move_pct": 3.5242,
-    "confidence": 0.629,
-    "made_at": "2026-12-03T21:20:04Z",
+    "prob_large": 0.4093,
+    "typical_move_pct": 3.5179,
+    "confidence": 0.5907,
+    "made_at": "2026-12-04T10:55:53Z",
     "as_of_date": "2026-12-03",
     "target_date": "2026-12-10",
     "model_name": "move-xgb",
@@ -520,7 +520,7 @@
       {
         "source": "news",
         "display_name": "News media",
-        "score": -16,
+        "score": -11,
         "label": "neutral",
         "doc_count": 50,
         "note": "50 articles, last 7 days",
@@ -529,7 +529,7 @@
       }
     ],
     "gap": {
-      "points": 42,
+      "points": 37,
       "most_bullish": "analysts",
       "most_bearish": "news",
       "summary": "Wall Street analysts lean bullish while News media are neutral."
@@ -542,8 +542,178 @@
       "publisher": "Yahoo Finance",
       "title": "Consensus: 26 buy, 12 hold, 6 sell (Dec 2026)",
       "url": null,
-      "published_at": "2026-12-03T21:20:04Z",
+      "published_at": "2026-12-04T10:55:53Z",
       "score": 26,
+      "label": "bullish"
+    },
+    {
+      "id": "bce0ba091353",
+      "source": "news",
+      "publisher": "Yahoo Finance",
+      "title": "Mark Cuban still owns millions in crypto. His brutal warning should worry bitcoin bulls",
+      "url": "https://finance.yahoo.com/markets/crypto/article/mark-cuban-still-owns-millions-in-crypto-his-brutal-warning-should-worry-bitcoin-bulls-105228158.html",
+      "published_at": "2026-12-04T10:52:28Z",
+      "score": -84,
+      "label": "bearish"
+    },
+    {
+      "id": "90454e99b269",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "1 Stat That Makes Apple Hard to Ignore This December",
+      "url": "https://www.fool.com/investing/2026/12/04/1-stat-that-makes-apple-hard-to-ignore-this-december/",
+      "published_at": "2026-12-04T10:05:02Z",
+      "score": -4,
+      "label": "neutral"
+    },
+    {
+      "id": "7df1397b06f0",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "George Soros, Berkshire Hathaway and Another Famous Investor Own Apple. Here\u2019s Who Sold Recently",
+      "url": "https://www.tikr.com/blog/george-soros-berkshire-hathaway-and-another-famous-investor-own-apple-heres-who-sold-recently?ref=yahoofinance&tlnk=yf-261204-v66v5f22",
+      "published_at": "2026-12-04T08:57:29Z",
+      "score": 1,
+      "label": "neutral"
+    },
+    {
+      "id": "6dfb2997b7ce",
+      "source": "news",
+      "publisher": "Simply Wall St.",
+      "title": "Apple (AAPL) Stock Could Be 31% Overvalued Following Encryption Push",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-could-31-061518354.html",
+      "published_at": "2026-12-04T06:15:18Z",
+      "score": -2,
+      "label": "neutral"
+    },
+    {
+      "id": "c09ca52650ee",
+      "source": "news",
+      "publisher": "MarketBeat",
+      "title": "MP Materials Sees Robotics Demand Grow as China Export Curbs Drive Magnet Supply Concerns",
+      "url": "https://www.marketbeat.com/instant-alerts/event-mp-materials-sees-robotics-demand-grow-as-china-export-curbs-drive-magnet-supply-concerns-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance",
+      "published_at": "2026-12-04T05:12:29Z",
+      "score": 89,
+      "label": "bullish"
+    },
+    {
+      "id": "7a7171499fb8",
+      "source": "news",
+      "publisher": "CryptoProwl",
+      "title": "01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades",
+      "url": "https://www.cryptoprowl.com/releases/01-quantum-says-its-quantum-safe-products-are-ready-as-nsa-urges-faster-encryption-upgrades-8214",
+      "published_at": "2026-12-04T04:58:00Z",
+      "score": 77,
+      "label": "bullish"
+    },
+    {
+      "id": "424bd621a13f",
+      "source": "news",
+      "publisher": "Stocktwits",
+      "title": "Gold, Silver Prices Rebound Amid Bitcoin Crash: Peter Schiff Says 'Markets Are Finally Acting Rationally Again'",
+      "url": "https://stocktwits.com/news-articles/markets/equity/gold-silver-prices-rebound-amid-bitcoin-crash-peter-schiff-says-markets-are-finally-acting-rationally-again/cN5407lR9AH",
+      "published_at": "2026-12-04T02:16:14Z",
+      "score": 88,
+      "label": "bullish"
+    },
+    {
+      "id": "e5fddbba0f36",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "The NSA Just Issued the Most Dire Warning of This Year. 2 Cybersecurity Stocks Poised to Profit From the Panic.",
+      "url": "https://www.fool.com/investing/2026/12/03/the-nsa-just-issued-the-most-dire-warning-of-this-year-2-cybersecurity-stocks-poised-to-profit-from-the-panic/",
+      "published_at": "2026-12-04T02:06:12Z",
+      "score": -10,
+      "label": "neutral"
+    },
+    {
+      "id": "f6077826d73d",
+      "source": "news",
+      "publisher": "Reuters",
+      "title": "NSA and Big Tech sound alarm over AI threat to encryption",
+      "url": "https://finance.yahoo.com/news/us-tech-companies-tell-organizations-052829924.html",
+      "published_at": "2026-12-04T01:16:15Z",
+      "score": -83,
+      "label": "bearish"
+    },
+    {
+      "id": "e6dbc90ed673",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "One Invesco ETF Reads the Economy First and Picks Stocks Second. OMFL Switches Playbooks Across Four Phases of the Cycle",
+      "url": "https://247wallst.com/investing/etf/2026/12/03/one-invesco-etf-reads-the-economy-first-and-picks-stocks-second-omfl-switches-playbooks-across-four-phases-of-the-cycle/",
+      "published_at": "2026-12-04T01:03:54Z",
+      "score": 0,
+      "label": "neutral"
+    },
+    {
+      "id": "4c4cb40c57f4",
+      "source": "news",
+      "publisher": "Investor's Business Daily",
+      "title": "Crypto Leaders Call For Teamwork, Cool Heads After Quantum Warnings",
+      "url": "https://www.investors.com/news/bitcoin-cryptocurrency-leaders-react-quantum-computing-ai-threat-coinbase-binance-elon-musk-crypto-stocks/?src=A00220&yptr=yahoo",
+      "published_at": "2026-12-03T21:58:56Z",
+      "score": 21,
+      "label": "bullish"
+    },
+    {
+      "id": "91b0309bda61",
+      "source": "news",
+      "publisher": "The Wall Street Journal",
+      "title": "AI Is Threatening to Swallow the Crypto Trade",
+      "url": "https://www.wsj.com/finance/currencies/ai-is-threatening-to-swallow-the-crypto-trade-b7b83c8e?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-03T21:55:00Z",
+      "score": -70,
+      "label": "bearish"
+    },
+    {
+      "id": "9f1c3fbecbda",
+      "source": "news",
+      "publisher": "Barchart",
+      "title": "Stocks Recover from Bitcoin Selloff as Cybersecurity Stocks and Chipmakers Rally",
+      "url": "https://www.barchart.com/story/news/9129254/stocks-recover-from-bitcoin-selloff-as-cybersecurity-stocks-and-chipmakers-rally",
+      "published_at": "2026-12-03T21:37:42Z",
+      "score": -36,
+      "label": "bearish"
+    },
+    {
+      "id": "6a24df934261",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "This iShares ETF Packs Five Factors Into One Fund for 0.08% a Year, or $8 on $10,000",
+      "url": "https://247wallst.com/investing/etf/2026/12/03/this-ishares-etf-packs-five-factors-into-one-fund-for-0-08-a-year-or-8-on-10000/",
+      "published_at": "2026-12-03T21:33:13Z",
+      "score": 1,
+      "label": "neutral"
+    },
+    {
+      "id": "439b59b9790d",
+      "source": "news",
+      "publisher": "Insider Monkey",
+      "title": "Why is Apple (AAPL) One of the Most Favored Dow Jones Names for Hedge Funds?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-apple-aapl-one-most-213149137.html",
+      "published_at": "2026-12-03T21:31:49Z",
+      "score": 1,
+      "label": "neutral"
+    },
+    {
+      "id": "b242d73206f6",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "The Best Dividend Stocks To Buy Now",
+      "url": "https://247wallst.com/videos/the-best-dividend-stocks-to-buy-now/",
+      "published_at": "2026-12-03T21:20:25Z",
+      "score": 10,
+      "label": "neutral"
+    },
+    {
+      "id": "2a9bad354462",
+      "source": "news",
+      "publisher": "Barrons.com",
+      "title": "Anthropic Eyes New High After Joint Statement",
+      "url": "https://www.barrons.com/livecoverage/stock-market-news-today-120326/card/anthropic-eyes-new-high-after-joint-statement-qQRfkw7ZBDPOVfQMY3sz?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-03T20:48:15Z",
+      "score": 27,
       "label": "bullish"
     },
     {
@@ -665,176 +835,6 @@
       "published_at": "2026-12-03T17:35:03Z",
       "score": 5,
       "label": "neutral"
-    },
-    {
-      "id": "9f45ca1b1cdb",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Will Greg Abel Keep Berkshire Hathaway\u2019s Stakes in Apple, American Express, Coca-Cola, and Alphabet After Warren Buffett?",
-      "url": "https://www.fool.com/investing/2026/12/03/will-greg-abel-keep-berkshire-hathaway-s-stakes-in-apple-american-express-coca-cola-and-alphabet-after-warren-buffett/",
-      "published_at": "2026-12-03T17:35:02Z",
-      "score": 0,
-      "label": "neutral"
-    },
-    {
-      "id": "38b299b1eeea",
-      "source": "news",
-      "publisher": "Simply Wall St.",
-      "title": "3 Funds With Software Exposure As Post Quantum Encryption Looms",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/3-funds-software-exposure-post-171057868.html",
-      "published_at": "2026-12-03T17:10:57Z",
-      "score": -3,
-      "label": "neutral"
-    },
-    {
-      "id": "415f89dbd137",
-      "source": "news",
-      "publisher": "GuruFocus.com",
-      "title": "Why Anthropic Stock is Climbing Today",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-anthropic-stock-climbing-today-165459870.html",
-      "published_at": "2026-12-03T16:54:59Z",
-      "score": 27,
-      "label": "bullish"
-    },
-    {
-      "id": "fe8a396ae531",
-      "source": "news",
-      "publisher": "MT Newswires",
-      "title": "Top Midday Stories: Major Tech Firms Back US Push for Post-Quantum Cybersecurity; Meta Faces EU Scrutiny Over Failure to Address Scam Ads",
-      "url": "https://finance.yahoo.com/technology/articles/top-midday-stories-major-tech-165453238.html",
-      "published_at": "2026-12-03T16:54:53Z",
-      "score": -71,
-      "label": "bearish"
-    },
-    {
-      "id": "2229cd6c68f9",
-      "source": "news",
-      "publisher": "The Guardian",
-      "title": "Bitcoin dips to lowest level in two years after encryption warnings stoke fear",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-dips-lowest-level-two-165227174.html",
-      "published_at": "2026-12-03T16:52:27Z",
-      "score": -94,
-      "label": "bearish"
-    },
-    {
-      "id": "52c37ebeb338",
-      "source": "news",
-      "publisher": "Fortune",
-      "title": "Bitcoin tumbles to $51,000 after Anthropic and tech giants back NSA call to prepare for quantum computing",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-tumbles-51-000-anthropic-164652811.html",
-      "published_at": "2026-12-03T16:46:52Z",
-      "score": -92,
-      "label": "bearish"
-    },
-    {
-      "id": "1265e5b97b36",
-      "source": "news",
-      "publisher": "Yahoo Finance Video",
-      "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
-      "url": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
-      "published_at": "2026-12-03T16:33:17Z",
-      "score": -92,
-      "label": "bearish"
-    },
-    {
-      "id": "d02697d2c919",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Michael Burry Is Betting Against Warren Buffett\u2019s Favorite Stocks. It\u2019s No Longer Just the AI Bubble He\u2019s Targeting.",
-      "url": "https://247wallst.com/investing/2026/12/03/michael-burry-is-betting-against-warren-buffetts-favorite-stocks-its-no-longer-just-the-ai-bubble-hes-targeting/",
-      "published_at": "2026-12-03T16:32:18Z",
-      "score": 3,
-      "label": "neutral"
-    },
-    {
-      "id": "e5b7d1e6d9ae",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Apple Is Facing Another \u2018Crackgate.\u2019 Is Its $5 Trillion Valuation Beginning to Crack, Too?",
-      "url": "https://247wallst.com/investing/2026/12/03/apple-is-facing-another-crackgate-is-its-5-trillion-valuation-beginning-to-crack-too/",
-      "published_at": "2026-12-03T16:15:23Z",
-      "score": -94,
-      "label": "bearish"
-    },
-    {
-      "id": "f2f295275aaa",
-      "source": "news",
-      "publisher": "Investing.com",
-      "title": "Meta considers smartphone-like device as Muse AI reshapes hardware strategy",
-      "url": "https://finance.yahoo.com/technology/ai/articles/meta-considers-smartphone-device-muse-161511167.html",
-      "published_at": "2026-12-03T16:15:11Z",
-      "score": 10,
-      "label": "neutral"
-    },
-    {
-      "id": "185a16951bf6",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Jim Cramer Just Weighed In on Warren Buffett\u2019s 5 Biggest Stock Bets. He Likes This One Better Than All of Them.",
-      "url": "https://247wallst.com/investing/2026/12/03/jim-cramer-just-weighed-in-on-warren-buffetts-5-biggest-stock-bets-he-likes-this-one-better-than-all-of-them/",
-      "published_at": "2026-12-03T16:09:20Z",
-      "score": 9,
-      "label": "neutral"
-    },
-    {
-      "id": "0029185f1eda",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Prediction: Alphabet Stock Could Deliver 30% Gains Over the Next 12 Months",
-      "url": "https://247wallst.com/investing/2026/12/03/prediction-alphabet-stock-could-deliver-30-gains-over-the-next-12-months/",
-      "published_at": "2026-12-03T16:03:30Z",
-      "score": 93,
-      "label": "bullish"
-    },
-    {
-      "id": "ca946b13ce9d",
-      "source": "news",
-      "publisher": "Bloomberg",
-      "title": "Quantum Concerns Rattle Crypto, Prompt Call to Overhaul\u00a0Encryption",
-      "url": "https://finance.yahoo.com/video/quantum-concerns-rattle-crypto-prompt-155848249.html",
-      "published_at": "2026-12-03T15:58:48Z",
-      "score": -40,
-      "label": "bearish"
-    },
-    {
-      "id": "96edcfd83045",
-      "source": "news",
-      "publisher": "GuruFocus.com",
-      "title": "Apple Faces Costly Problem With Its Most Expensive iPhone",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-faces-costly-problem-most-155230079.html",
-      "published_at": "2026-12-03T15:52:30Z",
-      "score": -95,
-      "label": "bearish"
-    },
-    {
-      "id": "41849d986f34",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Target and Uber Both Have Bull Cases. Here's Which Stock I Prefer.",
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/03/target-and-uber-both-have-bull-cases-here-s-which-stock-i-prefer/",
-      "published_at": "2026-12-03T15:49:09Z",
-      "score": 0,
-      "label": "neutral"
-    },
-    {
-      "id": "24a691c96fb0",
-      "source": "news",
-      "publisher": "Yahoo Finance Video",
-      "title": "Cybersecurity stocks pop on new encryption warnings",
-      "url": "https://finance.yahoo.com/video/cybersecurity-stocks-pop-on-new-encryption-warnings-154851297.html",
-      "published_at": "2026-12-03T15:48:51Z",
-      "score": 0,
-      "label": "neutral"
-    },
-    {
-      "id": "a42e5e084faf",
-      "source": "news",
-      "publisher": "GuruFocus.com",
-      "title": "Coinbase CEO Drops Crucial Update as Bitcoin Tumbles",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-ceo-drops-crucial-bitcoin-154819760.html",
-      "published_at": "2026-12-03T15:48:19Z",
-      "score": -71,
-      "label": "bearish"
     }
   ]
 }
