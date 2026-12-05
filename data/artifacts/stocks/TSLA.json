@@ -2,19 +2,15 @@
   "schema_version": "1.1",
   "symbol": "TSLA",
   "name": "Tesla, Inc.",
-  "generated_at": "2026-12-04T10:55:53Z",
+  "generated_at": "2026-12-05T03:18:20Z",
   "is_demo_data": false,
   "quote": {
-    "price": 424.76,
-    "change_pct": 0.04,
-    "as_of": "2026-12-03",
+    "price": 410.65,
+    "change_pct": -3.32,
+    "as_of": "2026-12-04",
     "currency": "USD"
   },
   "prices": [
-    {
-      "date": "2026-06-15",
-      "close": 411.15
-    },
     {
       "date": "2026-06-16",
       "close": 404.66
@@ -490,17 +486,21 @@
     {
       "date": "2026-12-03",
       "close": 424.76
+    },
+    {
+      "date": "2026-12-04",
+      "close": 410.65
     }
   ],
   "forecast": {
     "horizon_days": 5,
-    "move": "quiet",
-    "prob_large": 0.4872,
-    "typical_move_pct": 3.5179,
-    "confidence": 0.5127999999999999,
-    "made_at": "2026-12-04T10:55:53Z",
-    "as_of_date": "2026-12-03",
-    "target_date": "2026-12-10",
+    "move": "large",
+    "prob_large": 0.6022,
+    "typical_move_pct": 3.5236,
+    "confidence": 0.6022,
+    "made_at": "2026-12-05T03:18:20Z",
+    "as_of_date": "2026-12-04",
+    "target_date": "2026-12-11",
     "model_name": "move-xgb",
     "model_version": "17"
   },
@@ -520,7 +520,7 @@
       {
         "source": "news",
         "display_name": "News media",
-        "score": 7,
+        "score": -2,
         "label": "neutral",
         "doc_count": 50,
         "note": "50 articles, last 7 days",
@@ -529,7 +529,7 @@
       }
     ],
     "gap": {
-      "points": 23,
+      "points": 32,
       "most_bullish": "analysts",
       "most_bearish": "news",
       "summary": "Wall Street analysts lean bullish while News media are neutral."
@@ -542,298 +542,298 @@
       "publisher": "Yahoo Finance",
       "title": "Consensus: 22 buy, 22 hold, 1 sell (Dec 2026)",
       "url": null,
-      "published_at": "2026-12-04T10:55:53Z",
+      "published_at": "2026-12-05T03:18:20Z",
       "score": 30,
       "label": "bullish"
     },
     {
-      "id": "3fcfbece9cd7",
-      "source": "news",
-      "publisher": "Simply Wall St.",
-      "title": "This Week In Electric Vehicles - Battery Boom Fuels Global Material Demand Expansion",
-      "url": "https://finance.yahoo.com/energy/articles/week-electric-vehicles-battery-boom-103922120.html",
-      "published_at": "2026-12-04T10:39:22Z",
-      "score": -1,
-      "label": "neutral"
-    },
-    {
-      "id": "0f28ae27f456",
-      "source": "news",
-      "publisher": "Yahoo Finance",
-      "title": "Elon Musk just predicted the end of money. You may have 10 years to prepare",
-      "url": "https://finance.yahoo.com/markets/article/elon-musk-just-predicted-the-end-of-money-you-may-have-10-years-to-prepare-102650383.html",
-      "published_at": "2026-12-04T10:26:50Z",
-      "score": -11,
-      "label": "neutral"
-    },
-    {
-      "id": "d534af5824aa",
-      "source": "news",
-      "publisher": "Unchained",
-      "title": "Asked to Buy the Bitcoin Dip, Elon Musk Calls BTC \u2018Extremely Good Engineered Scarcity\u2019",
-      "url": "https://unchainedcrypto.com/asked-to-buy-the-bitcoin-dip-elon-musk-calls-btc-extremely-good-engineered-scarcity/",
-      "published_at": "2026-12-04T10:00:50Z",
-      "score": 75,
-      "label": "bullish"
-    },
-    {
-      "id": "de91d41d007c",
-      "source": "news",
-      "publisher": "Zacks",
-      "title": "Zacks Investment Ideas feature highlights: Bloom Energy, Tesla and SpaceX",
-      "url": "https://finance.yahoo.com/energy/articles/zacks-investment-ideas-feature-highlights-061400694.html",
-      "published_at": "2026-12-04T06:14:00Z",
-      "score": 3,
-      "label": "neutral"
-    },
-    {
-      "id": "698efa5319dd",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Musk Promises Robotaxi \u201cHighway Operations Coming Soon\u201d as Tesla Passes 10 Million Autonomous Miles",
-      "url": "https://www.tikr.com/blog/musk-promises-robotaxi-highway-operations-coming-soon-as-tesla-passes-10-million-autonomous-miles?ref=yahoofinance&tlnk=yf-261204-xxjqw3h9",
-      "published_at": "2026-12-04T06:06:57Z",
-      "score": 47,
-      "label": "bullish"
-    },
-    {
-      "id": "220ca05ef85b",
-      "source": "news",
-      "publisher": "Stocktwits",
-      "title": "SpaceX\u2019s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks \u2014 But RKLB, FLY And ASTS Leave It In The Dust",
-      "url": "https://stocktwits.com/news-articles/markets/equity/spacex-week-nvidia-orbital-computer-tesla-merger-talks-rklb-fly-asts-leave-it-in-dust/cN54ZeMR9re",
-      "published_at": "2026-12-04T05:23:20Z",
-      "score": -70,
-      "label": "bearish"
-    },
-    {
-      "id": "5921b18d8b38",
-      "source": "news",
-      "publisher": "TheStreet",
-      "title": "SpaceX is at the center of Wall Street's wildest deal talk",
-      "url": "https://www.thestreet.com/investing/stocks/spacex-is-at-the-center-of-wall-streets-wildest-deal-talk",
-      "published_at": "2026-12-04T04:33:00Z",
-      "score": -16,
-      "label": "neutral"
-    },
-    {
-      "id": "12782b39bf03",
-      "source": "news",
-      "publisher": "BeInCrypto",
-      "title": "Mark Cuban and Dan Held Clash Over Bitcoin Miners' Breaking Point",
-      "url": "https://beincrypto.com/cuban-held-bitcoin-miners-difficulty/",
-      "published_at": "2026-12-04T04:03:00Z",
-      "score": -74,
-      "label": "bearish"
-    },
-    {
-      "id": "27e11975a336",
-      "source": "news",
-      "publisher": "Benzinga Prediction Markets",
-      "title": "Elon Musk Needles MKBHD on Head-Shaving Bet, Says Tesla Will Sell \u2018a Few\u2019 Cybercabs in December: Crypto Punters Aren\u2019t Convinced",
-      "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63861194/elon-musk-cybercab-marques-brownlee-deliveries-head-shaving-bet?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
-      "published_at": "2026-12-04T03:30:55Z",
-      "score": 3,
-      "label": "neutral"
-    },
-    {
-      "id": "ab9d48c11b2b",
-      "source": "news",
-      "publisher": "MarketBeat",
-      "title": "Tesla Explores Possible SpaceX Combination as Cybercab Takes Center Stage",
-      "url": "https://www.marketbeat.com/instant-alerts/event-tesla-explores-possible-spacex-combination-as-cybercab-takes-center-stage-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance",
-      "published_at": "2026-12-04T03:12:15Z",
-      "score": 16,
-      "label": "neutral"
-    },
-    {
-      "id": "7a5796988dc0",
+      "id": "f1fa9277ca1f",
       "source": "news",
       "publisher": "Motley Fool",
-      "title": "Should You Buy Tesla Stock Before a Possible SpaceX Merger?",
-      "url": "https://www.fool.com/investing/2026/12/03/should-you-buy-tesla-stock-before-a-possible-spacex-merger/",
-      "published_at": "2026-12-04T03:09:02Z",
-      "score": 3,
-      "label": "neutral"
-    },
-    {
-      "id": "e0a86539b219",
-      "source": "news",
-      "publisher": "Benzinga",
-      "title": "Tesla-SpaceX Merger: Ross Gerber Says Price Matters, Then Adds \u2018It\u2019s All Paper Anyways\u2019",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-merger-ross-gerber-030813812.html",
-      "published_at": "2026-12-04T03:08:13Z",
-      "score": -6,
-      "label": "neutral"
-    },
-    {
-      "id": "d606732352c6",
-      "source": "news",
-      "publisher": "BeInCrypto",
-      "title": "Are We Heading Toward the AI Singularity? Musk Doubles Down on Its Arrival",
-      "url": "https://beincrypto.com/are-we-heading-toward-ai-singularity/",
-      "published_at": "2026-12-04T03:04:00Z",
-      "score": -5,
-      "label": "neutral"
-    },
-    {
-      "id": "056ca3e4ef02",
-      "source": "news",
-      "publisher": "Stocktwits",
-      "title": "Elon Musk Eyes 95% Of Tesla Revenue From Optimus And Cybercab \u2014 But A SpaceX Merger Could Cost Investors, Analyst Warns",
-      "url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-tesla-revenue-optimus-cybercab-spacex-merger-cost-investors-analyst/cN54LNbR9At",
-      "published_at": "2026-12-04T01:53:19Z",
+      "title": "Musk Says Taxi Life Is Hard. That's Exactly Why Cybercab Might Work.",
+      "url": "https://www.fool.com/investing/2026/12/04/musk-says-taxi-life-is-hard-that-s-exactly-why-cybercab-might-work/",
+      "published_at": "2026-12-05T01:11:34Z",
       "score": -7,
       "label": "neutral"
     },
     {
-      "id": "b82354aabde1",
+      "id": "dd9a3986c413",
       "source": "news",
-      "publisher": "TheStreet",
-      "title": "Mark Cuban crashes Elon Musk's Bitcoin joke with a reality check",
-      "url": "https://www.thestreet.com/crypto/markets/mark-cuban-crashes-elon-musks-bitcoin-joke-with-a-reality-check",
-      "published_at": "2026-12-04T01:30:00Z",
-      "score": -1,
-      "label": "neutral"
-    },
-    {
-      "id": "197a3568ef3d",
-      "source": "news",
-      "publisher": "Stocktwits",
-      "title": "No Rush On Tesla Cybercab Sales Until Remote Tools Are Ready To Get It Out Of Jams, Says Elon Musk",
-      "url": "https://stocktwits.com/news-articles/markets/equity/no-rush-on-tesla-cybercab-sales-until-remote-tools-are-ready-to-get-it-out-of-jams-says-elon-musk/cN5d38aR9AA",
-      "published_at": "2026-12-03T23:52:52Z",
-      "score": 50,
-      "label": "bullish"
-    },
-    {
-      "id": "4638b917c782",
-      "source": "news",
-      "publisher": "TheStreet",
-      "title": "Elon Musk\u2019s Tesla chip cut sends major signal on Micron stock",
-      "url": "https://www.thestreet.com/investing/stocks/elon-musk-tesla-chip-cut-micron-stock",
-      "published_at": "2026-12-03T23:17:00Z",
-      "score": 11,
-      "label": "neutral"
-    },
-    {
-      "id": "fa4885a3b6c0",
-      "source": "news",
-      "publisher": "Stocktwits",
-      "title": "S&P 500, Nasdaq End Higher As Investors Digest Jensen Huang\u2019s Public Testimony \u2014  NVDA, COIN, AI, TSLA In Focus",
-      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-higher-as-investors-digest-jensen-huang-s-public-testimony-nvda-coin-ai-tsla-in-focus/cN5ddSUR9Ap",
-      "published_at": "2026-12-03T23:08:27Z",
-      "score": 29,
-      "label": "bullish"
-    },
-    {
-      "id": "7ccf4b9b5769",
-      "source": "news",
-      "publisher": "Yahoo Finance Video",
-      "title": "Elon Musk: Personal \u2018C-3PO or R2-D2\u2019 Optimus robots are coming in a year",
-      "url": "https://finance.yahoo.com/video/elon-musk-personal-c-3po-or-r2-d2-optimus-robots-are-coming-in-a-year-230221865.html",
-      "published_at": "2026-12-03T23:02:21Z",
-      "score": 10,
-      "label": "neutral"
-    },
-    {
-      "id": "b2fb04b3e9eb",
-      "source": "news",
-      "publisher": "Yahoo Finance",
-      "title": "Tesla leaves shareholders in the dark on potential SpaceX merger",
-      "url": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html",
-      "published_at": "2026-12-03T22:58:48Z",
-      "score": -50,
+      "publisher": "Simply Wall St.",
+      "title": "ASML Holding (ENXTAM:ASML) Machine Delay Slows A Major Customer\u2019s AI Chip Ramp",
+      "url": "https://finance.yahoo.com/technology/ai/articles/asml-holding-enxtam-asml-machine-001935739.html",
+      "published_at": "2026-12-05T00:19:35Z",
+      "score": -91,
       "label": "bearish"
     },
     {
-      "id": "214edc6a28b6",
+      "id": "8f209d5a74a7",
       "source": "news",
-      "publisher": "Axios",
-      "title": "Elon Musk: No injuries so far in Tesla robotaxis",
-      "url": "https://www.axios.com/2026/12/03/elon-musk-tesla-annual-meeting#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI",
-      "published_at": "2026-12-03T22:25:13Z",
-      "score": -61,
-      "label": "bearish"
-    },
-    {
-      "id": "2e9098a3747a",
-      "source": "news",
-      "publisher": "The Wall Street Journal",
-      "title": "Elon Musk Says Bitcoin\u2019s \u2018Long-Term Future Is Good\u2019",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/elon-musk-says-bitcoin-s-long-term-future-is-good--4pRYFx2DpFYQBZZoZ2Wx?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-03T22:20:38Z",
-      "score": 92,
-      "label": "bullish"
-    },
-    {
-      "id": "7bcbb369ae9a",
-      "source": "news",
-      "publisher": "Yahoo Finance Video",
-      "title": "Nvidia admits its chips reach China: What that costs shareholders",
-      "url": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html",
-      "published_at": "2026-12-03T22:13:02Z",
-      "score": 6,
-      "label": "neutral"
-    },
-    {
-      "id": "0d0b4f5724c9",
-      "source": "news",
-      "publisher": "Yahoo Finance Video",
-      "title": "Elon Musk: Tesla FSD will soon let you \u2018fall asleep and wake up\u2019 at your destination",
-      "url": "https://finance.yahoo.com/video/elon-musk-tesla-fsd-will-soon-let-you-fall-asleep-and-wake-up-at-your-destination-221334623.html",
-      "published_at": "2026-12-03T22:11:17Z",
-      "score": 7,
-      "label": "neutral"
-    },
-    {
-      "id": "abe25b67b7b0",
-      "source": "news",
-      "publisher": "Stocktwits",
-      "title": "TSLA-SPCX Merger Talks: No Agreement Yet, Says Tesla Board Chair",
-      "url": "https://stocktwits.com/news-articles/markets/equity/tsla-spcx-merger-talks-no-agreement-yet-says-tesla-board-chair/cN5d2twR9Ao",
-      "published_at": "2026-12-03T22:04:08Z",
-      "score": 2,
-      "label": "neutral"
-    },
-    {
-      "id": "231b8a13ee32",
-      "source": "news",
-      "publisher": "TechCrunch",
-      "title": "Tesla and SpaceX aren\u2019t merging yet: \u2018We cannot guarantee that we will\u2019",
-      "url": "https://finance.yahoo.com/technology/articles/tesla-spacex-aren-t-merging-215821122.html",
-      "published_at": "2026-12-03T21:58:21Z",
+      "publisher": "Simply Wall St.",
+      "title": "Space Exploration Technologies (SPCX) Rethinks Chip Plans As Terafab Delays Force Partner Search",
+      "url": "https://finance.yahoo.com/technology/ai/articles/space-exploration-technologies-spcx-rethinks-001739134.html",
+      "published_at": "2026-12-05T00:17:39Z",
       "score": 9,
       "label": "neutral"
     },
     {
-      "id": "524fe19bc498",
+      "id": "12d45a60b5b1",
       "source": "news",
-      "publisher": "Barrons.com",
-      "title": "No Deal Yet, But a Tesla-SpaceX Merger Looks Oh So Close",
-      "url": "https://www.barrons.com/articles/tesla-annual-shareholder-meeting-68b6d9d2?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-03T21:48:00Z",
-      "score": 19,
+      "publisher": "Motley Fool",
+      "title": "A SpaceX Deal Could Reward Tesla Shareholders. Here's What to Check.",
+      "url": "https://www.fool.com/investing/2026/12/04/a-spacex-deal-could-reward-tesla-shareholders-here-s-what-to-check/",
+      "published_at": "2026-12-05T00:15:28Z",
+      "score": 5,
       "label": "neutral"
     },
     {
-      "id": "80cef81b5f21",
+      "id": "2e27fa8c3ccf",
       "source": "news",
-      "publisher": "Yahoo Finance Video",
-      "title": "Tesla Chair on SpaceX merger talks: \u2018We have not yet reached agreement\u2019",
-      "url": "https://finance.yahoo.com/video/tesla-chair-on-spacex-merger-talks-we-have-not-yet-reached-agreement-212350338.html",
-      "published_at": "2026-12-03T21:23:50Z",
-      "score": 65,
+      "publisher": "Benzinga",
+      "title": "Elon Musk\u2019s Tesla Scraps AI4.5 Chip Over Memory Issues, Eyes AI5 and AI6 for Cars: Report",
+      "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-tesla-scraps-ai4-233005719.html",
+      "published_at": "2026-12-04T23:30:05Z",
+      "score": -44,
+      "label": "bearish"
+    },
+    {
+      "id": "7b09ce1ad19a",
+      "source": "news",
+      "publisher": "Moneywise",
+      "title": "Elon Musk says AI and robot companies will be \u2018bigger than the US economy\u2019 \u2014 and Tesla shares 'will be worth a lot\u2019",
+      "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-says-ai-robot-230000808.html",
+      "published_at": "2026-12-04T23:00:00Z",
+      "score": 80,
       "label": "bullish"
     },
     {
-      "id": "682e0d6d1ccf",
+      "id": "46fc83612c68",
       "source": "news",
-      "publisher": "The Wall Street Journal",
-      "title": "Tesla Chair Says No Deal Yet With SpaceX",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/tesla-chair-says-no-deal-yet-with-spacex-HoVi4LdiRQGsV6k3q7Cb?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-03T21:18:51Z",
-      "score": 1,
+      "publisher": "Stocktwits",
+      "title": "S&P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin \u2014  NVDA, TSLA, IBM, ANT In Focus",
+      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN",
+      "published_at": "2026-12-04T22:58:08Z",
+      "score": -95,
+      "label": "bearish"
+    },
+    {
+      "id": "bd4e149ed6ff",
+      "source": "news",
+      "publisher": "Stocktwits",
+      "title": "Anthropic Overtakes Tesla, Hitting $1.7 Trillion Market Cap: But Still Trails SpaceX",
+      "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-overtakes-tesla-hitting-1-7-trillion-market-cap-but-still-trails-space-x/cN5IBqER9sm",
+      "published_at": "2026-12-04T21:57:12Z",
+      "score": 48,
+      "label": "bullish"
+    },
+    {
+      "id": "e9f91aa9bd8b",
+      "source": "news",
+      "publisher": "Zacks",
+      "title": "Tesla (TSLA) Registers a Bigger Fall Than the Market: Important Facts to Note",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-registers-bigger-fall-214504021.html",
+      "published_at": "2026-12-04T21:45:04Z",
+      "score": -11,
+      "label": "neutral"
+    },
+    {
+      "id": "5ce0107e78d2",
+      "source": "news",
+      "publisher": "Barrons.com",
+      "title": "Tesla\u2019s Annual Meeting Proved It Needs a SpaceX Bailout",
+      "url": "https://www.barrons.com/articles/tesla-stock-price-annual-meeting-spacex-0f4028f8?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-04T21:25:00Z",
+      "score": 83,
+      "label": "bullish"
+    },
+    {
+      "id": "c526292853cc",
+      "source": "news",
+      "publisher": "TipRanks",
+      "title": "Tesla Stock (TSLA) Could Command Over $500 in a SpaceX (SPCX) Merger",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-tsla-could-command-211900676.html",
+      "published_at": "2026-12-04T21:19:00Z",
+      "score": 7,
+      "label": "neutral"
+    },
+    {
+      "id": "de4e733b3ff5",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Tesla's Robotaxi Bet Only Pays Off if These Things Are True",
+      "url": "https://www.fool.com/investing/2026/12/04/tesla-s-robotaxi-bet-only-pays-off-if-these-things-are-true/",
+      "published_at": "2026-12-04T21:14:08Z",
+      "score": 4,
+      "label": "neutral"
+    },
+    {
+      "id": "248da759ed55",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Is There Really a 95% Chance Tesla and SpaceX Merge to Create a $3.4 Trillion AI Giant?",
+      "url": "https://www.fool.com/investing/2026/12/04/is-there-really-a-95-chance-tesla-and-spacex-merge-to-create-a-usd3-4-trillion-ai-giant/",
+      "published_at": "2026-12-04T21:08:10Z",
+      "score": 5,
+      "label": "neutral"
+    },
+    {
+      "id": "a0aeec6a5d64",
+      "source": "news",
+      "publisher": "Stocktwits",
+      "title": "Elon Musk Floats Idea Of Cybertruck V2 Made With Optimus And Superintelligence: TSLA Stock Slips",
+      "url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-floats-idea-of-cybertruck-v2-made-with-optimus-and-superintelligence-tsla-stock-slips/cN5IeH3R9sk",
+      "published_at": "2026-12-04T20:46:13Z",
+      "score": 4,
+      "label": "neutral"
+    },
+    {
+      "id": "4618e0ab60d0",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "Elon Musk Is \u201c99% Confident\u201d Tesla\u2019s Unsupervised Self-Driving Will Work Everywhere on Earth Next Year",
+      "url": "https://247wallst.com/investing/2026/12/04/elon-musk-is-99-confident-teslas-unsupervised-self-driving-will-work-everywhere-on-earth-next-year/",
+      "published_at": "2026-12-04T20:42:44Z",
+      "score": 67,
+      "label": "bullish"
+    },
+    {
+      "id": "80463270fc71",
+      "source": "news",
+      "publisher": "Barchart",
+      "title": "Tesla Just Formed a Golden Cross for the First Time Since September 2025. What History Tells Us Could Happen Next",
+      "url": "https://www.barchart.com/story/news/9146763/tesla-just-formed-a-golden-cross-for-the-first-time-since-september-2025-what-history-tells-us-could-happen-next",
+      "published_at": "2026-12-04T20:24:11Z",
+      "score": 7,
+      "label": "neutral"
+    },
+    {
+      "id": "94d86847dbab",
+      "source": "news",
+      "publisher": "GuruFocus.com",
+      "title": "What Tesla Golden Cross Means for the Stock",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-golden-cross-means-stock-201408805.html",
+      "published_at": "2026-12-04T20:14:08Z",
+      "score": 4,
+      "label": "neutral"
+    },
+    {
+      "id": "a307e0a95dab",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "Morgan Stanley\u2019s Andrew Percoco Just Upgraded Rivian on R2 Demand. Here\u2019s What It Means for a 62-Year-Old With $100,000 in Rivian Stock",
+      "url": "https://247wallst.com/investing/2026/12/04/morgan-stanleys-andrew-percoco-just-upgraded-rivian-on-r2-demand-heres-what-it-means-for-a-62-year-old-with-100000-in-rivian-stock/",
+      "published_at": "2026-12-04T20:09:19Z",
+      "score": 17,
+      "label": "neutral"
+    },
+    {
+      "id": "bcf21ee59851",
+      "source": "news",
+      "publisher": "Benzinga Prediction Markets",
+      "title": "Elon Musk's Tesla-SpaceX Merger Could Dilute SpaceX Shareholders by Up to 50%, Says Paul Kedrosky",
+      "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63892788/spacex-tesla-merger-dilution-kedrosky?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
+      "published_at": "2026-12-04T20:00:06Z",
+      "score": -47,
+      "label": "bearish"
+    },
+    {
+      "id": "0abc9835aead",
+      "source": "news",
+      "publisher": "TheStreet",
+      "title": "Elon Musk hails Bitcoin, says its long-term future is good",
+      "url": "https://www.thestreet.com/crypto/markets/elon-musk-hails-bitcoin-says-its-long-term-future-is-good",
+      "published_at": "2026-12-04T19:30:00Z",
+      "score": 75,
+      "label": "bullish"
+    },
+    {
+      "id": "ec534792f0b4",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Tesla\u2019s 3 Biggest Milestones of 2026",
+      "url": "https://www.fool.com/investing/2026/12/04/tesla-s-3-biggest-milestones-of-2026/",
+      "published_at": "2026-12-04T19:14:37Z",
+      "score": 67,
+      "label": "bullish"
+    },
+    {
+      "id": "ec68fd963e56",
+      "source": "news",
+      "publisher": "GuruFocus.com",
+      "title": "Tesla Stocks Move Lower as One in Four Votes Opposes Chair Denholm",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-move-lower-one-185059548.html",
+      "published_at": "2026-12-04T18:50:59Z",
+      "score": -95,
+      "label": "bearish"
+    },
+    {
+      "id": "ba07020cf25a",
+      "source": "news",
+      "publisher": "decrypt",
+      "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+      "url": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
+      "published_at": "2026-12-04T18:15:47Z",
+      "score": -37,
+      "label": "bearish"
+    },
+    {
+      "id": "db4e3e5fb28b",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Why SpaceX Stock Is Down Today",
+      "url": "https://www.fool.com/investing/2026/12/04/why-spacex-stock-is-down-today/",
+      "published_at": "2026-12-04T18:07:01Z",
+      "score": -88,
+      "label": "bearish"
+    },
+    {
+      "id": "f4c4fcc3d513",
+      "source": "news",
+      "publisher": "Moneywise",
+      "title": "Trump accused Taiwan of 'stealing' US chip business \u2014 now he's breaking ground on Taiwanese giant TSMC's $265B bet",
+      "url": "https://finance.yahoo.com/technology/articles/trump-accused-taiwan-stealing-us-180500225.html",
+      "published_at": "2026-12-04T18:05:00Z",
+      "score": -20,
+      "label": "bearish"
+    },
+    {
+      "id": "c5e1d7415b1c",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "Bernstein\u2019s Douglas Harned Says SpaceX Could Double to $268. Today the Stock Is Down 5%, Back Below Its $135 IPO Price",
+      "url": "https://247wallst.com/investing/2026/12/04/bernsteins-douglas-harned-says-spacex-could-double-to-268-today-the-stock-is-down-5-back-below-its-135-ipo-price/",
+      "published_at": "2026-12-04T18:02:52Z",
+      "score": -97,
+      "label": "bearish"
+    },
+    {
+      "id": "3d5dca20b712",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Tesla Has \u201c1.7 Million Paid FSD Customers,\u201d Musk Says. That\u2019s a Problem for Mobileye",
+      "url": "https://www.tikr.com/blog/tesla-has-1-7-million-paid-fsd-customers-musk-says-thats-a-problem-for-mobileye?ref=yahoofinance&tlnk=yf-261204-pvpv66xg",
+      "published_at": "2026-12-04T17:35:39Z",
+      "score": -74,
+      "label": "bearish"
+    },
+    {
+      "id": "2b9ea64d3f4c",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Musk Says Tesla\u2019s AI5 Chip \u201cHopefully Reaches Volume Production in Q2 Next Year.\u201d Optimus Gets It First",
+      "url": "https://www.tikr.com/blog/musk-says-teslas-ai5-chip-hopefully-reaches-volume-production-in-q2-next-year-optimus-gets-it-first?ref=yahoofinance&tlnk=yf-261204-4g7q4rj6",
+      "published_at": "2026-12-04T17:34:57Z",
+      "score": 70,
+      "label": "bullish"
+    },
+    {
+      "id": "b1dc5768d1dc",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Musk Says Tesla\u2019s FSD Is \u201c7 Times Safer\u201d Than Human Drivers. That\u2019s a Long-Term Risk for Progressive and Allstate",
+      "url": "https://www.tikr.com/blog/musk-says-teslas-fsd-is-7-times-safer-than-human-drivers-thats-a-long-term-risk-for-progressive-and-allstate?ref=yahoofinance&tlnk=yf-261204-8xvxpj6x",
+      "published_at": "2026-12-04T17:24:27Z",
+      "score": 13,
       "label": "neutral"
     }
   ]
