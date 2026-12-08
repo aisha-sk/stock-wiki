@@ -2,19 +2,15 @@
   "schema_version": "1.1",
   "symbol": "NVDA",
   "name": "NVIDIA Corporation",
-  "generated_at": "2026-12-07T03:55:20Z",
+  "generated_at": "2026-12-08T07:25:04Z",
   "is_demo_data": false,
   "quote": {
-    "price": 138.81,
-    "change_pct": -7.81,
-    "as_of": "2026-12-04",
+    "price": 130.87,
+    "change_pct": -5.72,
+    "as_of": "2026-12-07",
     "currency": "USD"
   },
   "prices": [
-    {
-      "date": "2026-06-16",
-      "close": 206.85
-    },
     {
       "date": "2026-06-17",
       "close": 204.1
@@ -490,17 +486,21 @@
     {
       "date": "2026-12-04",
       "close": 138.81
+    },
+    {
+      "date": "2026-12-07",
+      "close": 130.87
     }
   ],
   "forecast": {
     "horizon_days": 5,
     "move": "large",
-    "prob_large": 0.8692,
-    "typical_move_pct": 3.502,
-    "confidence": 0.8692,
-    "made_at": "2026-12-07T03:55:20Z",
-    "as_of_date": "2026-12-04",
-    "target_date": "2026-12-11",
+    "prob_large": 0.8561,
+    "typical_move_pct": 3.5179,
+    "confidence": 0.8561,
+    "made_at": "2026-12-08T07:25:04Z",
+    "as_of_date": "2026-12-07",
+    "target_date": "2026-12-14",
     "model_name": "move-xgb",
     "model_version": "19"
   },
@@ -510,18 +510,18 @@
       {
         "source": "analysts",
         "display_name": "Wall Street analysts",
-        "score": 45,
+        "score": 46,
         "label": "bullish",
-        "doc_count": 63,
-        "note": "63 analysts, Dec 2026",
+        "doc_count": 64,
+        "note": "64 analysts, Dec 2026",
         "method": "ratings",
-        "previous_score": 45
+        "previous_score": 46
       },
       {
         "source": "news",
         "display_name": "News media",
-        "score": -14,
-        "label": "neutral",
+        "score": -28,
+        "label": "bearish",
         "doc_count": 50,
         "note": "50 articles, last 7 days",
         "method": "finbert",
@@ -529,312 +529,312 @@
       }
     ],
     "gap": {
-      "points": 59,
+      "points": 74,
       "most_bullish": "analysts",
       "most_bearish": "news",
-      "summary": "Wall Street analysts lean bullish while News media are neutral."
+      "summary": "Wall Street analysts lean bullish while News media lean bearish."
     }
   },
   "headlines": [
     {
-      "id": "d6069ea0fbc8",
+      "id": "49d82e318eb5",
       "source": "analysts",
       "publisher": "Yahoo Finance",
-      "title": "Consensus: 49 buy, 12 hold, 2 sell (Dec 2026)",
+      "title": "Consensus: 50 buy, 12 hold, 2 sell (Dec 2026)",
       "url": null,
-      "published_at": "2026-12-07T03:55:20Z",
-      "score": 45,
+      "published_at": "2026-12-08T07:25:04Z",
+      "score": 46,
       "label": "bullish"
     },
     {
-      "id": "8036b7820386",
+      "id": "de2543bbd649",
       "source": "news",
-      "publisher": "Investor's Business Daily",
-      "title": "Dow Jones Futures Fall As 23-Hour Stock Trading Begins; Nvidia In Focus",
-      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/?src=A00220&yptr=yahoo",
-      "published_at": "2026-12-07T03:49:48Z",
-      "score": -92,
+      "publisher": "AFP",
+      "title": "Asian stocks mostly rise after two-day drop but AI worries linger",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-two-025642471.html",
+      "published_at": "2026-12-08T07:12:24Z",
+      "score": -83,
       "label": "bearish"
     },
     {
-      "id": "1e859fce7740",
-      "source": "news",
-      "publisher": "Stocktwits",
-      "title": "INFQ, IONQ Stocks Rise Overnight: Two Quantum Computing Companies Won $34M In UK Government Contracts",
-      "url": "https://stocktwits.com/news-articles/markets/equity/infq-ionq-stocks-quantum-computing-infleqtion-ionq-uk-government-contracts/cN5W2QyR9tW",
-      "published_at": "2026-12-07T03:19:24Z",
-      "score": 87,
-      "label": "bullish"
-    },
-    {
-      "id": "6dfffcda22e9",
-      "source": "news",
-      "publisher": "Stocktwits",
-      "title": "Chamath Palihapitiya Bets Against Crypto As AI Advances \u2014 Burry Points To NVDA Jitters And Says Bitcoin Isn\u2019t Worth $1K",
-      "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/chamath-palihapitiya-bets-against-crypto-burry-nvda-jitters-bitcoin-worth/cN5W25lR9tg",
-      "published_at": "2026-12-07T03:10:32Z",
-      "score": -63,
-      "label": "bearish"
-    },
-    {
-      "id": "f4445e92785e",
-      "source": "news",
-      "publisher": "Reuters",
-      "title": "Shares slip in Asia, Nvidia saga keeps focus on AI risk",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/asia-shares-edge-down-wary-011220118.html",
-      "published_at": "2026-12-07T03:04:02Z",
-      "score": -90,
-      "label": "bearish"
-    },
-    {
-      "id": "3818de85ff38",
-      "source": "news",
-      "publisher": "Stocktwits",
-      "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn\u2019t Take Their Eyes Off These Stocks Last Week",
-      "url": "https://stocktwits.com/news-articles/markets/equity/ant-spcx-nvda-gme-dash-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cN5WRaER9t9",
-      "published_at": "2026-12-07T02:01:58Z",
-      "score": -8,
-      "label": "neutral"
-    },
-    {
-      "id": "9d8e68474bfa",
-      "source": "news",
-      "publisher": "Stocktwits",
-      "title": "Elon Musk Calls SpaceX\u2019s GPU Rental Offers \u2018Eye-Wateringly High\u2019 \u2014 Here\u2019s What CRWV And NBIS Are Charging",
-      "url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-spacex-gpu-rental-offers-eye-wateringly-high-what-crwv-nbis-charging/cN5WbRqR9tB",
-      "published_at": "2026-12-07T01:53:57Z",
-      "score": 5,
-      "label": "neutral"
-    },
-    {
-      "id": "adb1f12df536",
+      "id": "eb14f1f70a32",
       "source": "news",
       "publisher": "Motley Fool",
-      "title": "The Best 3 ETFs to Buy for 2027 That Don't Lean on AI Stocks",
-      "url": "https://www.fool.com/investing/2026/12/06/the-best-3-etfs-to-buy-for-2027-that-don-t-lean-on-ai-stocks/",
-      "published_at": "2026-12-07T01:33:02Z",
-      "score": 13,
+      "title": "Cathie Wood Goes Bargain Hunting: 2 Growth Stocks Ark Bought Last Quarter",
+      "url": "https://www.fool.com/investing/2026/12/08/cathie-wood-goes-bargain-hunting-2-growth-stocks-ark-bought-last-quarter/",
+      "published_at": "2026-12-08T06:55:02Z",
+      "score": 12,
       "label": "neutral"
     },
     {
-      "id": "bc55228fa0a8",
+      "id": "88aed3f0a631",
       "source": "news",
-      "publisher": "Bloomberg",
-      "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html",
-      "published_at": "2026-12-07T01:31:08Z",
-      "score": -94,
-      "label": "bearish"
+      "publisher": "Reuters",
+      "title": "Asian shares gain with central banks in focus; oil, Aussie dollar fall",
+      "url": "https://finance.yahoo.com/markets/articles/asian-shares-extend-slump-ai-014505982.html",
+      "published_at": "2026-12-08T06:49:39Z",
+      "score": 63,
+      "label": "bullish"
     },
     {
-      "id": "24373f15b326",
+      "id": "9a3838c8b8ac",
       "source": "news",
-      "publisher": "TIKR",
-      "title": "$1,000 in AMD 10 Years Ago Is Worth $52,889 Today. $1,000 in the S&P 500? Just $3,329",
-      "url": "https://www.tikr.com/blog/1000-in-amd-10-years-ago-is-worth-52889-today-1000-in-the-sp-500-just-3329?ref=yahoofinance&tlnk=yf-261206-c3x2vcvm",
-      "published_at": "2026-12-07T00:50:16Z",
+      "publisher": "Motley Fool",
+      "title": "Where Will Nvidia Stock Be in 5 Years?",
+      "url": "https://www.fool.com/investing/2026/12/08/where-will-nvidia-stock-be-in-5-years/",
+      "published_at": "2026-12-08T06:20:02Z",
       "score": -1,
       "label": "neutral"
     },
     {
-      "id": "74d299fe4c07",
-      "source": "news",
-      "publisher": "Investing.com",
-      "title": "U.S. stock index futures fall as markets weigh rate hike risks, Nvidia relief",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html",
-      "published_at": "2026-12-07T00:30:06Z",
-      "score": -95,
-      "label": "bearish"
-    },
-    {
-      "id": "ab50dd636c50",
+      "id": "1fb262239360",
       "source": "news",
       "publisher": "Simply Wall St.",
-      "title": "Zscaler (ZS) Unveils AI Guard To Inspect Live Audio Threats In Enterprise AI",
-      "url": "https://finance.yahoo.com/technology/ai/articles/zscaler-zs-unveils-ai-guard-001138553.html",
-      "published_at": "2026-12-07T00:11:38Z",
-      "score": 10,
-      "label": "neutral"
-    },
-    {
-      "id": "fee719af997f",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "SpaceX's 180-Day IPO Lockup Ends Dec. 8. Here's the Price at Which I Think the Stock Is a Buy.",
-      "url": "https://www.fool.com/investing/2026/12/06/spacex-s-180-day-ipo-lockup-ends-dec-8-here-s-the-price-at-which-i-think-the-stock-is-a-buy/",
-      "published_at": "2026-12-06T23:58:02Z",
-      "score": 3,
-      "label": "neutral"
-    },
-    {
-      "id": "9aa55e5714dd",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Goldman Warns of \u201cNot Enough Data Center Shells\u201d by 2028. Micron Has 75% of 2027 Sold",
-      "url": "https://www.tikr.com/blog/goldman-warns-of-not-enough-data-center-shells-by-2028-micron-has-75-of-2027-sold?ref=yahoofinance&tlnk=yf-261206-vgrg594j",
-      "published_at": "2026-12-06T23:35:15Z",
-      "score": -66,
-      "label": "bearish"
-    },
-    {
-      "id": "ffd64cf4490a",
-      "source": "news",
-      "publisher": "Barrons.com",
-      "title": "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week",
-      "url": "https://www.barrons.com/articles/stock-futures-23-hour-trading-fed-rate-nvidia-huang-c7e39ef0?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-06T23:27:00Z",
+      "title": "Infleqtion (INFQ) Lands \u00a314 Million UK Deal To Build A 1,000 Qubit Quantum Computer",
+      "url": "https://finance.yahoo.com/technology/ai/articles/infleqtion-infq-lands-14-million-060946138.html",
+      "published_at": "2026-12-08T06:09:46Z",
       "score": 72,
       "label": "bullish"
     },
     {
-      "id": "5bc3ff6a8cad",
+      "id": "2727d22b6bff",
       "source": "news",
-      "publisher": "Simply Wall St.",
-      "title": "Why Are Broadcom (AVGO) Shares Falling On AI Demand And Regulatory Worries?",
-      "url": "https://finance.yahoo.com/technology/ai/articles/why-broadcom-avgo-shares-falling-231315731.html",
-      "published_at": "2026-12-06T23:13:15Z",
-      "score": -96,
+      "publisher": "Benzinga",
+      "title": "Nvidia Faces Wednesday Filing Deadline as Some Directors Push for More Time: Report",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-faces-wednesday-filing-deadline-055118725.html",
+      "published_at": "2026-12-08T05:51:18Z",
+      "score": -76,
       "label": "bearish"
     },
     {
-      "id": "14e419f224a2",
+      "id": "6ee2332d7750",
+      "source": "news",
+      "publisher": "Stocktwits",
+      "title": "Nvidia 10-Q Delay: Some Board Members Reportedly Seek More Time Ahead Of Wednesday Deadline Amid Investor Lawsuit",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-10-q-delay-some-board-members-reportedly-seek-more-time-ahead-of-wednesday-deadline-amid-investor-lawsuit/cN50XwSR9uk",
+      "published_at": "2026-12-08T05:26:03Z",
+      "score": -94,
+      "label": "bearish"
+    },
+    {
+      "id": "3963845db2b1",
+      "source": "news",
+      "publisher": "Associated Press",
+      "title": "Asian stocks advance after Nvidia and other AI stocks drag Wall St lower",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-nvidia-other-051009080.html",
+      "published_at": "2026-12-08T05:10:09Z",
+      "score": -67,
+      "label": "bearish"
+    },
+    {
+      "id": "8434f70c79fc",
       "source": "news",
       "publisher": "BeInCrypto",
-      "title": "Cramer Says Jensen Huang Needs a Trump Pardon to Keep Running Nvidia",
-      "url": "https://beincrypto.com/cramer-jensen-huang-trump-pardon/",
-      "published_at": "2026-12-06T23:00:00Z",
-      "score": 6,
-      "label": "neutral"
-    },
-    {
-      "id": "d26e82abd47c",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Prediction: Here's Where I Expect the Stock Market to Finish 2027",
-      "url": "https://www.fool.com/investing/2026/12/06/prediction-here-s-where-i-expect-the-stock-market-to-finish-2027/",
-      "published_at": "2026-12-06T22:27:02Z",
-      "score": 3,
-      "label": "neutral"
-    },
-    {
-      "id": "835dd332dc9f",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Why AI Wiz Turned Hedge Fund Manager Leopold Aschenbrenner is Bearish on Nvidia and Bullish on These AI Stocks",
-      "url": "https://www.fool.com/investing/2026/12/06/why-ai-wiz-turned-hedge-fund-manager-leopold-aschenbrenner-is-bearish-on-nvidia-and-bullish-on-these-ai-stocks/",
-      "published_at": "2026-12-06T22:20:02Z",
-      "score": -13,
-      "label": "neutral"
-    },
-    {
-      "id": "ba8e13535b11",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Nvidia Turned $1,000 Into $62,810 in 10 Years, Even After Falling 42% Since October",
-      "url": "https://www.tikr.com/blog/nvidia-turned-1000-into-62484-in-10-years-even-after-falling-42-since-october?ref=yahoofinance&tlnk=yf-261206-9wx5hrm6",
-      "published_at": "2026-12-06T22:06:25Z",
-      "score": -26,
+      "title": "Is AMD Stock Facing a China Problem Like Nvidia? Analysts Say No",
+      "url": "https://beincrypto.com/amd-stock-china-risk-nvidia/",
+      "published_at": "2026-12-08T05:04:00Z",
+      "score": -89,
       "label": "bearish"
     },
     {
-      "id": "9002a65f0a8d",
+      "id": "7d3ebcd36a4c",
       "source": "news",
-      "publisher": "Bloomberg",
-      "title": "Macro Hedge Funds Just Couldn\u2019t Resist the AI Stock Boom",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/macro-hedge-funds-just-couldn-220029703.html",
-      "published_at": "2026-12-06T22:00:29Z",
+      "publisher": "Benzinga",
+      "title": "Nvidia Board Sued Over Jensen Huang\u2019s Return as Investor Says CEO\u2019s \u2018Word Is Now in Question\u2019",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-board-sued-over-jensen-045109515.html",
+      "published_at": "2026-12-08T04:51:09Z",
+      "score": -89,
+      "label": "bearish"
+    },
+    {
+      "id": "ee0e4049c905",
+      "source": "news",
+      "publisher": "Stocktwits",
+      "title": "Cathie Wood\u2019s ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal",
+      "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-invest-buys-amd-shares-advanced-micro-devices-physical-ai-robotec/cN50fjSR9u1",
+      "published_at": "2026-12-08T04:35:51Z",
+      "score": 39,
+      "label": "bullish"
+    },
+    {
+      "id": "fd9efa61161a",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Prediction: Dec. 9 Will Be a Huge Day for Nvidia Investors",
+      "url": "https://www.fool.com/investing/2026/12/07/prediction-dec-9-could-be-a-huge-day-for-nvidia-investors/",
+      "published_at": "2026-12-08T04:35:02Z",
+      "score": 16,
+      "label": "neutral"
+    },
+    {
+      "id": "0869316eb6a4",
+      "source": "news",
+      "publisher": "Investor's Business Daily",
+      "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
+      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-bearish-signal-tesla-nvidia-anthropic-crowdstrike-big-losers/?src=A00220&yptr=yahoo",
+      "published_at": "2026-12-08T04:16:20Z",
+      "score": 9,
+      "label": "neutral"
+    },
+    {
+      "id": "4ddfcb02e4c3",
+      "source": "news",
+      "publisher": "Stocktwits",
+      "title": "Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-struggle-to-rebound-after-tech-rout-on-ai-jitters-fed-rate-hike-concerns-tsla-oklo-cogt-soxx-in-focus/cN50ak1R9uW",
+      "published_at": "2026-12-08T03:59:24Z",
+      "score": -72,
+      "label": "bearish"
+    },
+    {
+      "id": "6d0f6988fe47",
+      "source": "news",
+      "publisher": "Investing.com",
+      "title": "Asia stocks rise cautiously as AI jitters persist; RBA holds rates",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-mixed-ai-jitters-033832783.html",
+      "published_at": "2026-12-08T03:38:32Z",
+      "score": 60,
+      "label": "bullish"
+    },
+    {
+      "id": "602a29b97947",
+      "source": "news",
+      "publisher": "TheStreet",
+      "title": "Micron's big run hits a surprising speed bump",
+      "url": "https://www.thestreet.com/investing/stocks/micron-big-run-hits-surprising-speed-bump",
+      "published_at": "2026-12-08T03:33:00Z",
+      "score": 74,
+      "label": "bullish"
+    },
+    {
+      "id": "9047b8b096f5",
+      "source": "news",
+      "publisher": "Benzinga",
+      "title": "Nvidia Lawyer Saw \u2018No Red Flags\u2019 On Megaspeed, Where Alleged Chinese Intelligence-Linked Alice Huang Worked",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-lawyer-saw-no-red-032923851.html",
+      "published_at": "2026-12-08T03:29:23Z",
+      "score": -70,
+      "label": "bearish"
+    },
+    {
+      "id": "521be6ebf302",
+      "source": "news",
+      "publisher": "Investing.com",
+      "title": "Some Nvidia directors want more time to submit delayed 10-Q, Semafor reports",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-directors-want-more-time-032745864.html",
+      "published_at": "2026-12-08T03:27:45Z",
+      "score": -19,
+      "label": "neutral"
+    },
+    {
+      "id": "70e26305f887",
+      "source": "news",
+      "publisher": "The Wall Street Journal",
+      "title": "How Jensen Huang and His Top Lawyer Differed in Their Testimony",
+      "url": "https://www.wsj.com/politics/policy/how-jensen-huang-and-his-top-lawyer-differed-in-their-testimony-1bf584b8?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-08T03:24:00Z",
+      "score": -14,
+      "label": "neutral"
+    },
+    {
+      "id": "23976144b37c",
+      "source": "news",
+      "publisher": "Simply Wall St.",
+      "title": "Why NVIDIA Fell Even As Profit Rose",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-nvidia-fell-even-profit-031900215.html",
+      "published_at": "2026-12-08T03:19:00Z",
+      "score": -82,
+      "label": "bearish"
+    },
+    {
+      "id": "23da606c0c01",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "\u2018I Think Jensen Needs to Resign,\u2019 Suze Orman Says, and She Just Bet Her Nvidia Shares Are Worth More Than the CEO Running the Company. Here\u2019s What Selling Would Cost a 68-Year-Old With $250,000 in the Stock",
+      "url": "https://247wallst.com/investing/2026/12/07/i-think-jensen-needs-to-resign-suze-orman-says-and-she-just-bet-her-nvidia-shares-are-worth-more-than-the-ceo-running-the-company-heres-what-selling-would-cost-a-68-year-old-with-250000-in/",
+      "published_at": "2026-12-08T03:13:00Z",
+      "score": -35,
+      "label": "bearish"
+    },
+    {
+      "id": "ef1773a51418",
+      "source": "news",
+      "publisher": "TheStreet",
+      "title": "Why CoreWeave, not Microsoft, takes Bloomberg's deepest cut",
+      "url": "https://www.thestreet.com/investing/why-coreweave-not-microsoft-takes-deepest-cut",
+      "published_at": "2026-12-08T03:03:00Z",
+      "score": 0,
+      "label": "neutral"
+    },
+    {
+      "id": "7123c7fbe359",
+      "source": "news",
+      "publisher": "TheStreet",
+      "title": "Why one Nvidia bull keeps less tech than the S&P 500",
+      "url": "https://www.thestreet.com/investing/why-one-nvidia-bull-keeps-less-tech-than-the-sp-500",
+      "published_at": "2026-12-08T02:57:57Z",
       "score": -6,
       "label": "neutral"
     },
     {
-      "id": "ece8c5acc79e",
+      "id": "b5569a606f03",
       "source": "news",
       "publisher": "Motley Fool",
-      "title": "These 2 Stocks Dropped in 2026. Here\u2019s Why They Could Bounce Back Next Year",
-      "url": "https://www.fool.com/investing/2026/12/06/these-2-stocks-dropped-in-2026-here-s-why-they-could-bounce-back-next-year/",
-      "published_at": "2026-12-06T21:50:02Z",
-      "score": -63,
+      "title": "Here's Why Tesla Stock Crashed Today",
+      "url": "https://www.fool.com/investing/2026/12/07/why-tesla-stock-crashed-today/",
+      "published_at": "2026-12-08T02:48:57Z",
+      "score": -34,
       "label": "bearish"
     },
     {
-      "id": "4a125aa4910d",
+      "id": "eb810ad8a352",
       "source": "news",
-      "publisher": "Motley Fool",
-      "title": "1 Reason Alphabet Could Be the Best Quantum Computing Stock to Buy Before 2027",
-      "url": "https://www.fool.com/investing/2026/12/06/1-reason-alphabet-could-be-the-best-quantum-computing-stock-to-buy-before-2027/",
-      "published_at": "2026-12-06T21:50:02Z",
-      "score": 25,
-      "label": "bullish"
+      "publisher": "Stocktwits",
+      "title": "NVDA Dips 14% In December: Nvidia Lawyer Reveals Chipmaker Did Not Inform OEMs After Blacklisting Megaspeed, Blocked Some Super Micro Deals",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nvda-dips-14-in-december-nvidia-lawyer-reveals-chipmaker-did-not-inform-oe-ms-after-blacklisting-megaspeed-blocked-some-super-micro-deals/cN50Jj0R9u9",
+      "published_at": "2026-12-08T02:43:28Z",
+      "score": -95,
+      "label": "bearish"
     },
     {
-      "id": "ddf03d0cfc8b",
+      "id": "5968aaf71e14",
       "source": "news",
       "publisher": "Motley Fool",
-      "title": "Is Sandisk Stock a Buy Right Now?",
-      "url": "https://www.fool.com/investing/2026/12/06/is-sandisk-stock-a-buy-right-now/",
-      "published_at": "2026-12-06T20:35:02Z",
-      "score": 2,
+      "title": "Where Will SpaceX and Anthropic Stock Trade in 2027? Here's What 5 Blockbuster IPOs Can Tell Us.",
+      "url": "https://www.fool.com/investing/2026/12/07/where-will-spacex-and-anthropic-stock-trade-in-2027-here-s-what-5-blockbuster-ipos-can-tell-us/",
+      "published_at": "2026-12-08T02:22:02Z",
+      "score": 1,
       "label": "neutral"
     },
     {
-      "id": "9a58fb99c113",
+      "id": "c7db3a1fa5b6",
       "source": "news",
       "publisher": "Motley Fool",
-      "title": "1 Reason IBM Could Be the Best Quantum Computing Stock to Buy Before 2027",
-      "url": "https://www.fool.com/investing/2026/12/06/1-reason-ibm-could-be-the-best-quantum-computing-stock-to-buy-before-2027/",
-      "published_at": "2026-12-06T20:33:02Z",
-      "score": 31,
-      "label": "bullish"
-    },
-    {
-      "id": "03353709b269",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Nvidia Is Expected to Miss Its 10-Q Deadline. Here's What Happened the Last Time, in 2006.",
-      "url": "https://www.fool.com/investing/2026/12/06/nvidia-is-expected-to-miss-its-10-q-deadline-here-s-what-happened-the-last-time-in-2006/",
-      "published_at": "2026-12-06T20:15:47Z",
-      "score": -25,
-      "label": "bearish"
-    },
-    {
-      "id": "bbcec7d77885",
-      "source": "news",
-      "publisher": "The Wall Street Journal",
-      "title": "CIA Director Says Putin Doesn\u2019t Want Peace in Ukraine for Now, Despite Trump Hopes",
-      "url": "https://www.wsj.com/world/russia/cia-director-says-putin-doesnt-want-peace-in-ukraine-for-now-despite-trump-hopes-cb80c0a1?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-06T20:13:00Z",
-      "score": -20,
-      "label": "bearish"
-    },
-    {
-      "id": "4881b420fccf",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Walmart and Costco Trade at 40-50x, Micron at 4x. D.A. Wallach Sees \u201cTremendous Undervaluation\u201d",
-      "url": "https://www.tikr.com/blog/walmart-and-costco-trade-at-40-50x-micron-at-4x-d-a-wallach-sees-tremendous-undervaluation?ref=yahoofinance&tlnk=yf-261206-686rq66v",
-      "published_at": "2026-12-06T19:50:58Z",
-      "score": 24,
-      "label": "bullish"
-    },
-    {
-      "id": "4ad5dd73739b",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "2 Healthcare Stocks That Keep Raising Guidance \u2014 and Why Many Investors Keep Ignoring Them",
-      "url": "https://www.fool.com/investing/2026/12/06/2-healthcare-stocks-that-keep-raising-guidance-and-why-many-investors-keep-ignoring-them/",
-      "published_at": "2026-12-06T19:35:02Z",
-      "score": -7,
+      "title": "Warren Buffett Sold All of Berkshire's Airline Stocks in 2020. Berkshire Now Owns About $5.4 Billion of Delta Air Lines.",
+      "url": "https://www.fool.com/investing/2026/12/07/warren-buffett-sold-all-of-berkshires-airline-stocks-in-2020-berkshire-now-owns-about-54-billion-of-delta-air-lines/",
+      "published_at": "2026-12-08T01:20:02Z",
+      "score": -1,
       "label": "neutral"
     },
     {
-      "id": "93e90da5df6d",
+      "id": "a91ebb1b7586",
       "source": "news",
       "publisher": "Motley Fool",
-      "title": "1 Reason Quantum Computing Inc. (QUBT) Could Be the Best Quantum Computing Stock to Buy Before 2027",
-      "url": "https://www.fool.com/investing/2026/12/06/1-reason-quantum-computing-inc-qubt-could-be-the-best-quantum-computing-stock-to-buy-before-2027/",
-      "published_at": "2026-12-06T19:31:36Z",
-      "score": 68,
+      "title": "Prediction: A $5,000 Investment in Nvidia Stock Today Will Be Worth This Much by 2030, According to a Wall Street Analyst",
+      "url": "https://www.fool.com/investing/2026/12/07/prediction-a-usd5-000-investment-in-nvidia-stock-today-will-be-worth-this-much-by-2030-according-to-a-wall-street-analyst/",
+      "published_at": "2026-12-08T01:20:02Z",
+      "score": 44,
       "label": "bullish"
+    },
+    {
+      "id": "643f55da24ea",
+      "source": "news",
+      "publisher": "Reuters",
+      "title": "Takeaways from Nvidia lawyer's testimony on China chip sales",
+      "url": "https://uk.finance.yahoo.com/news/takeaways-nvidia-lawyers-testimony-china-004906129.html",
+      "published_at": "2026-12-08T00:58:33Z",
+      "score": 4,
+      "label": "neutral"
     }
   ]
 }
