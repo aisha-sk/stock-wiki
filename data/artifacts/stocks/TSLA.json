@@ -2,19 +2,15 @@
   "schema_version": "1.1",
   "symbol": "TSLA",
   "name": "Tesla, Inc.",
-  "generated_at": "2026-12-08T07:25:04Z",
+  "generated_at": "2026-12-09T06:23:13Z",
   "is_demo_data": false,
   "quote": {
-    "price": 368.12,
-    "change_pct": -10.36,
-    "as_of": "2026-12-07",
+    "price": 364.7,
+    "change_pct": -0.93,
+    "as_of": "2026-12-08",
     "currency": "USD"
   },
   "prices": [
-    {
-      "date": "2026-06-17",
-      "close": 396.38
-    },
     {
       "date": "2026-06-18",
       "close": 400.49
@@ -490,17 +486,21 @@
     {
       "date": "2026-12-07",
       "close": 368.12
+    },
+    {
+      "date": "2026-12-08",
+      "close": 364.7
     }
   ],
   "forecast": {
     "horizon_days": 5,
     "move": "large",
-    "prob_large": 0.6518,
-    "typical_move_pct": 3.5179,
-    "confidence": 0.6518,
-    "made_at": "2026-12-08T07:25:04Z",
-    "as_of_date": "2026-12-07",
-    "target_date": "2026-12-14",
+    "prob_large": 0.555,
+    "typical_move_pct": 3.5236,
+    "confidence": 0.555,
+    "made_at": "2026-12-09T06:23:13Z",
+    "as_of_date": "2026-12-08",
+    "target_date": "2026-12-15",
     "model_name": "move-xgb",
     "model_version": "19"
   },
@@ -510,7 +510,7 @@
       {
         "source": "analysts",
         "display_name": "Wall Street analysts",
-        "score": 29,
+        "score": 22,
         "label": "bullish",
         "doc_count": 45,
         "note": "45 analysts, Dec 2026",
@@ -520,8 +520,8 @@
       {
         "source": "news",
         "display_name": "News media",
-        "score": -39,
-        "label": "bearish",
+        "score": -17,
+        "label": "neutral",
         "doc_count": 50,
         "note": "50 articles, last 7 days",
         "method": "finbert",
@@ -529,312 +529,312 @@
       }
     ],
     "gap": {
-      "points": 68,
+      "points": 39,
       "most_bullish": "analysts",
       "most_bearish": "news",
-      "summary": "Wall Street analysts lean bullish while News media lean bearish."
+      "summary": "Wall Street analysts lean bullish while News media are neutral."
     }
   },
   "headlines": [
     {
-      "id": "04e2e682fcea",
+      "id": "024148fa9e45",
       "source": "analysts",
       "publisher": "Yahoo Finance",
-      "title": "Consensus: 21 buy, 23 hold, 1 sell (Dec 2026)",
+      "title": "Consensus: 20 buy, 22 hold, 3 sell (Dec 2026)",
       "url": null,
-      "published_at": "2026-12-08T07:25:04Z",
-      "score": 29,
+      "published_at": "2026-12-09T06:23:13Z",
+      "score": 22,
       "label": "bullish"
     },
     {
-      "id": "eb14f1f70a32",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Cathie Wood Goes Bargain Hunting: 2 Growth Stocks Ark Bought Last Quarter",
-      "url": "https://www.fool.com/investing/2026/12/08/cathie-wood-goes-bargain-hunting-2-growth-stocks-ark-bought-last-quarter/",
-      "published_at": "2026-12-08T06:55:02Z",
-      "score": 12,
-      "label": "neutral"
-    },
-    {
-      "id": "003283235875",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Musk Says Some Called Tesla\u2019s Semi \u201cImpossible.\u201d Its Factory Now Aims for 50,000 a Year. Paccar Should Pay Attention",
-      "url": "https://www.tikr.com/blog/musk-says-some-called-teslas-semi-impossible-its-factory-now-aims-for-50000-a-year-paccar-should-pay-attention?ref=yahoofinance&tlnk=yf-261208-qc73hh6r",
-      "published_at": "2026-12-08T06:51:29Z",
-      "score": 5,
-      "label": "neutral"
-    },
-    {
-      "id": "88aed3f0a631",
-      "source": "news",
-      "publisher": "Reuters",
-      "title": "Asian shares gain with central banks in focus; oil, Aussie dollar fall",
-      "url": "https://finance.yahoo.com/markets/articles/asian-shares-extend-slump-ai-014505982.html",
-      "published_at": "2026-12-08T06:49:39Z",
-      "score": 63,
-      "label": "bullish"
-    },
-    {
-      "id": "758b59a29f9a",
-      "source": "news",
-      "publisher": "The Wall Street Journal",
-      "title": "Asian Stocks Broadly Gain, Shrugging off Wall Street Losses",
-      "url": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-after-tesla-spacex-merger-talks-collapse-d99d421d?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-08T06:43:00Z",
-      "score": -12,
-      "label": "neutral"
-    },
-    {
-      "id": "a47c27e0faec",
-      "source": "news",
-      "publisher": "Stocktwits",
-      "title": "TSLA Stock Turns Green Overnight: Tesla\u2019s Price Tag Reportedly Stalled SpaceX Merger \u2014 ARK Sees Talks Resuming After Earnings",
-      "url": "https://stocktwits.com/news-articles/markets/equity/tsla-stock-tesla-price-tag-stalled-spacex-merger-ark-talks-resuming-earnings/cN50flPR9uS",
-      "published_at": "2026-12-08T04:36:50Z",
-      "score": -52,
-      "label": "bearish"
-    },
-    {
-      "id": "a9a83f993d5d",
-      "source": "news",
-      "publisher": "Benzinga",
-      "title": "'Elon Likes to Tweet Everything': Ross Gerber Says Musk Sank Merger as $105 Billion SpaceX Unlock Nears",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/elon-likes-tweet-everything-ross-042238728.html",
-      "published_at": "2026-12-08T04:22:38Z",
-      "score": 6,
-      "label": "neutral"
-    },
-    {
-      "id": "0869316eb6a4",
+      "id": "b4ec6810eaa9",
       "source": "news",
       "publisher": "Investor's Business Daily",
-      "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
-      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-bearish-signal-tesla-nvidia-anthropic-crowdstrike-big-losers/?src=A00220&yptr=yahoo",
-      "published_at": "2026-12-08T04:16:20Z",
-      "score": 9,
-      "label": "neutral"
-    },
-    {
-      "id": "dfef7d3fa4ab",
-      "source": "news",
-      "publisher": "BeInCrypto",
-      "title": "Why the Tesla-SpaceX Merger Failed and What Comes Next for Both",
-      "url": "https://beincrypto.com/why-tesla-spacex-merger-failed/",
-      "published_at": "2026-12-08T04:00:00Z",
-      "score": -3,
-      "label": "neutral"
-    },
-    {
-      "id": "4ddfcb02e4c3",
-      "source": "news",
-      "publisher": "Stocktwits",
-      "title": "Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus",
-      "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-struggle-to-rebound-after-tech-rout-on-ai-jitters-fed-rate-hike-concerns-tsla-oklo-cogt-soxx-in-focus/cN50ak1R9uW",
-      "published_at": "2026-12-08T03:59:24Z",
-      "score": -72,
+      "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
+      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-stocks-bounce-fed-rate-hike-nvidia-10-q/?src=A00220&yptr=yahoo",
+      "published_at": "2026-12-09T04:05:55Z",
+      "score": -81,
       "label": "bearish"
     },
     {
-      "id": "87d837fdb33e",
-      "source": "news",
-      "publisher": "Insider Monkey",
-      "title": "Tesla (TSLA) Shares Just Hit a Speed Bump. Here\u2019s What Went Wrong",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-shares-just-hit-034109640.html",
-      "published_at": "2026-12-08T03:41:09Z",
-      "score": 1,
-      "label": "neutral"
-    },
-    {
-      "id": "a8117c8e49ba",
+      "id": "442d2f3ec915",
       "source": "news",
       "publisher": "Motley Fool",
-      "title": "Tesla Stock Plunged After the SpaceX Merger Talks Ended. History Says What Usually Follows a Drop This Steep.",
-      "url": "https://www.fool.com/investing/2026/12/07/tesla-stock-plunged-after-the-spacex-merger-talks-ended-history-says-what-usually-follows-a-drop-this-steep/",
-      "published_at": "2026-12-08T02:57:02Z",
-      "score": -95,
-      "label": "bearish"
-    },
-    {
-      "id": "b5569a606f03",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Here's Why Tesla Stock Crashed Today",
-      "url": "https://www.fool.com/investing/2026/12/07/why-tesla-stock-crashed-today/",
-      "published_at": "2026-12-08T02:48:57Z",
-      "score": -34,
-      "label": "bearish"
-    },
-    {
-      "id": "67b3af41b027",
-      "source": "news",
-      "publisher": "Stocktwits",
-      "title": "TSLA Stock \u2018Definitely Moving Lower\u2019 Without SpaceX Deal, Analyst Warns \u2014 CFO Plans Share Sale, Retail Sees More Long-Term Trouble",
-      "url": "https://stocktwits.com/news-articles/markets/equity/tsla-stock-lower-without-spacex-deal-analyst-cfo-share-sale-retail-trouble/cN507wKR9uI",
-      "published_at": "2026-12-08T02:18:49Z",
-      "score": -86,
-      "label": "bearish"
-    },
-    {
-      "id": "75f6e91adc68",
-      "source": "news",
-      "publisher": "The Wall Street Journal",
-      "title": "A Valuation Hurdle Torpedoed the Tesla-SpaceX Merger at the 11th Hour",
-      "url": "https://www.wsj.com/business/deals/a-valuation-hurdle-torpedoed-the-tesla-spacex-merger-at-the-11th-hour-9f34f42c?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-08T02:00:00Z",
-      "score": -93,
-      "label": "bearish"
-    },
-    {
-      "id": "0a4e4be67658",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Musk Pitches Tesla Owners Renting Out Their Cars Like \u201cUber and Airbnb.\u201d Hertz Should Pay Attention",
-      "url": "https://www.tikr.com/blog/musk-pitches-tesla-owners-renting-out-their-cars-like-uber-and-airbnb-hertz-should-pay-attention?ref=yahoofinance&tlnk=yf-261207-mr6qm3jx",
-      "published_at": "2026-12-08T01:40:51Z",
-      "score": 5,
+      "title": "The SpaceX and Tesla Merger Is Dead. Here's Why SpaceX Is Better Off by Itself in 2027.",
+      "url": "https://www.fool.com/investing/2026/12/08/the-spacex-and-tesla-merger-is-dead-here-s-why-spacex-is-better-off-by-itself-in-2027/",
+      "published_at": "2026-12-09T03:41:02Z",
+      "score": -8,
       "label": "neutral"
     },
     {
-      "id": "9817cff0f95a",
-      "source": "news",
-      "publisher": "Barrons.com",
-      "title": "Review & Preview: Tech Turbulence",
-      "url": "https://www.barrons.com/articles/nvidia-spacex-tesla-musk-review-preview-b6a3a187?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-08T00:55:00Z",
-      "score": 1,
-      "label": "neutral"
-    },
-    {
-      "id": "506e0837ae51",
+      "id": "5998da14c679",
       "source": "news",
       "publisher": "Stocktwits",
-      "title": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla \u2014  NVDA, TSLA, SPCX, MSFT In Focus",
-      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-pulled-down-by-weakness-in-nvidia-tesla-nvda-tsla-spcx-msft-in-focus/cN503npR9uc",
-      "published_at": "2026-12-08T00:17:14Z",
-      "score": -96,
-      "label": "bearish"
-    },
-    {
-      "id": "e77f2e176f7b",
-      "source": "news",
-      "publisher": "The Wall Street Journal",
-      "title": "The Feedback Loops and Risky Bets Driving the Stock Market\u2019s Wild Swings",
-      "url": "https://www.wsj.com/finance/stocks/twitchy-trading-strategies-are-fueling-market-volatility-97028ea6?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-08T00:00:00Z",
-      "score": -40,
-      "label": "bearish"
-    },
-    {
-      "id": "46fa1ba0d303",
-      "source": "news",
-      "publisher": "TheStreet",
-      "title": "Elon Musk sends strong signal to Tesla and SpaceX stock investors",
-      "url": "https://www.thestreet.com/investing/stocks/elon-musk-tesla-spacex-stock-signal",
-      "published_at": "2026-12-08T00:00:00Z",
-      "score": 85,
+      "title": "SpaceX CFO Sees A Future With Tesla Even Without A \u2018Marriage\u2019 \u2014 One Investor Says 30% Premium Is Still Possible",
+      "url": "https://stocktwits.com/news-articles/markets/equity/spacex-cfo-future-tesla-without-marriage-investor-premium-still-possible/cN5jLD4R9vP",
+      "published_at": "2026-12-09T02:13:33Z",
+      "score": 80,
       "label": "bullish"
     },
     {
-      "id": "0c0fcd9ec36c",
+      "id": "7512b7831c47",
       "source": "news",
-      "publisher": "TIKR",
-      "title": "Tesla\u2019s $29,990 Cybercab \u201cOnly Moves With a $299-a-Month Subscription,\u201d per Electrek. Problem for Consumers, Recurring Revenue for Tesla",
-      "url": "https://www.tikr.com/blog/teslas-29990-cybercab-only-moves-with-a-299-a-month-subscription-per-electrek-problem-for-consumers-recurring-revenue-for-tesla?ref=yahoofinance&tlnk=yf-261207-5f8856vq",
-      "published_at": "2026-12-07T23:39:51Z",
-      "score": 4,
+      "publisher": "Stocktwits",
+      "title": "S&P 500, Nasdaq, Dow Stage Mild Comeback As Investors Brace For Fed Decision \u2014 NVDA, ANT, TSLA, LULU In Focus",
+      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-dow-stage-mild-comeback-as-investors-brace-for-fed-decision-nvda-ant-tsla-lulu-in-focus/cN5jWvGR9vT",
+      "published_at": "2026-12-09T01:35:10Z",
+      "score": -1,
       "label": "neutral"
     },
     {
-      "id": "fbd4c57b2cfa",
+      "id": "1330ce3d0f28",
+      "source": "news",
+      "publisher": "Insider Monkey",
+      "title": "Here\u2019s Why You Should Buy Tesla (TSLA) Heading into 2027",
+      "url": "https://finance.yahoo.com/technology/ai/articles/why-buy-tesla-tsla-heading-002054328.html",
+      "published_at": "2026-12-09T00:20:54Z",
+      "score": 8,
+      "label": "neutral"
+    },
+    {
+      "id": "3a294465e9c4",
+      "source": "news",
+      "publisher": "TechCrunch",
+      "title": "Elon Musk\u2019s Tesla-SpaceX mega-merger was never going to add up",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-tesla-spacex-mega-235444239.html",
+      "published_at": "2026-12-08T23:54:44Z",
+      "score": -1,
+      "label": "neutral"
+    },
+    {
+      "id": "d623c6d9c4d4",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Why Shares in SpaceX Popped Higher Today (Hint: It's Tesla Related)",
+      "url": "https://www.fool.com/investing/2026/12/08/why-shares-in-spacex-popped-higher-today-hint-it-s-tesla-related/",
+      "published_at": "2026-12-08T22:51:45Z",
+      "score": 64,
+      "label": "bullish"
+    },
+    {
+      "id": "d05fce439c81",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Tesla\u2019s China Business Was \u201cat the Epicenter\u201d of the SpaceX Deal\u2019s Collapse, per William Blair. Gary Black Disagrees",
+      "url": "https://www.tikr.com/blog/teslas-china-business-was-at-the-epicenter-of-the-spacex-deals-collapse-per-william-blair-gary-black-disagrees?ref=yahoofinance&tlnk=yf-261208-vmffc5g5",
+      "published_at": "2026-12-08T22:35:28Z",
+      "score": -63,
+      "label": "bearish"
+    },
+    {
+      "id": "dd5e1b18cadd",
       "source": "news",
       "publisher": "Stocktwits",
-      "title": "Tesla Battery Chief Reportedly Exits As Cell Constraints Persist, SpaceX Merger Talks Collapse",
-      "url": "https://stocktwits.com/news-articles/markets/equity/tesla-battery-chief-reportedly-exits-as-cell-constraints-persist-space-x-merger-talks-collapse/cN5WUsIR9uR",
-      "published_at": "2026-12-07T23:34:40Z",
+      "title": "Tesla-SpaceX Merger Fallout An Arithmetic Problem, Sequoia\u2019s Maguire Says",
+      "url": "https://stocktwits.com/news-articles/markets/equity/tesla-space-x-merger-fallout-an-arithmetic-problem-sequoia-s-maguire-says/cN5KcpeR9Hy",
+      "published_at": "2026-12-08T22:11:01Z",
       "score": -91,
       "label": "bearish"
     },
     {
-      "id": "490af68b6ab1",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "SpaceX Dodged the Tesla Deal. Does That Make Its Stock a Buy?",
-      "url": "https://www.fool.com/investing/2026/12/07/spacex-dodged-tesla-deal-does-that-make-its-stock-a-buy/",
-      "published_at": "2026-12-07T23:05:55Z",
-      "score": 5,
-      "label": "neutral"
-    },
-    {
-      "id": "3b856c2b3c06",
+      "id": "beba9e950351",
       "source": "news",
       "publisher": "The Wall Street Journal",
-      "title": "U.S. Stocks Fall as Flight From Tech Continues",
-      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-flight-from-tech-continues-46639942?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-07T23:01:00Z",
-      "score": -96,
-      "label": "bearish"
-    },
-    {
-      "id": "322efcc1cf9a",
-      "source": "news",
-      "publisher": "The Wall Street Journal",
-      "title": "SpaceX, Tesla Call Off Talks to Execute Largest Merger in History",
-      "url": "https://www.wsj.com/business/spacex-tesla-stop-merger-talks-d258a995?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-07T22:53:00Z",
-      "score": -21,
-      "label": "bearish"
-    },
-    {
-      "id": "d99fcb26553f",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Is Baird Wrong to Give Up on Tesla? Wall Street Still Sees $423",
-      "url": "https://www.tikr.com/blog/is-baird-wrong-to-give-up-on-tesla-wall-street-still-sees-423?ref=yahoofinance&tlnk=yf-261207-mmvjjhx4",
-      "published_at": "2026-12-07T22:50:18Z",
-      "score": 1,
-      "label": "neutral"
-    },
-    {
-      "id": "21eb4a8de6a4",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Waymo\u2019s Sensor Stack Is \u201can Albatross,\u201d Says Top VC Steve Jurvetson. That\u2019s a Warning for Alphabet",
-      "url": "https://www.tikr.com/blog/waymos-sensor-stack-is-an-albatross-says-top-vc-steve-jurvetson-thats-a-warning-for-alphabet?ref=yahoofinance&tlnk=yf-261207-rcgcm9pp",
-      "published_at": "2026-12-07T22:43:07Z",
+      "title": "Stocks to Watch Recap: Nvidia, SpaceX, Toll Brothers, Microsoft",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026/card/stocks-to-watch-nvidia-spacex-toll-brothers-Uiz6iFvXkGxuY8QCZwAy?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-08T22:02:00Z",
       "score": 3,
       "label": "neutral"
     },
     {
-      "id": "96b877a66c29",
+      "id": "f275dd517236",
       "source": "news",
       "publisher": "Motley Fool",
-      "title": "SpaceX and Tesla Back Away From $3 Trillion Merger Talks. Here's What a $10,000 Investment Across Both Stocks Could Be Worth by 2030 Anyway.",
-      "url": "https://www.fool.com/investing/2026/12/07/spacex-and-tesla-back-away-from-usd3-trillion-merger-talks-here-s-what-a-usd10-000-investment-across-both-stocks-could-be-worth-by-2030-anyway/",
-      "published_at": "2026-12-07T22:42:02Z",
+      "title": "Tesla Is Selling a $29,990 Robotaxi With a $299 Monthly Fee. Here's the Math That Matters for Shareholders.",
+      "url": "https://www.fool.com/investing/2026/12/08/tesla-is-selling-a-29990-robotaxi-with-a-299-monthly-fee-heres-the-math-that-matters-for-shareholders/",
+      "published_at": "2026-12-08T21:50:01Z",
+      "score": 0,
+      "label": "neutral"
+    },
+    {
+      "id": "47b484348112",
+      "source": "news",
+      "publisher": "Investor's Business Daily",
+      "title": "Stock Market Today: Dow's Gains Exceed 300 Points; Cybersecurity Companies Flying High",
+      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-meeting-nvidia-nvda-tesla-tsla/?src=A00220&yptr=yahoo",
+      "published_at": "2026-12-08T21:39:36Z",
+      "score": 76,
+      "label": "bullish"
+    },
+    {
+      "id": "4af4c0a67c7f",
+      "source": "news",
+      "publisher": "The Wall Street Journal",
+      "title": "Markets Waver As Fed Decision Looms",
+      "url": "https://www.wsj.com/finance/stocks/markets-waver-as-fed-decision-looms-c8ae5913?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-08T21:37:00Z",
+      "score": -68,
+      "label": "bearish"
+    },
+    {
+      "id": "446dca9f0e61",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "SpaceX\u2019s 180-Day Lockup Ends: $102 Billion of Stock Can Trade Tomorrow, Days After Tesla Merger Talks Died",
+      "url": "https://www.tikr.com/blog/spacexs-180-day-lockup-ends-102-billion-of-stock-can-trade-tomorrow-days-after-tesla-merger-talks-died?ref=yahoofinance&tlnk=yf-261208-q72qh6gm",
+      "published_at": "2026-12-08T21:35:35Z",
+      "score": -1,
+      "label": "neutral"
+    },
+    {
+      "id": "de2543bbd649",
+      "source": "news",
+      "publisher": "AFP",
+      "title": "US stocks advance ahead of Fed decision",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-two-025642471.html",
+      "published_at": "2026-12-08T21:33:53Z",
+      "score": 50,
+      "label": "bullish"
+    },
+    {
+      "id": "c8c437a839c8",
+      "source": "news",
+      "publisher": "Barrons.com",
+      "title": "Nvidia, Micron, SpaceX, Tesla, Charter, Toll Brothers, and More Stocks That Explain Today\u2019s Market",
+      "url": "https://www.barrons.com/articles/nvidia-amd-bloom-spacex-gamestop-and-more-stocks-that-explain-todays-market-d7807206?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-08T21:31:00Z",
+      "score": 0,
+      "label": "neutral"
+    },
+    {
+      "id": "a2b6c9a8a911",
+      "source": "news",
+      "publisher": "The Wall Street Journal",
+      "title": "\ud83d\udcf9 Watch: Why Tesla Is in a Complicated Spot",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026/card/-watch-why-tesla-is-in-a-complicated-spot-xr9ReT3wCCUY1mH14lFo?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-08T21:17:19Z",
+      "score": -52,
+      "label": "bearish"
+    },
+    {
+      "id": "d432b405f4ad",
+      "source": "news",
+      "publisher": "Investor's Business Daily",
+      "title": "Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock.",
+      "url": "https://www.investors.com/news/elon-musk-comments-spacex-telsa-merger-snuffed-ussf-mission/?src=A00220&yptr=yahoo",
+      "published_at": "2026-12-08T21:16:57Z",
+      "score": -12,
+      "label": "neutral"
+    },
+    {
+      "id": "24e532535130",
+      "source": "news",
+      "publisher": "Barrons.com",
+      "title": "Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead",
+      "url": "https://www.barrons.com/articles/tesla-stock-price-spacex-deal-0bdc1d6d?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-08T21:10:00Z",
+      "score": -73,
+      "label": "bearish"
+    },
+    {
+      "id": "c064a0323eb6",
+      "source": "news",
+      "publisher": "TipRanks",
+      "title": "Tesla-SpaceX Merger Talks Collapse \u2013 Dan Ives Still Expects a Deal at Some Point",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-merger-talks-collapse-210820615.html",
+      "published_at": "2026-12-08T21:08:20Z",
+      "score": 11,
+      "label": "neutral"
+    },
+    {
+      "id": "ca433d1e4f9e",
+      "source": "news",
+      "publisher": "Barrons.com",
+      "title": "Oracle Stock Has a Massive $300 Price-Target Spread. Why It\u2019s AI\u2019s Biggest Battleground.",
+      "url": "https://www.barrons.com/articles/oracle-stock-ai-spending-2633ddb1?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-08T20:58:00Z",
+      "score": 3,
+      "label": "neutral"
+    },
+    {
+      "id": "e54de3632ab3",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Jim Chanos Sizes SpaceX\u2019s Funding Needs: \u201cThat\u2019s $1T.\u201d Its 2027 Capex Alone Could Reach $240 Billion",
+      "url": "https://www.tikr.com/blog/jim-chanos-sizes-spacexs-funding-needs-thats-1t-its-2027-capex-alone-could-reach-240-billion?ref=yahoofinance&tlnk=yf-261208-gh2vrhm2",
+      "published_at": "2026-12-08T20:54:27Z",
+      "score": 15,
+      "label": "neutral"
+    },
+    {
+      "id": "b1cdad3f2075",
+      "source": "news",
+      "publisher": "Barrons.com",
+      "title": "The Tesla-SpaceX Merger Is Delayed, Not Dead. What It Means for Both Stocks.",
+      "url": "https://www.barrons.com/articles/tesla-spacex-merger-delayed-not-dead-valuation-gap-4b63d182?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-08T20:53:00Z",
+      "score": 3,
+      "label": "neutral"
+    },
+    {
+      "id": "a4efba535521",
+      "source": "news",
+      "publisher": "TheStreet",
+      "title": "Elon Musk's $3.4 trillion ambition hits a major roadblock",
+      "url": "https://www.thestreet.com/investing/elon-musks-3-4-trillion-ambition-hits-a-major-roadblock",
+      "published_at": "2026-12-08T20:37:00Z",
+      "score": -31,
+      "label": "bearish"
+    },
+    {
+      "id": "3c2b39dc4f34",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Josh Brown Calls Nvidia \u201ca Perfect Tax Loss Harvest Candidate.\u201d That Selling Ends December 31",
+      "url": "https://www.tikr.com/blog/josh-brown-calls-nvidia-a-perfect-tax-loss-harvest-candidate-that-selling-ends-december-31?ref=yahoofinance&tlnk=yf-261208-pf8wr76x",
+      "published_at": "2026-12-08T20:20:34Z",
+      "score": -1,
+      "label": "neutral"
+    },
+    {
+      "id": "23d97939cf14",
+      "source": "news",
+      "publisher": "Barchart",
+      "title": "Columbia Sportswear Has Been Growing Slowly, But There\u2019s a Few Good Reasons to Buy COLM Stock on the Dip",
+      "url": "https://www.barchart.com/story/news/9193772/columbia-sportswear-has-been-growing-slowly-but-theres-a-few-good-reasons-to-buy-colm-stock-on-the-dip",
+      "published_at": "2026-12-08T20:20:25Z",
+      "score": 11,
+      "label": "neutral"
+    },
+    {
+      "id": "e99ed6785a63",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Scott Galloway Says Investors Paid \u201c80 Times Revenue\u201d for SpaceX. Gary Black Calls It Cheaper Than Tesla. Who\u2019s Right?",
+      "url": "https://www.tikr.com/blog/scott-galloway-says-investors-paid-80-times-revenue-for-spacex-gary-black-calls-it-cheaper-than-tesla-whos-right?ref=yahoofinance&tlnk=yf-261208-5m7x6rgc",
+      "published_at": "2026-12-08T20:20:00Z",
       "score": 4,
       "label": "neutral"
     },
     {
-      "id": "f4445e92785e",
+      "id": "b26a1e610332",
       "source": "news",
-      "publisher": "Reuters",
-      "title": "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/asia-shares-edge-down-wary-011220118.html",
-      "published_at": "2026-12-07T22:36:27Z",
-      "score": -92,
+      "publisher": "Proactive",
+      "title": "Tesla-SpaceX merger collapse catches investors off guard, UBS says",
+      "url": "https://www.proactiveinvestors.com/companies/news/1103184/tesla-spacex-merger-collapse-catches-investors-off-guard-ubs-says-1103184.html",
+      "published_at": "2026-12-08T20:15:00Z",
+      "score": -79,
       "label": "bearish"
     },
     {
-      "id": "720781e0f544",
+      "id": "1a989dfe8a88",
       "source": "news",
-      "publisher": "Benzinga",
-      "title": "Is Tesla Giving Up on EVs? Longtime Investor Ross Gerber Blasts Musk for Killing 3 Models",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-giving-evs-longtime-investor-223005807.html",
-      "published_at": "2026-12-07T22:30:05Z",
-      "score": -68,
-      "label": "bearish"
+      "publisher": "The Wall Street Journal",
+      "title": "The Market-Cap Math Behind Failed Tesla-SpaceX Merger",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026/card/the-market-cap-math-behind-the-failed-tesla-spacex-merger-EfA4RCUE5nypXSuOLQX7?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-08T20:14:29Z",
+      "score": -17,
+      "label": "neutral"
     }
   ]
 }
