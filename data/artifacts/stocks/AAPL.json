@@ -2,19 +2,15 @@
   "schema_version": "1.1",
   "symbol": "AAPL",
   "name": "Apple Inc.",
-  "generated_at": "2026-12-09T06:23:13Z",
+  "generated_at": "2026-12-10T10:09:02Z",
   "is_demo_data": false,
   "quote": {
-    "price": 354.05,
-    "change_pct": 1.31,
-    "as_of": "2026-12-08",
+    "price": 352.27,
+    "change_pct": -0.5,
+    "as_of": "2026-12-09",
     "currency": "USD"
   },
   "prices": [
-    {
-      "date": "2026-06-18",
-      "close": 297.53
-    },
     {
       "date": "2026-06-22",
       "close": 296.53
@@ -490,17 +486,21 @@
     {
       "date": "2026-12-08",
       "close": 354.05
+    },
+    {
+      "date": "2026-12-09",
+      "close": 352.27
     }
   ],
   "forecast": {
     "horizon_days": 5,
     "move": "quiet",
-    "prob_large": 0.1026,
-    "typical_move_pct": 3.5236,
-    "confidence": 0.8974,
-    "made_at": "2026-12-09T06:23:13Z",
-    "as_of_date": "2026-12-08",
-    "target_date": "2026-12-15",
+    "prob_large": 0.2379,
+    "typical_move_pct": 3.502,
+    "confidence": 0.7621,
+    "made_at": "2026-12-10T10:09:02Z",
+    "as_of_date": "2026-12-09",
+    "target_date": "2026-12-16",
     "model_name": "move-xgb",
     "model_version": "19"
   },
@@ -520,7 +520,7 @@
       {
         "source": "news",
         "display_name": "News media",
-        "score": -1,
+        "score": 2,
         "label": "neutral",
         "doc_count": 50,
         "note": "50 articles, last 7 days",
@@ -529,7 +529,7 @@
       }
     ],
     "gap": {
-      "points": 27,
+      "points": 24,
       "most_bullish": "analysts",
       "most_bearish": "news",
       "summary": "Wall Street analysts lean bullish while News media are neutral."
@@ -542,299 +542,299 @@
       "publisher": "Yahoo Finance",
       "title": "Consensus: 26 buy, 12 hold, 6 sell (Dec 2026)",
       "url": null,
-      "published_at": "2026-12-09T06:23:13Z",
+      "published_at": "2026-12-10T10:09:02Z",
       "score": 26,
       "label": "bullish"
     },
     {
-      "id": "6cdfd91d50fd",
-      "source": "news",
-      "publisher": "Zacks",
-      "title": "Zacks Value Investor Highlights: Berkshire Hathaway, and Apple",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-value-investor-highlights-berkshire-045400578.html",
-      "published_at": "2026-12-09T04:54:00Z",
-      "score": 3,
-      "label": "neutral"
-    },
-    {
-      "id": "9a0ef7b56475",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Prediction: 2 Stocks That Will Be Worth More Than Apple by the End of 2027",
-      "url": "https://www.fool.com/investing/2026/12/08/prediction-2-stocks-that-will-be-worth-more-than-apple-by-the-end-of-2027/",
-      "published_at": "2026-12-09T03:41:02Z",
-      "score": 19,
-      "label": "neutral"
-    },
-    {
-      "id": "d003c2af6630",
+      "id": "4ae4cce482d7",
       "source": "news",
       "publisher": "Stocktwits",
-      "title": "NET Stock Falls In Overnight Trade:\u00a0Apple Services Report Disruption, Outage Rumors Swirl \u2014 But Cloudflare Says No Widespread Outage",
-      "url": "https://stocktwits.com/news-articles/markets/equity/cloudflare-denies-major-disruption-even-as-apple-flags-outage-net-stock-dips/cN5ji3jR9v5",
-      "published_at": "2026-12-09T02:23:46Z",
-      "score": -95,
-      "label": "bearish"
-    },
-    {
-      "id": "9119947ac0a2",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Apple Is Still Hovering Within 3% of an All-Time High Despite the Nasdaq Correction. Here\u2019s How Many Shares You\u2019d Need to Earn $1,000 a Year in Dividends.",
-      "url": "https://www.fool.com/investing/2026/12/08/apple-is-still-hovering-within-3-of-an-all-time-high-despite-the-nasdaq-correction-heres-how-many-shares-youd-need-to-earn-1000-a-year-in-dividends/",
-      "published_at": "2026-12-09T01:25:02Z",
-      "score": 3,
+      "title": "Apple And GTA 6 Maker Take-Two Are Among This Analyst\u2019s December Stocks To Sell \u2014 Here\u2019s Why",
+      "url": "https://stocktwits.com/news-articles/markets/equity/apple-and-gta-6-maker-take-two-analyst-december-stocks-to-sell/cN5ZD4YR9xb",
+      "published_at": "2026-12-10T08:34:25Z",
+      "score": 4,
       "label": "neutral"
     },
     {
-      "id": "eb57a53db6c9",
+      "id": "1d6f2506f162",
+      "source": "news",
+      "publisher": "Stocktwits",
+      "title": "TSMC November Sales Jumps 64%, But Stock Keeps Sliding",
+      "url": "https://stocktwits.com/news-articles/markets/equity/tsmc-november-sales-jumps-64-but-stock-keeps-sliding/cN5ZH3OR9Du",
+      "published_at": "2026-12-10T07:17:45Z",
+      "score": 45,
+      "label": "bullish"
+    },
+    {
+      "id": "79f250970030",
+      "source": "news",
+      "publisher": "Insider Monkey",
+      "title": "Why Is Billionaire Richard Chilton Betting $127 Million on Cintas Corporation (CTAS) Stock?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-billionaire-richard-chilton-betting-225148825.html",
+      "published_at": "2026-12-09T22:51:48Z",
+      "score": -8,
+      "label": "neutral"
+    },
+    {
+      "id": "48b173ec631f",
+      "source": "news",
+      "publisher": "Insider Monkey",
+      "title": "Is Mastercard Incorporated (MA) One of the Best Payment Stocks to Buy for 2027?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/mastercard-incorporated-ma-one-best-225051509.html",
+      "published_at": "2026-12-09T22:50:51Z",
+      "score": 22,
+      "label": "bullish"
+    },
+    {
+      "id": "4829761303e6",
+      "source": "news",
+      "publisher": "Insider Monkey",
+      "title": "Why Is Apple Inc. (AAPL) Attracting Billionaire Investors Despite Its Expensive Valuation?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-apple-inc-aapl-attracting-224958601.html",
+      "published_at": "2026-12-09T22:49:58Z",
+      "score": 5,
+      "label": "neutral"
+    },
+    {
+      "id": "837e329deaec",
+      "source": "news",
+      "publisher": "Insider Monkey",
+      "title": "Is Alphabet Inc. (GOOGL) One of the Best AI Investments to Buy for 2027?",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-inc-googl-one-best-224852642.html",
+      "published_at": "2026-12-09T22:48:52Z",
+      "score": 15,
+      "label": "neutral"
+    },
+    {
+      "id": "68e1a9e32774",
+      "source": "news",
+      "publisher": "Insider Monkey",
+      "title": "Why Is Billionaire Richard Chilton Betting Nearly $168 Million on Amphenol Corporation (APH)?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-billionaire-richard-chilton-betting-224809852.html",
+      "published_at": "2026-12-09T22:48:09Z",
+      "score": -11,
+      "label": "neutral"
+    },
+    {
+      "id": "bd6ce6a3112c",
+      "source": "news",
+      "publisher": "GuruFocus.com",
+      "title": "HSBC Sees Major Stock Market Shift Heading Into 2027",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/hsbc-sees-major-stock-market-204204028.html",
+      "published_at": "2026-12-09T20:42:04Z",
+      "score": 56,
+      "label": "bullish"
+    },
+    {
+      "id": "14d209eed467",
+      "source": "news",
+      "publisher": "GuruFocus.com",
+      "title": "A $2 Billion Reason Why Apple Stock In Focus Today",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/2-billion-reason-why-apple-204155747.html",
+      "published_at": "2026-12-09T20:41:55Z",
+      "score": 4,
+      "label": "neutral"
+    },
+    {
+      "id": "c8a8a4b9a876",
+      "source": "news",
+      "publisher": "Insider Monkey",
+      "title": "Tech Insiders Are Dumping Billions: Inside the 5 Biggest Executive Stock Sales of December 2026",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tech-insiders-dumping-billions-inside-203638224.html",
+      "published_at": "2026-12-09T20:36:38Z",
+      "score": -77,
+      "label": "bearish"
+    },
+    {
+      "id": "ace8d3f585c7",
+      "source": "news",
+      "publisher": "Yahoo Finance Video",
+      "title": "Outage reports hit Cloudflare as bitcoin fans troll the company",
+      "url": "https://finance.yahoo.com/video/outage-reports-hit-cloudflare-bitcoin-193000315.html",
+      "published_at": "2026-12-09T19:30:00Z",
+      "score": -92,
+      "label": "bearish"
+    },
+    {
+      "id": "c0f3515c6246",
       "source": "news",
       "publisher": "24/7 Wall St.",
-      "title": "Your $300,000 in VGT Holds $140,505 in Apple, Microsoft and Nvidia",
-      "url": "https://247wallst.com/investing/etf/2026/12/08/your-300000-in-vgt-holds-140505-in-apple-microsoft-and-nvidia/",
-      "published_at": "2026-12-09T01:03:13Z",
-      "score": 2,
-      "label": "neutral"
-    },
-    {
-      "id": "fcbce8361f1c",
-      "source": "news",
-      "publisher": "Investor's Business Daily",
-      "title": "A Historically Bad Month For Nvidia. It Was The Most Bought Stock.",
-      "url": "https://www.investors.com/news/nvidia-stock-historically-bad-november-most-bought-stock/?src=A00220&yptr=yahoo",
-      "published_at": "2026-12-09T00:06:08Z",
-      "score": -96,
-      "label": "bearish"
-    },
-    {
-      "id": "95aa7515a85c",
-      "source": "news",
-      "publisher": "Simply Wall St.",
-      "title": "Apple (AAPL), What Is Behind The Fresh Attention On This Stock?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-behind-fresh-attention-231923640.html",
-      "published_at": "2026-12-08T23:19:23Z",
-      "score": -1,
-      "label": "neutral"
-    },
-    {
-      "id": "5cbc28a5860b",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Qualcomm\u2019s Handset Revenue Fell 26%. Now Phones Will \u201cContinue to Collapse in 2027\u201d",
-      "url": "https://www.tikr.com/blog/qualcomms-handset-revenue-fell-26-now-phones-will-continue-to-collapse-in-2027?ref=yahoofinance&tlnk=yf-261208-4pf25xq8",
-      "published_at": "2026-12-08T22:50:35Z",
-      "score": -97,
-      "label": "bearish"
-    },
-    {
-      "id": "d05fce439c81",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Tesla\u2019s China Business Was \u201cat the Epicenter\u201d of the SpaceX Deal\u2019s Collapse, per William Blair. Gary Black Disagrees",
-      "url": "https://www.tikr.com/blog/teslas-china-business-was-at-the-epicenter-of-the-spacex-deals-collapse-per-william-blair-gary-black-disagrees?ref=yahoofinance&tlnk=yf-261208-vmffc5g5",
-      "published_at": "2026-12-08T22:35:28Z",
-      "score": -63,
-      "label": "bearish"
-    },
-    {
-      "id": "3150a8bf464a",
-      "source": "news",
-      "publisher": "Investor's Business Daily",
-      "title": "Apple Stock Holds Tight In Buy Zone During Holiday Shopping Season",
-      "url": "https://www.investors.com/news/technology/apple-stock-holds-tight-holiday-shopping-season/?src=A00220&yptr=yahoo",
-      "published_at": "2026-12-08T22:12:29Z",
-      "score": -88,
-      "label": "bearish"
-    },
-    {
-      "id": "511441a701c1",
-      "source": "news",
-      "publisher": "Associated Press",
-      "title": "How major US stock indexes fared Tuesday 12/8/2026",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214925198.html",
-      "published_at": "2026-12-08T21:49:25Z",
-      "score": -19,
-      "label": "neutral"
-    },
-    {
-      "id": "de2543bbd649",
-      "source": "news",
-      "publisher": "AFP",
-      "title": "US stocks advance ahead of Fed decision",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-two-025642471.html",
-      "published_at": "2026-12-08T21:33:53Z",
-      "score": 50,
-      "label": "bullish"
-    },
-    {
-      "id": "24e532535130",
-      "source": "news",
-      "publisher": "Barrons.com",
-      "title": "Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead",
-      "url": "https://www.barrons.com/articles/tesla-stock-price-spacex-deal-0bdc1d6d?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-08T21:10:00Z",
-      "score": -73,
-      "label": "bearish"
-    },
-    {
-      "id": "bf14216c0607",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "\u201cDo You Really Need an iPhone Anymore?\u201d Asks M.G. Siegler. Apple Is Weighing an App Store for AI Agents",
-      "url": "https://www.tikr.com/blog/do-you-really-need-an-iphone-anymore-asks-m-g-siegler-apple-is-weighing-an-app-store-for-ai-agents?ref=yahoofinance&tlnk=yf-261208-mqm64mvg",
-      "published_at": "2026-12-08T21:05:37Z",
-      "score": 2,
-      "label": "neutral"
-    },
-    {
-      "id": "ca433d1e4f9e",
-      "source": "news",
-      "publisher": "Barrons.com",
-      "title": "Oracle Stock Has a Massive $300 Price-Target Spread. Why It\u2019s AI\u2019s Biggest Battleground.",
-      "url": "https://www.barrons.com/articles/oracle-stock-ai-spending-2633ddb1?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-08T20:58:00Z",
-      "score": 3,
-      "label": "neutral"
-    },
-    {
-      "id": "fea9e29d3538",
-      "source": "news",
-      "publisher": "MT Newswires",
-      "title": "Market Chatter: Apple Pushing to Introduce Robotic HomeView Next Year",
-      "url": "https://finance.yahoo.com/technology/articles/market-chatter-apple-pushing-introduce-205143637.html",
-      "published_at": "2026-12-08T20:51:43Z",
-      "score": 20,
-      "label": "bullish"
-    },
-    {
-      "id": "6491caefb2f0",
-      "source": "news",
-      "publisher": "Zacks",
-      "title": "Do Options Traders Know Something About Apple Stock We Don't?",
-      "url": "https://finance.yahoo.com/markets/options/articles/options-traders-know-something-apple-203300969.html",
-      "published_at": "2026-12-08T20:33:00Z",
-      "score": -1,
-      "label": "neutral"
-    },
-    {
-      "id": "cf4fc2045ae9",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Google Is \u201cNot Monetizing Those Searches\u201d Like Web Searches, Warns M.G. Siegler. That\u2019s a Problem for Alphabet",
-      "url": "https://www.tikr.com/blog/google-is-not-monetizing-those-searches-like-web-searches-warns-m-g-siegler-thats-a-problem-for-alphabet?ref=yahoofinance&tlnk=yf-261208-pv29h7c3",
-      "published_at": "2026-12-08T20:13:35Z",
-      "score": -10,
-      "label": "neutral"
-    },
-    {
-      "id": "a556dbce3954",
-      "source": "news",
-      "publisher": "MarketBeat",
-      "title": "PayPal Sees Q4 Growth Near Low End as CEO Outlines Multiyear Turnaround",
-      "url": "https://www.marketbeat.com/instant-alerts/event-paypal-sees-q4-growth-near-low-end-as-ceo-outlines-multiyear-turnaround-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance",
-      "published_at": "2026-12-08T20:12:30Z",
+      "title": "Michael Platt\u2019s BlueCrest Reported More Than 300 Positions Worth About $2.8 Billion. Here\u2019s Why Options Make That Number Misleading.",
+      "url": "https://247wallst.com/investing/2026/12/09/michael-platts-bluecrest-reported-more-than-300-positions-worth-about-2-8-billion-heres-why-options-make-that-number-misleading/",
+      "published_at": "2026-12-09T19:27:16Z",
       "score": -14,
       "label": "neutral"
     },
     {
-      "id": "62770353e124",
+      "id": "fb39a93d8945",
       "source": "news",
-      "publisher": "Simply Wall St.",
-      "title": "QUALCOMM (QCOM) Could Be 16% Undervalued As AI Data Center Hopes Build",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-qcom-could-16-undervalued-200913359.html",
-      "published_at": "2026-12-08T20:09:13Z",
-      "score": 87,
+      "publisher": "Motley Fool",
+      "title": "Apple Rose Nearly 30% in 2026. Can It Repeat in 2027?",
+      "url": "https://www.fool.com/investing/2026/12/09/apple-rose-nearly-30-in-2026-can-it-repeat-in-2027/",
+      "published_at": "2026-12-09T19:05:01Z",
+      "score": 29,
       "label": "bullish"
     },
     {
-      "id": "e32b7f854b5b",
-      "source": "news",
-      "publisher": "WWD",
-      "title": "Mexico City\u2019s Antara Sets an Elevated Experience",
-      "url": "https://wwd.com/business-news/retail/mexico-city-antara-mixed-use-complex-expansion-1239478004/",
-      "published_at": "2026-12-08T20:03:03Z",
-      "score": 58,
-      "label": "bullish"
-    },
-    {
-      "id": "fd438eee402c",
-      "source": "news",
-      "publisher": "Yahoo Finance",
-      "title": "President Trump's stocks are up in 2026, but crypto and Truth Social cost him $3 billion",
-      "url": "https://finance.yahoo.com/markets/article/president-trumps-stocks-are-up-in-2026-but-crypto-and-truth-social-cost-him-3-billion-200051457.html",
-      "published_at": "2026-12-08T20:00:51Z",
-      "score": 60,
-      "label": "bullish"
-    },
-    {
-      "id": "cf41b393ca39",
-      "source": "news",
-      "publisher": "Yahoo Finance",
-      "title": "The next big trade may have nothing to do with AI",
-      "url": "https://finance.yahoo.com/markets/article/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html",
-      "published_at": "2026-12-08T20:00:00Z",
-      "score": -4,
-      "label": "neutral"
-    },
-    {
-      "id": "af4450a727d6",
-      "source": "news",
-      "publisher": "GuruFocus.com",
-      "title": "Alphabet Stocks Rise as Stifel Opens Coverage at Hold With a $300 Target",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stocks-rise-stifel-opens-192228292.html",
-      "published_at": "2026-12-08T19:22:28Z",
-      "score": 21,
-      "label": "bullish"
-    },
-    {
-      "id": "a5b64bcadcb2",
+      "id": "da92dd1f8518",
       "source": "news",
       "publisher": "TheStreet",
-      "title": "Citi sees 77% upside in TSMC after Arizona milestone",
-      "url": "https://www.thestreet.com/investing/stocks/citi-sees-77-upside-in-tsmc-after-arizona-milestone",
-      "published_at": "2026-12-08T19:05:03Z",
-      "score": 92,
-      "label": "bullish"
-    },
-    {
-      "id": "be1805dbc59f",
-      "source": "news",
-      "publisher": "Insider Monkey",
-      "title": "5 Stocks Jim Cramer Couldn\u2019t Stop Talking About This Year",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-couldn-183951768.html",
-      "published_at": "2026-12-08T18:39:51Z",
-      "score": 1,
+      "title": "Bitcoin developers unveil 'Plan B' amid AI, Quantum fears",
+      "url": "https://www.thestreet.com/crypto/markets/bitcoin-developers-unveil-plan-b-amid-ai-quantum-fears",
+      "published_at": "2026-12-09T19:00:00Z",
+      "score": 4,
       "label": "neutral"
     },
     {
-      "id": "14cef3b963e0",
+      "id": "f57bd88abc23",
       "source": "news",
-      "publisher": "Yahoo Finance Video",
-      "title": "The chip shortage is also putting a squeeze on autos, not just tech",
-      "url": "https://finance.yahoo.com/video/the-chip-shortage-is-also-putting-a-squeeze-on-autos-not-just-tech-181447702.html",
-      "published_at": "2026-12-08T18:14:47Z",
-      "score": -94,
+      "publisher": "GuruFocus.com",
+      "title": "Apple Stocks Edge Lower as EU Court Hears Its $2 Billion Fine Appeal",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-edge-lower-eu-181736215.html",
+      "published_at": "2026-12-09T18:17:36Z",
+      "score": -93,
       "label": "bearish"
     },
     {
-      "id": "594d6c7764b7",
+      "id": "dc87f7795861",
       "source": "news",
-      "publisher": "GuruFocus.com",
-      "title": "Apple Stocks Rise 1.04% as Evercore Brands the $5.08 Trillion Giant a Super Staple",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-rise-1-04-181231735.html",
-      "published_at": "2026-12-08T18:12:31Z",
-      "score": 85,
+      "publisher": "Motley Fool",
+      "title": "Corning vs. Honeywell Technologies: Which Stock Is a Better Buy for 2027?",
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/09/corning-vs-honeywell-technologies-which-stock-is-a-better-buy-for-2027/",
+      "published_at": "2026-12-09T17:44:01Z",
+      "score": 6,
+      "label": "neutral"
+    },
+    {
+      "id": "725df31f9767",
+      "source": "news",
+      "publisher": "The Wall Street Journal",
+      "title": "Meta Faces U.K. Antitrust Scrutiny Over AI Agents",
+      "url": "https://www.wsj.com/tech/meta-faces-u-k-antitrust-investigation-over-ai-agents-52d854a1?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-09T17:39:00Z",
+      "score": -89,
+      "label": "bearish"
+    },
+    {
+      "id": "21ebc8761b38",
+      "source": "news",
+      "publisher": "USA TODAY",
+      "title": "Apple's iPhone $250M settlement claim deadline is coming up",
+      "url": "https://www.usatoday.com/story/money/personal-finance/income/2026/12/09/apple-iphone-siri-settlement-claim-deadline/93158946007/",
+      "published_at": "2026-12-09T17:01:04Z",
+      "score": -40,
+      "label": "bearish"
+    },
+    {
+      "id": "3f50b3e2a48d",
+      "source": "news",
+      "publisher": "Simply Wall St.",
+      "title": "Apple (AAPL) Is Fast Tracking A HomeView Robot For 2027",
+      "url": "https://finance.yahoo.com/technology/ai/articles/apple-aapl-fast-tracking-homeview-161032577.html",
+      "published_at": "2026-12-09T16:10:32Z",
+      "score": 28,
       "label": "bullish"
     },
     {
-      "id": "eecaafb25917",
+      "id": "939e12d40a8f",
       "source": "news",
-      "publisher": "Barrons.com",
-      "title": "Micron Looks \u2018Eerily\u2019 Like Apple Before Its Stock Buybacks",
-      "url": "https://www.barrons.com/articles/micron-stock-buybacks-apple-5a68aa1a?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-08T18:07:00Z",
-      "score": -9,
+      "publisher": "Yahoo Finance Video",
+      "title": "Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch",
+      "url": "https://finance.yahoo.com/video/broadcom-earnings-microns-stock-buyback-the-fed--nvidia-key-stories-to-watch-154005341.html",
+      "published_at": "2026-12-09T15:40:05Z",
+      "score": 2,
       "label": "neutral"
+    },
+    {
+      "id": "b3f92d5f1729",
+      "source": "news",
+      "publisher": "Stocktwits",
+      "title": "Apple Could Be Synopsys' Unnamed AI Customer, Says Citi: 'IP Issues Weighing On SNPS Are Behind Us'",
+      "url": "https://stocktwits.com/news-articles/markets/equity/apple-could-be-synopsys-unnamed-ai-customer-says-citi-ip-issues-weighing-on-snps-are-behind-us/cN5jCreR9wF",
+      "published_at": "2026-12-09T15:15:35Z",
+      "score": -68,
+      "label": "bearish"
+    },
+    {
+      "id": "38a1e15ce1f7",
+      "source": "news",
+      "publisher": "CryptoProwl",
+      "title": "Cboe and Ondo Finance to Explore Expanding Global Access to Tokenized Stocks and ETFs",
+      "url": "https://www.cryptoprowl.com/releases/cboe-and-ondo-finance-to-explore-expanding-global-access-to-tokenized-stocks-and-etfs-8301",
+      "published_at": "2026-12-09T14:59:00Z",
+      "score": 76,
+      "label": "bullish"
+    },
+    {
+      "id": "583822f1a64c",
+      "source": "news",
+      "publisher": "GuruFocus.com",
+      "title": "Apple pushes back against a massive $2 billion regulatory blow",
+      "url": "https://finance.yahoo.com/technology/articles/apple-pushes-back-against-massive-144957149.html",
+      "published_at": "2026-12-09T14:49:57Z",
+      "score": 65,
+      "label": "bullish"
+    },
+    {
+      "id": "0e58d8e42681",
+      "source": "news",
+      "publisher": "CryptoProwl",
+      "title": "Coinbase Tokenized Stocks Hit $10 Billion In Trading Volumes",
+      "url": "https://www.cryptoprowl.com/releases/coinbase-tokenized-stocks-hit-10-billion-in-trading-volumes-8300",
+      "published_at": "2026-12-09T14:36:00Z",
+      "score": 81,
+      "label": "bullish"
+    },
+    {
+      "id": "e18f704de279",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "Apple Stock Could Be Approaching a Major Turning Point. Here\u2019s My Price Prediction",
+      "url": "https://247wallst.com/investing/2026/12/09/apple-stock-could-be-approaching-a-major-turning-point-heres-my-price-prediction/",
+      "published_at": "2026-12-09T14:33:33Z",
+      "score": 2,
+      "label": "neutral"
+    },
+    {
+      "id": "d281ff146e99",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "2 \"Magnificent Seven\" Stocks to Buy Hand Over Fist Heading Into 2027",
+      "url": "https://www.fool.com/investing/2026/12/09/2-magnificent-seven-stocks-buy-hand-over-fist-heading-2027/",
+      "published_at": "2026-12-09T14:27:02Z",
+      "score": 10,
+      "label": "neutral"
+    },
+    {
+      "id": "6df24ee53fd2",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Opinion: Apple Is \u201cWell Past That Limit at Almost 40 Times Forward,\u201d per Craig Moffett. Here\u2019s What It Must Grow",
+      "url": "https://www.tikr.com/blog/opinion-apple-is-well-past-that-limit-at-almost-40-times-forward-per-craig-moffett-heres-what-it-must-grow?ref=yahoofinance&tlnk=yf-261209-hmmwhx57",
+      "published_at": "2026-12-09T14:23:29Z",
+      "score": 7,
+      "label": "neutral"
+    },
+    {
+      "id": "a2b0a86ba6a9",
+      "source": "news",
+      "publisher": "GuruFocus.com",
+      "title": "Apple Turns on Spotify to Fight $2 Billion EU Fine",
+      "url": "https://finance.yahoo.com/technology/articles/apple-turns-spotify-fight-2-141157064.html",
+      "published_at": "2026-12-09T14:11:57Z",
+      "score": 56,
+      "label": "bullish"
+    },
+    {
+      "id": "5a88a82d3993",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "\u2018They\u2019re Going to Come Back to NVIDIA,\u2019 Says Deepwater\u2019s Gene Munster. The Stock Is Up 2% on Its 10-Q Deadline Day. Here\u2019s What It Means for a 65-Year-Old With $150,000 in NVIDIA",
+      "url": "https://247wallst.com/investing/2026/12/09/theyre-going-to-come-back-to-nvidia-says-deepwaters-gene-munster-the-stock-is-up-2-on-its-10-q-deadline-day-heres-what-it-means-for-a-65-year-old-with-150000-in-nvidia/",
+      "published_at": "2026-12-09T14:10:51Z",
+      "score": 62,
+      "label": "bullish"
     }
   ]
 }
