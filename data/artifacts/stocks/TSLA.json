@@ -2,7 +2,7 @@
   "schema_version": "1.1",
   "symbol": "TSLA",
   "name": "Tesla, Inc.",
-  "generated_at": "2026-12-15T15:55:39Z",
+  "generated_at": "2026-12-16T09:42:49Z",
   "is_demo_data": false,
   "quote": {
     "price": 362.57,
@@ -495,10 +495,10 @@
   "forecast": {
     "horizon_days": 5,
     "move": "quiet",
-    "prob_large": 0.418,
-    "typical_move_pct": 3.4699,
-    "confidence": 0.5820000000000001,
-    "made_at": "2026-12-15T15:55:39Z",
+    "prob_large": 0.3353,
+    "typical_move_pct": 3.502,
+    "confidence": 0.6647000000000001,
+    "made_at": "2026-12-16T09:42:49Z",
     "as_of_date": "2026-12-14",
     "target_date": "2026-12-21",
     "model_name": "move-xgb",
@@ -520,7 +520,7 @@
       {
         "source": "news",
         "display_name": "News media",
-        "score": 25,
+        "score": 21,
         "label": "bullish",
         "doc_count": 50,
         "note": "50 articles, last 7 days",
@@ -530,8 +530,8 @@
     ],
     "gap": {
       "points": 2,
-      "most_bullish": "news",
-      "most_bearish": "analysts",
+      "most_bullish": "analysts",
+      "most_bearish": "news",
       "summary": "The available groups are close together."
     }
   },
@@ -542,68 +542,98 @@
       "publisher": "Yahoo Finance",
       "title": "Consensus: 21 buy, 23 hold, 3 sell (Dec 2026)",
       "url": null,
-      "published_at": "2026-12-15T15:55:39Z",
+      "published_at": "2026-12-16T09:42:49Z",
       "score": 23,
       "label": "bullish"
     },
     {
-      "id": "a093364912d5",
+      "id": "906b651fad40",
       "source": "news",
-      "publisher": "Insider Monkey",
-      "title": "Scaling Autonomous Infrastructure Weighs on Tesla\u2019s (TSLA) Short-Term Margin Sentiment",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/scaling-autonomous-infrastructure-weighs-tesla-154428239.html",
-      "published_at": "2026-12-15T15:44:28Z",
-      "score": -68,
+      "publisher": "TIKR",
+      "title": "Uber Is \u201cOne of the Most Misunderstood and Mispriced Names,\u201d per Eric Sheridan. At a Mid-Teens P/E, Time to Buy?",
+      "url": "https://www.tikr.com/blog/uber-is-one-of-the-most-misunderstood-and-mispriced-names-per-eric-sheridan-at-a-mid-teens-p-e-time-to-buy?ref=yahoofinance&tlnk=yf-261216-4744g8ph",
+      "published_at": "2026-12-16T08:30:19Z",
+      "score": -26,
       "label": "bearish"
     },
     {
-      "id": "418803c6708a",
+      "id": "b88fdd91ad62",
       "source": "news",
-      "publisher": "Investing.com",
-      "title": "GM promotes Sterling Anderson to president, Mark Reuss to vice chair",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/gm-promotes-sterling-anderson-president-153953904.html",
-      "published_at": "2026-12-15T15:39:53Z",
-      "score": 11,
+      "publisher": "Motley Fool",
+      "title": "The SpaceX and Tesla Merger Is No More. Which Is the Better Buy for 2027?",
+      "url": "https://www.fool.com/investing/2026/12/15/the-spacex-and-tesla-merger-is-no-more-which-is-the-better-buy-for-2027/",
+      "published_at": "2026-12-16T01:11:02Z",
+      "score": 1,
       "label": "neutral"
     },
     {
-      "id": "93bbe3144b14",
-      "source": "news",
-      "publisher": "Yahoo Finance Video",
-      "title": "Tesla wins EU approval for full self-driving, stock gains",
-      "url": "https://finance.yahoo.com/video/tesla-wins-eu-approval-for-full-self-driving-stock-gains-153649770.html",
-      "published_at": "2026-12-15T15:36:49Z",
-      "score": 77,
-      "label": "bullish"
-    },
-    {
-      "id": "e2b8d13864f9",
-      "source": "news",
-      "publisher": "The Telegraph",
-      "title": "Tesla to launch self-driving cars in Europe as UK gets left behind",
-      "url": "https://uk.finance.yahoo.com/news/tesla-launch-self-driving-cars-152412375.html",
-      "published_at": "2026-12-15T15:24:12Z",
-      "score": 53,
-      "label": "bullish"
-    },
-    {
-      "id": "e5e68379043e",
-      "source": "news",
-      "publisher": "Investor's Business Daily",
-      "title": "Stock Market Today: Dow Pressured By Hot Inflation Report; Oracle Lifts These Tech Stocks (Live Coverage)",
-      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-ppi-inflation-report-oracle-stock-orcl-earnings/?src=A00220&yptr=yahoo",
-      "published_at": "2026-12-15T15:17:54Z",
-      "score": -1,
-      "label": "neutral"
-    },
-    {
-      "id": "150fdf1f6320",
+      "id": "2ee03d2dadf1",
       "source": "news",
       "publisher": "TIKR",
-      "title": "Tesla Rises 4% on Long-Awaited EU Assisted Driving Approval: \u201cThe Software Is Ready to Go\u201d",
-      "url": "https://www.tikr.com/blog/tesla-rises-4-on-long-awaited-eu-assisted-driving-approval-the-software-is-ready-to-go?ref=yahoofinance&tlnk=yf-261215-xcw72gpc",
-      "published_at": "2026-12-15T15:01:10Z",
-      "score": 85,
+      "title": "Musk: Tesla Maintenance Costs Are \u201cAlready Much Lower.\u201d That Makes Cybercab\u2019s Cost-per-Mile Math Easier",
+      "url": "https://www.tikr.com/blog/musk-tesla-maintenance-costs-are-already-much-lower-that-makes-cybercabs-cost-per-mile-math-easier?ref=yahoofinance&tlnk=yf-261215-25r3hr8g",
+      "published_at": "2026-12-15T22:39:11Z",
+      "score": 38,
+      "label": "bullish"
+    },
+    {
+      "id": "f6a11d07c3a5",
+      "source": "news",
+      "publisher": "Zacks",
+      "title": "Tesla (TSLA) Gains As Market Dips: What You Should Know",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-gains-market-dips-214504766.html",
+      "published_at": "2026-12-15T21:45:04Z",
+      "score": 9,
+      "label": "neutral"
+    },
+    {
+      "id": "8ccee5b77444",
+      "source": "news",
+      "publisher": "Barrons.com",
+      "title": "Oracle, Nvidia, Anthropic, Cloudflare, Pfizer, Grail, and More Stocks That Explain Today\u2019s Market",
+      "url": "https://www.barrons.com/articles/stock-movers-8909fb64?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-15T21:27:00Z",
+      "score": 1,
+      "label": "neutral"
+    },
+    {
+      "id": "d7ff02253bf4",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Musk Thanks the EU, Which \u201cVoted Overwhelmingly\u201d to Approve FSD. Is Europe Worth $1 Billion a Year to Tesla?",
+      "url": "https://www.tikr.com/blog/musk-thanks-the-eu-which-voted-overwhelmingly-to-approve-fsd-is-europe-worth-1-billion-a-year-to-tesla?ref=yahoofinance&tlnk=yf-261215-jh27r7h3",
+      "published_at": "2026-12-15T21:20:45Z",
+      "score": 23,
+      "label": "bullish"
+    },
+    {
+      "id": "06150d9c580c",
+      "source": "news",
+      "publisher": "Barrons.com",
+      "title": "Carl Icahn Is His Own Company\u2019s Worst Enemy in Moody\u2019s Downgrade",
+      "url": "https://www.barrons.com/articles/carl-icahn-moodys-downgrade-stock-debt-05c2b974?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-15T21:20:00Z",
+      "score": -57,
+      "label": "bearish"
+    },
+    {
+      "id": "f87c61e95b3b",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Is Tesla Stock a Smart Buy After Its Failed SpaceX Merger?",
+      "url": "https://www.fool.com/investing/2026/12/15/is-tesla-stock-a-smart-buy-after-its-failed-spacex-merger/",
+      "published_at": "2026-12-15T21:15:01Z",
+      "score": 13,
+      "label": "neutral"
+    },
+    {
+      "id": "03877067a39a",
+      "source": "news",
+      "publisher": "The Wall Street Journal",
+      "title": "Tesla\u2019s Future Hangs on Self-Driving. Europe Is About to Test That Bet.",
+      "url": "https://www.wsj.com/business/autos/teslas-future-hangs-on-self-driving-europe-is-about-to-test-that-bet-9882ba2a?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-15T21:06:00Z",
+      "score": 20,
       "label": "bullish"
     },
     {
@@ -612,19 +642,189 @@
       "publisher": "Investor's Business Daily",
       "title": "Tesla Becomes First Carmaker To Win EU Approval For Self-Driving Software",
       "url": "https://www.investors.com/news/tesla-fsd-eu-europe-approval-tsla-stock/?src=A00220&yptr=yahoo",
-      "published_at": "2026-12-15T14:57:20Z",
+      "published_at": "2026-12-15T21:01:50Z",
       "score": 80,
       "label": "bullish"
     },
     {
-      "id": "bda564467186",
+      "id": "b8173d399970",
       "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Jim Cramer Says He\u2019d \u2018Much Rather Own SpaceX\u2019 Than Tesla. Today Tesla Is Rising 4% After EU States Voted to Approve Its Assisted Driving System",
-      "url": "https://247wallst.com/investing/2026/12/15/jim-cramer-says-hed-much-rather-own-spacex-than-tesla-today-tesla-is-rising-4-after-eu-states-voted-to-approve-its-assisted-driving-system/",
-      "published_at": "2026-12-15T14:55:41Z",
-      "score": 94,
+      "publisher": "Benzinga",
+      "title": "SpaceX Turning Into Boeing One Day? Cathie Wood Reassures on Elon Musk\u2019s Worst Fear With \u2018True Talent Is Treasure\u2019",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-turning-boeing-one-day-203005131.html",
+      "published_at": "2026-12-15T20:30:05Z",
+      "score": 8,
+      "label": "neutral"
+    },
+    {
+      "id": "f4373e574cd9",
+      "source": "news",
+      "publisher": "Stocktwits",
+      "title": "Tesla CEO Elon Musk Eyes FSD Approval In UK By Q1 2027 After EU Greenlight",
+      "url": "https://stocktwits.com/news-articles/markets/equity/tesla-ceo-elon-musk-eyes-fsd-approval-in-uk-by-q1-2027-after-eu-greenlight/cN5yXA7RabD",
+      "published_at": "2026-12-15T20:19:30Z",
+      "score": 31,
       "label": "bullish"
+    },
+    {
+      "id": "e4a29680e378",
+      "source": "news",
+      "publisher": "MT Newswires",
+      "title": "General Motors Promotes Sterling Anderson to President",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/general-motors-promotes-sterling-anderson-201126265.html",
+      "published_at": "2026-12-15T20:11:26Z",
+      "score": 11,
+      "label": "neutral"
+    },
+    {
+      "id": "006d29c45876",
+      "source": "news",
+      "publisher": "Associated Press",
+      "title": "Tesla gets approval for cars to go hands-free in Europe, a big win as it tries to revive sales there",
+      "url": "https://finance.yahoo.com/technology/articles/tesla-gets-approval-cars-hands-193913227.html",
+      "published_at": "2026-12-15T19:39:13Z",
+      "score": 93,
+      "label": "bullish"
+    },
+    {
+      "id": "12db55b3c511",
+      "source": "news",
+      "publisher": "Barrons.com",
+      "title": "Tesla\u2019s Self-Driving Win in Europe Is a Big Win for the Stock",
+      "url": "https://www.barrons.com/articles/tesla-stock-price-self-driving-europe-approval-5c87b4e1?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-15T19:08:00Z",
+      "score": 90,
+      "label": "bullish"
+    },
+    {
+      "id": "486fa900d750",
+      "source": "news",
+      "publisher": "Bankless",
+      "title": "Coinbase Rolls Out Dozens of Stock Perps for US Traders",
+      "url": "https://www.bankless.com/read/news/coinbase-rolls-out-dozens-of-stock-perps-for-us-traders",
+      "published_at": "2026-12-15T19:04:44Z",
+      "score": 3,
+      "label": "neutral"
+    },
+    {
+      "id": "422acc5e2720",
+      "source": "news",
+      "publisher": "TheStreet",
+      "title": "Michael Burry doubles down on BYD as Tesla faces new questions",
+      "url": "https://www.thestreet.com/investing/stocks/michael-burry-doubles-down-on-byd-as-tesla-faces-new-questions",
+      "published_at": "2026-12-15T18:33:00Z",
+      "score": -52,
+      "label": "bearish"
+    },
+    {
+      "id": "6de7723df521",
+      "source": "news",
+      "publisher": "Barchart",
+      "title": "Uber Technologies Shows Unusual Put Options Activity - Is UBER Too Cheap Here?",
+      "url": "https://www.barchart.com/story/news/9296211/uber-technologies-shows-unusual-put-options-activity-is-uber-too-cheap-here",
+      "published_at": "2026-12-15T18:30:03Z",
+      "score": 7,
+      "label": "neutral"
+    },
+    {
+      "id": "8db77ff71b9d",
+      "source": "news",
+      "publisher": "GuruFocus.com",
+      "title": "Tesla Stocks Climb 3.51% After EU Member States Back Assisted Driving Bloc-Wide",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-climb-3-51-182403452.html",
+      "published_at": "2026-12-15T18:24:03Z",
+      "score": 54,
+      "label": "bullish"
+    },
+    {
+      "id": "d16b92a01dcc",
+      "source": "news",
+      "publisher": "Yahoo Finance",
+      "title": "GM's leadership moves hint at CEO Barra's successor",
+      "url": "https://finance.yahoo.com/markets/stocks/article/gms-leadership-moves-hint-at-ceo-barras-successor-181839963.html",
+      "published_at": "2026-12-15T18:18:39Z",
+      "score": -35,
+      "label": "bearish"
+    },
+    {
+      "id": "786046ef03ac",
+      "source": "news",
+      "publisher": "Simply Wall St.",
+      "title": "Is Tryg (CPSE:TRYG) A Bargain On Its Tesla Insurance Discount Move?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tryg-cpse-tryg-bargain-tesla-181116710.html",
+      "published_at": "2026-12-15T18:11:16Z",
+      "score": 3,
+      "label": "neutral"
+    },
+    {
+      "id": "3f8be163c256",
+      "source": "news",
+      "publisher": "Simply Wall St.",
+      "title": "What Could Texas Lawmakers Taking Away Tesla (TSLA) Tax Breaks Mean?",
+      "url": "https://finance.yahoo.com/economy/policy/articles/could-texas-lawmakers-taking-away-180833214.html",
+      "published_at": "2026-12-15T18:08:33Z",
+      "score": -44,
+      "label": "bearish"
+    },
+    {
+      "id": "08f8ce4b2c40",
+      "source": "news",
+      "publisher": "Benzinga Prediction Markets",
+      "title": "Tesla Quietly Removes China From FSD Subscription List as Europe Gives Musk A Major Win",
+      "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64176216/tesla-removes-china-fsd-list?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
+      "published_at": "2026-12-15T17:53:07Z",
+      "score": -32,
+      "label": "bearish"
+    },
+    {
+      "id": "e887f01eb2e1",
+      "source": "news",
+      "publisher": "Zacks",
+      "title": "Zacks Investment Ideas feature highlights: Meta Platforms, Alphabet, Tesla, Oracle and Nvidia",
+      "url": "https://finance.yahoo.com/technology/ai/articles/zacks-investment-ideas-feature-highlights-173300516.html",
+      "published_at": "2026-12-15T17:33:00Z",
+      "score": 3,
+      "label": "neutral"
+    },
+    {
+      "id": "d43e50ef17f7",
+      "source": "news",
+      "publisher": "TechCrunch",
+      "title": "Tesla gets green light to sell its assisted-driving software across the EU",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tesla-gets-green-light-sell-172556414.html",
+      "published_at": "2026-12-15T17:25:56Z",
+      "score": 90,
+      "label": "bullish"
+    },
+    {
+      "id": "599946292e50",
+      "source": "news",
+      "publisher": "Simply Wall St.",
+      "title": "Tryg (CPSE:TRYG) Launches 10% Insurance Discount For Full Self Driving Users",
+      "url": "https://finance.yahoo.com/healthcare/articles/tryg-cpse-tryg-launches-10-171359370.html",
+      "published_at": "2026-12-15T17:13:59Z",
+      "score": 75,
+      "label": "bullish"
+    },
+    {
+      "id": "fb356cac2649",
+      "source": "news",
+      "publisher": "Trefis",
+      "title": "IWF Or VUG: Are You In The Right Fund?",
+      "url": "https://www.trefis.com/stock/iwf/articles/635104/iwf-or-vug-are-you-in-the-right-growth-fund/2026-12-15",
+      "published_at": "2026-12-15T17:12:27Z",
+      "score": 11,
+      "label": "neutral"
+    },
+    {
+      "id": "75adffb1ce53",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Tesla Is \u201cIncreasingly Cash Flow Negative\u201d as Capex Climbs, per George Noble. Can Optimus and Cybercab Pay for It?",
+      "url": "https://www.tikr.com/blog/tesla-is-increasingly-cash-flow-negative-as-capex-climbs-per-george-noble-can-optimus-and-cybercab-pay-for-it?ref=yahoofinance&tlnk=yf-261215-528wqm7j",
+      "published_at": "2026-12-15T16:52:35Z",
+      "score": -75,
+      "label": "bearish"
     },
     {
       "id": "9afa5d71ab25",
@@ -632,209 +832,9 @@
       "publisher": "Reuters",
       "title": "Tesla wins key EU nod for assisted driving tech, a boost in EV battle",
       "url": "https://finance.yahoo.com/technology/articles/eu-countries-approve-tesla-assisted-104022482.html",
-      "published_at": "2026-12-15T14:52:08Z",
+      "published_at": "2026-12-15T16:44:23Z",
       "score": 94,
       "label": "bullish"
-    },
-    {
-      "id": "a97a5ef609d5",
-      "source": "news",
-      "publisher": "Euronews",
-      "title": "Tesla gets green light for assisted driving in all 27 EU countries",
-      "url": "https://www.euronews.com/2026/12/15/tesla-gets-green-light-for-assisted-driving-in-all-27-eu-countries",
-      "published_at": "2026-12-15T14:12:59Z",
-      "score": 83,
-      "label": "bullish"
-    },
-    {
-      "id": "42966d357e6e",
-      "source": "news",
-      "publisher": "MT Newswires",
-      "title": "Sector Update: Consumer Stocks Advancing Pre-Bell Tuesday",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-advancing-pre-135225383.html",
-      "published_at": "2026-12-15T13:52:25Z",
-      "score": -31,
-      "label": "bearish"
-    },
-    {
-      "id": "bbf04cb683fd",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Starlink \u201cShould Be Valued Like Any Other Telecom Company,\u201d Says Nilay Patel. SpaceX\u2019s Multiple Says Otherwise",
-      "url": "https://www.tikr.com/blog/starlink-should-be-valued-like-any-other-telecom-company-says-nilay-patel-spacexs-multiple-says-otherwise?ref=yahoofinance&tlnk=yf-261215-x7xcmwc8",
-      "published_at": "2026-12-15T13:51:57Z",
-      "score": 29,
-      "label": "bullish"
-    },
-    {
-      "id": "c9117e6a7a14",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "After Four Downgrades in a Week, Jefferies Still Sees 49% Upside in Uber",
-      "url": "https://www.tikr.com/blog/after-four-downgrades-in-a-week-jefferies-still-sees-49-upside-in-uber?ref=yahoofinance&tlnk=yf-261215-w3v4x3f2",
-      "published_at": "2026-12-15T13:51:46Z",
-      "score": 80,
-      "label": "bullish"
-    },
-    {
-      "id": "c1d8fbe1fe78",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Bill Ackman Holds Uber Through a 29% Slide\u2014Why George Soros Just Bailed",
-      "url": "https://247wallst.com/investing/2026/12/15/bill-ackman-holds-uber-through-a-29-slide-why-george-soros-just-bailed/",
-      "published_at": "2026-12-15T13:45:29Z",
-      "score": -47,
-      "label": "bearish"
-    },
-    {
-      "id": "f3d892a15f84",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Musk Says Every AI4 Tesla Is \u201cCapable of Being a Robotaxi.\u201d So What\u2019s Cybercab For?",
-      "url": "https://www.tikr.com/blog/musk-says-every-ai4-tesla-is-capable-of-being-a-robotaxi-so-whats-cybercab-for?ref=yahoofinance&tlnk=yf-261215-f2hmxgw3",
-      "published_at": "2026-12-15T13:08:50Z",
-      "score": 2,
-      "label": "neutral"
-    },
-    {
-      "id": "56fdd8fff823",
-      "source": "news",
-      "publisher": "Yahoo Finance",
-      "title": "Tesla stock jumps after EU votes to approve Assisted Driving",
-      "url": "https://finance.yahoo.com/technology/article/tesla-stock-jumps-after-eu-votes-to-approve-assisted-driving-125902501.html",
-      "published_at": "2026-12-15T12:59:02Z",
-      "score": 28,
-      "label": "bullish"
-    },
-    {
-      "id": "d0845573930f",
-      "source": "news",
-      "publisher": "Moneywise",
-      "title": "\u2018Hundred-year flood\u2019: Tim Cook said he has never seen a price shock like this \u2014 Elon Musk agrees. Protect your wealth",
-      "url": "https://finance.yahoo.com/economy/articles/hundred-flood-tim-cook-said-124500468.html",
-      "published_at": "2026-12-15T12:45:00Z",
-      "score": 7,
-      "label": "neutral"
-    },
-    {
-      "id": "9415a7909451",
-      "source": "news",
-      "publisher": "Stocktwits",
-      "title": "Tesla Says \u2018Software Is Ready To Go\u2019 After Securing Much-Awaited EU Backing For Assisted Driving Rollout",
-      "url": "https://stocktwits.com/news-articles/markets/equity/tesla-says-software-is-ready-to-go-after-securing-much-awaited-eu-backing-for-assisted-driving-rollout/cN5yReoRab4",
-      "published_at": "2026-12-15T12:30:32Z",
-      "score": 89,
-      "label": "bullish"
-    },
-    {
-      "id": "3363ab8f134f",
-      "source": "news",
-      "publisher": "The Wall Street Journal",
-      "title": "Tesla Stock Rises on EU Assisted-Driving Approval",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026/card/tesla-stock-rises-on-eu-assissted-driving-approval-XfX4cMQ9FlbtGgX3nZYW?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-15T12:27:37Z",
-      "score": 56,
-      "label": "bullish"
-    },
-    {
-      "id": "d67c20192cab",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Tesla Hikes Model Y L Price While Rivals Cut Theirs. Is Its Pricing Power Back?",
-      "url": "https://www.tikr.com/blog/tesla-hikes-model-y-l-price-while-rivals-cut-theirs-is-its-pricing-power-back?ref=yahoofinance&tlnk=yf-261215-vf6qpxmv",
-      "published_at": "2026-12-15T12:21:18Z",
-      "score": -51,
-      "label": "bearish"
-    },
-    {
-      "id": "11d5990a541a",
-      "source": "news",
-      "publisher": "The Wall Street Journal",
-      "title": "Tesla Wins EU Approval for Assisted Driving Rollout",
-      "url": "https://www.wsj.com/business/autos/european-union-votes-to-approve-teslas-assisted-driving-software-17c47da0?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-15T12:19:00Z",
-      "score": 91,
-      "label": "bullish"
-    },
-    {
-      "id": "3f278b4478a7",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Tesla vs. SpaceX: One 15% Drop Unmasks the Real Bet",
-      "url": "https://247wallst.com/investing/2026/12/15/tesla-vs-spacex-one-15-drop-unmasks-the-real-bet/",
-      "published_at": "2026-12-15T12:15:43Z",
-      "score": -93,
-      "label": "bearish"
-    },
-    {
-      "id": "c3b218b600df",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "SpaceX Is Up 15% in a Week While the S&P 500 Fell. Is Walking Away From Tesla Really That Good?",
-      "url": "https://www.tikr.com/blog/spacex-is-up-15-in-a-week-while-the-sp-500-fell-is-walking-away-from-tesla-really-that-good?ref=yahoofinance&tlnk=yf-261215-hr9fp38f",
-      "published_at": "2026-12-15T12:10:50Z",
-      "score": 21,
-      "label": "bullish"
-    },
-    {
-      "id": "8ccee5b77444",
-      "source": "news",
-      "publisher": "Barrons.com",
-      "title": "Oracle, Tesla, Anthropic, Cloudflare, and More Stocks That Explain Today\u2019s Market",
-      "url": "https://www.barrons.com/articles/stock-movers-8909fb64?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-15T11:54:00Z",
-      "score": 0,
-      "label": "neutral"
-    },
-    {
-      "id": "dbeb22e75ab3",
-      "source": "news",
-      "publisher": "Barrons.com",
-      "title": "How Tesla\u2019s Self-Driving Win in Europe Can Boost Earnings",
-      "url": "https://www.barrons.com/articles/tesla-stock-self-driving-europe-approval-5c87b4e1?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-15T11:50:00Z",
-      "score": 74,
-      "label": "bullish"
-    },
-    {
-      "id": "750983426830",
-      "source": "news",
-      "publisher": "Simply Wall St.",
-      "title": "Latest News In Energy Transition - Southeast Asia's Solar Surge Offers Opportunities for Europe",
-      "url": "https://finance.yahoo.com/energy/articles/latest-news-energy-transition-southeast-113715164.html",
-      "published_at": "2026-12-15T11:37:15Z",
-      "score": 83,
-      "label": "bullish"
-    },
-    {
-      "id": "f810dbc04a6d",
-      "source": "news",
-      "publisher": "InvestorsHub",
-      "title": "Tesla Gains EU Member State Backing for Wider Rollout of Assisted Driving Technology",
-      "url": "https://investorshub.advfn.com/market-news/article/41848/tesla-gains-eu-member-state-backing-for-wider-rollout-of-assisted-driving-technology",
-      "published_at": "2026-12-15T11:02:09Z",
-      "score": 93,
-      "label": "bullish"
-    },
-    {
-      "id": "b8cb651329cb",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Urban Transit Riders Are \u201cNot Likely CyberCab Customers,\u201d Warns Jim Chanos. Tesla\u2019s Valuation Needs Them Anyway",
-      "url": "https://www.tikr.com/blog/urban-transit-riders-are-not-likely-cybercab-customers-warns-jim-chanos-teslas-valuation-needs-them-anyway?ref=yahoofinance&tlnk=yf-261215-vr9vc44g",
-      "published_at": "2026-12-15T09:55:01Z",
-      "score": -2,
-      "label": "neutral"
-    },
-    {
-      "id": "8e06f8227086",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Stifel Cut Its Tesla Target to $426 From $491. It Still Sees 17% Upside",
-      "url": "https://www.tikr.com/blog/stifel-cut-its-tesla-target-to-426-from-491-it-still-sees-17-upside?ref=yahoofinance&tlnk=yf-261215-8f3fqqxh",
-      "published_at": "2026-12-15T06:00:35Z",
-      "score": -87,
-      "label": "bearish"
     }
   ]
 }
