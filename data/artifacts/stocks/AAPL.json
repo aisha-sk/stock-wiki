@@ -2,19 +2,15 @@
   "schema_version": "1.1",
   "symbol": "AAPL",
   "name": "Apple Inc.",
-  "generated_at": "2026-12-16T09:42:49Z",
+  "generated_at": "2026-12-17T02:02:08Z",
   "is_demo_data": false,
   "quote": {
-    "price": 332.67,
-    "change_pct": -1.77,
-    "as_of": "2026-12-14",
+    "price": 327.68,
+    "change_pct": -1.5,
+    "as_of": "2026-12-15",
     "currency": "USD"
   },
   "prices": [
-    {
-      "date": "2026-06-25",
-      "close": 274.7
-    },
     {
       "date": "2026-06-26",
       "close": 283.32
@@ -490,17 +486,21 @@
     {
       "date": "2026-12-14",
       "close": 332.67
+    },
+    {
+      "date": "2026-12-15",
+      "close": 327.68
     }
   ],
   "forecast": {
     "horizon_days": 5,
     "move": "quiet",
-    "prob_large": 0.2452,
+    "prob_large": 0.4664,
     "typical_move_pct": 3.502,
-    "confidence": 0.7548,
-    "made_at": "2026-12-16T09:42:49Z",
-    "as_of_date": "2026-12-14",
-    "target_date": "2026-12-21",
+    "confidence": 0.5336000000000001,
+    "made_at": "2026-12-17T02:02:08Z",
+    "as_of_date": "2026-12-15",
+    "target_date": "2026-12-22",
     "model_name": "move-xgb",
     "model_version": "20"
   },
@@ -520,7 +520,7 @@
       {
         "source": "news",
         "display_name": "News media",
-        "score": -6,
+        "score": 16,
         "label": "neutral",
         "doc_count": 50,
         "note": "50 articles, last 7 days",
@@ -529,10 +529,10 @@
       }
     ],
     "gap": {
-      "points": 32,
+      "points": 10,
       "most_bullish": "analysts",
       "most_bearish": "news",
-      "summary": "Wall Street analysts lean bullish while News media are neutral."
+      "summary": "The available groups are close together."
     }
   },
   "headlines": [
@@ -542,298 +542,298 @@
       "publisher": "Yahoo Finance",
       "title": "Consensus: 26 buy, 12 hold, 6 sell (Dec 2026)",
       "url": null,
-      "published_at": "2026-12-16T09:42:49Z",
+      "published_at": "2026-12-17T02:02:08Z",
       "score": 26,
       "label": "bullish"
     },
     {
-      "id": "d6c123a0f65f",
+      "id": "80acb3d983fe",
       "source": "news",
       "publisher": "BeInCrypto",
-      "title": "Nvidia Stock Must Double, and Retail Investors Expect a Long Wait",
-      "url": "https://beincrypto.com/nvidia-stock-retail-investors-long-wait/?utm_source=yahoo&utm_medium=syndication",
-      "published_at": "2026-12-16T07:00:00Z",
-      "score": -55,
+      "title": "BTIG's Krinsky Says No S&P 500 Bottom Yet, Eyes 6,600",
+      "url": "https://beincrypto.com/sp-500-bottom-krinsky-6600-target/?utm_source=yahoo&utm_medium=syndication",
+      "published_at": "2026-12-17T01:05:00Z",
+      "score": -18,
+      "label": "neutral"
+    },
+    {
+      "id": "f152ff397186",
+      "source": "news",
+      "publisher": "TheStreet",
+      "title": "iPhone 18 shoppers have a Jan. 8 problem with Apple",
+      "url": "https://www.thestreet.com/retail/iphone-18-shoppers-have-a-jan-8-problem-with-apple",
+      "published_at": "2026-12-17T01:03:00Z",
+      "score": -95,
       "label": "bearish"
     },
     {
-      "id": "e4904cd20a8e",
+      "id": "4b24a94bcf7c",
       "source": "news",
-      "publisher": "Benzinga",
-      "title": "The AI Boom Has an Unexpected Casualty: Affordable Smartphones",
-      "url": "https://finance.yahoo.com/technology/articles/ai-boom-unexpected-casualty-affordable-013004652.html",
-      "published_at": "2026-12-16T01:30:04Z",
-      "score": 4,
-      "label": "neutral"
-    },
-    {
-      "id": "08ed170ac8c6",
-      "source": "news",
-      "publisher": "The Independent",
-      "title": "Apple CEO John Ternus meets Kevin Sinfield, the man pushing his products to their extremes",
-      "url": "https://www.independent.co.uk/tech/apple-john-ternus-ceo-kevin-sinfield-watch-b3103413.html",
-      "published_at": "2026-12-16T00:57:41Z",
-      "score": 7,
-      "label": "neutral"
-    },
-    {
-      "id": "5db873afbb16",
-      "source": "news",
-      "publisher": "Yahoo Finance Video",
-      "title": "OpenAI impresses with release of \"SkyDive\", AI build-out spending not over for Oracle",
-      "url": "https://finance.yahoo.com/video/openai-impresses-with-release-of-skydive-ai-build-out-spending-not-over-for-oracle-221215985.html",
-      "published_at": "2026-12-15T22:12:15Z",
-      "score": 80,
+      "publisher": "Investing.com",
+      "title": "U.S. stock futures upbeat after tech rebound boosts Wall St",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-upbeat-tech-004548022.html",
+      "published_at": "2026-12-17T00:45:48Z",
+      "score": 54,
       "label": "bullish"
     },
     {
-      "id": "097f18556526",
+      "id": "221aa7c0df2f",
       "source": "news",
-      "publisher": "Barchart",
-      "title": "Why Apple Stock Is Set to Deliver Solid Gains in 2027",
-      "url": "https://www.barchart.com/story/news/9299629/why-apple-stock-is-set-to-deliver-solid-gains-in-2027",
-      "published_at": "2026-12-15T22:05:24Z",
-      "score": 88,
+      "publisher": "Stocktwits",
+      "title": "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks \u2014 META, ANT, NVDA, AVGO In Focus",
+      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-gain-amid-uptick-in-chipmaker-stocks-meta-ant-nvda-avgo-in-focus/cNdTUWSRac5",
+      "published_at": "2026-12-17T00:34:19Z",
+      "score": 77,
       "label": "bullish"
     },
     {
-      "id": "12c1052e3e19",
+      "id": "2a4d81e287e2",
       "source": "news",
-      "publisher": "Yahoo Finance Video",
-      "title": "Nvidia stock hits lowest level since May 2025",
-      "url": "https://finance.yahoo.com/video/nvidia-stock-hits-lowest-level-since-may-2025-215840343.html",
-      "published_at": "2026-12-15T21:58:40Z",
-      "score": -93,
-      "label": "bearish"
-    },
-    {
-      "id": "0caea9fe3c77",
-      "source": "news",
-      "publisher": "Zacks",
-      "title": "Here's Why Apple (AAPL) Fell More Than Broader Market",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-apple-aapl-fell-214504432.html",
-      "published_at": "2026-12-15T21:45:04Z",
-      "score": -91,
-      "label": "bearish"
-    },
-    {
-      "id": "784ecce521ee",
-      "source": "news",
-      "publisher": "Yahoo Finance Video",
-      "title": "Why the creators of Apple iOS Shortcuts left to create OpenAI's Skydive",
-      "url": "https://finance.yahoo.com/video/why-the-creators-of-apple-ios-shortcuts-left-to-create-openais-skydive-213336900.html",
-      "published_at": "2026-12-15T21:33:36Z",
-      "score": -8,
-      "label": "neutral"
-    },
-    {
-      "id": "c6a260205e94",
-      "source": "news",
-      "publisher": "Yahoo Finance Video",
-      "title": "OpenAI's Skydive wows users: Watch the YF demo",
-      "url": "https://finance.yahoo.com/video/openais-skydive-wows-users-watch-the-yf-demo-212301839.html",
-      "published_at": "2026-12-15T21:23:01Z",
-      "score": 13,
-      "label": "neutral"
-    },
-    {
-      "id": "d3d783820b1f",
-      "source": "news",
-      "publisher": "Associated Press",
-      "title": "How major US stock indexes fared Tuesday 12/15/2026",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html",
-      "published_at": "2026-12-15T21:16:21Z",
-      "score": -22,
-      "label": "bearish"
-    },
-    {
-      "id": "8a2de97af394",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Franklin Templeton Grew Its 13F Portfolio 2.5% to $474 Billion, With Microsoft, Apple and Nvidia on Top",
-      "url": "https://247wallst.com/investing/2026/12/15/franklin-templeton-grew-its-13f-portfolio-2-5-to-474-billion-with-microsoft-apple-and-nvidia-on-top/",
-      "published_at": "2026-12-15T20:53:50Z",
-      "score": 83,
+      "publisher": "The Wall Street Journal",
+      "title": "Nikkei Rises 1.3%, Tracking Wall Street Gains",
+      "url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-3-tracking-wall-street-gains-859fdd92?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-17T00:19:00Z",
+      "score": 59,
       "label": "bullish"
     },
     {
-      "id": "b7232b0aa1fb",
+      "id": "3a218377664d",
       "source": "news",
-      "publisher": "The Independent",
-      "title": "iPhone owners have until 21 December to claim share of $250m Siri settlement",
-      "url": "https://www.independent.co.uk/tech/iphone-16-lawsuit-settlement-siri-apple-b3103378.html",
-      "published_at": "2026-12-15T20:09:42Z",
-      "score": 0,
-      "label": "neutral"
+      "publisher": "Simply Wall St.",
+      "title": "Micron Technology (MU) Lands $8.5 Billion Advanced Memory Deal",
+      "url": "https://finance.yahoo.com/technology/articles/micron-technology-mu-lands-8-232236138.html",
+      "published_at": "2026-12-16T23:22:36Z",
+      "score": 24,
+      "label": "bullish"
     },
     {
-      "id": "4ae90a143197",
+      "id": "6bff2a8317cb",
+      "source": "news",
+      "publisher": "Reuters",
+      "title": "US stocks jump with tech; US yields, dollar also rise",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-fall-sharply-worries-020653606.html",
+      "published_at": "2026-12-16T22:51:50Z",
+      "score": 76,
+      "label": "bullish"
+    },
+    {
+      "id": "6b0d0a657f49",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/",
+      "published_at": "2026-12-16T22:15:36Z",
+      "score": 77,
+      "label": "bullish"
+    },
+    {
+      "id": "0ba708cff1ca",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Opinion: \u201cApple Underperforms\u201d in 2027, per Ed Elson. Is Its Premium Multiple Finally the Problem?",
+      "url": "https://www.tikr.com/blog/opinion-apple-underperforms-in-2027-per-ed-elson-is-its-premium-multiple-finally-the-problem?ref=yahoofinance&tlnk=yf-261216-4cwpf3hp",
+      "published_at": "2026-12-16T21:59:29Z",
+      "score": -59,
+      "label": "bearish"
+    },
+    {
+      "id": "a89a62209293",
+      "source": "news",
+      "publisher": "MT Newswires",
+      "title": "Update: US Equity Indexes Advance as Chipmakers Bounce Amid Rising Treasury Yields, Surging Dollar",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-advance-chipmakers-215733546.html",
+      "published_at": "2026-12-16T21:57:33Z",
+      "score": 55,
+      "label": "bullish"
+    },
+    {
+      "id": "7e03ffcb157a",
+      "source": "news",
+      "publisher": "MarketBeat",
+      "title": "Apple's $8.5 Billion Bet on Micron Could Help Rewrite the Memory Chip Cycle",
+      "url": "https://www.marketbeat.com/articles/apples-85-billion-bet-on-micron-could-help-rewrite-the-memory-chip-cycle/?utm_source=yahoofinance&utm_medium=yahoofinance",
+      "published_at": "2026-12-16T21:45:00Z",
+      "score": 78,
+      "label": "bullish"
+    },
+    {
+      "id": "7df1273bf448",
+      "source": "news",
+      "publisher": "The Wall Street Journal",
+      "title": "U.S. Stocks Rise After Tech Deals Ease AI Fears",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-after-tech-deals-ease-ai-fears-4cc5aee2?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-16T21:41:00Z",
+      "score": 35,
+      "label": "bullish"
+    },
+    {
+      "id": "b165a5e1726f",
       "source": "news",
       "publisher": "Barrons.com",
-      "title": "Meta\u2019s Faustian Bargain Is Getting Expensive",
-      "url": "https://www.barrons.com/articles/a-musing-on-metas-mountainous-money-needs-39f64fa4?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-15T19:08:00Z",
+      "title": "Nvidia, Micron, GE Vernova, Caterpillar, Jabil, Rocket Lab, and More Stocks That Explain Today\u2019s Market",
+      "url": "https://www.barrons.com/articles/stock-movers-399fd6c0?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-16T21:33:00Z",
       "score": 2,
       "label": "neutral"
     },
     {
-      "id": "867c356c5e09",
+      "id": "01bb8b95a22d",
       "source": "news",
-      "publisher": "GuruFocus.com",
-      "title": "Apple Stocks Move Lower While First Houston-Built Mac Minis Ship",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-move-lower-while-190104217.html",
-      "published_at": "2026-12-15T19:01:04Z",
-      "score": -94,
-      "label": "bearish"
-    },
-    {
-      "id": "e284d2d373bb",
-      "source": "news",
-      "publisher": "Starter Story",
-      "title": "He was broke and made $10k/month with TikTok slideshows and a VA \ud83e\udd2f",
-      "url": "https://starterstory.videonest.co/videos/2675633/he-was-broke-and-made-10k-month-with-tiktok-slides-IoQARwqXo5",
-      "published_at": "2026-12-15T18:33:45Z",
-      "score": -27,
-      "label": "bearish"
-    },
-    {
-      "id": "8d8be3bfb7fc",
-      "source": "news",
-      "publisher": "Simply Wall St.",
-      "title": "What Is Apple (AAPL) Planning With Six IPhones, Smart Glasses And Houston Assembly?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-planning-six-iphones-180740240.html",
-      "published_at": "2026-12-15T18:07:40Z",
-      "score": 3,
-      "label": "neutral"
-    },
-    {
-      "id": "551cd9bc6577",
-      "source": "news",
-      "publisher": "Benzinga",
-      "title": "AI Stocks Hit by \u2018Perfect Storm\u2019: Dan Ives Says the 'Strong Will Get Stronger' \u2014 His 7 Stock Picks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ai-stocks-hit-perfect-storm-173006028.html",
-      "published_at": "2026-12-15T17:30:06Z",
+      "publisher": "Reuters",
+      "title": "US stocks rally, powered by tech shares",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html",
+      "published_at": "2026-12-16T21:24:23Z",
       "score": 44,
       "label": "bullish"
     },
     {
-      "id": "e3d6816e479c",
+      "id": "4dc52823043d",
       "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Cisco, Exxon, Apple: What America's Most Valuable Companies Since 2000 Teach S&P 500 Investors",
-      "url": "https://www.fool.com/investing/2026/12/15/cisco-exxon-apple-what-americas-most-valuable-companies-since-2000-teach-s-and-p-500-investors/",
-      "published_at": "2026-12-15T17:20:02Z",
-      "score": 6,
-      "label": "neutral"
-    },
-    {
-      "id": "904f2c8007bc",
-      "source": "news",
-      "publisher": "MarketBeat",
-      "title": "Can Alexa Give Amazon an Edge in the AI Device Race Heading Into 2027?",
-      "url": "https://www.marketbeat.com/articles/can-alexa-give-amazon-an-edge-in-the-ai-device-race-heading-into-2027/?utm_source=yahoofinance&utm_medium=yahoofinance",
-      "published_at": "2026-12-15T17:20:00Z",
-      "score": 29,
+      "publisher": "Investor's Business Daily",
+      "title": "Micron Stock Jumps On $8.5 Billion Apple Supply Deal",
+      "url": "https://www.investors.com/news/technology/micron-stock-mu-apple-supply-deal-memory-chips/?src=A00220&yptr=yahoo",
+      "published_at": "2026-12-16T21:21:28Z",
+      "score": 21,
       "label": "bullish"
     },
     {
-      "id": "fb356cac2649",
+      "id": "3c3743109448",
       "source": "news",
-      "publisher": "Trefis",
-      "title": "IWF Or VUG: Are You In The Right Fund?",
-      "url": "https://www.trefis.com/stock/iwf/articles/635104/iwf-or-vug-are-you-in-the-right-growth-fund/2026-12-15",
-      "published_at": "2026-12-15T17:12:27Z",
-      "score": 11,
+      "publisher": "Investor's Business Daily",
+      "title": "AI Infrastructure Stocks Power Up; GE Vernova, Bloom Energy Jump",
+      "url": "https://www.investors.com/news/ai-infrastructure-stocks-power-up-ge-vernova-bloom-energy-caterpillar/?src=A00220&yptr=yahoo",
+      "published_at": "2026-12-16T21:19:59Z",
+      "score": 43,
+      "label": "bullish"
+    },
+    {
+      "id": "00a535f7c23c",
+      "source": "news",
+      "publisher": "The Wall Street Journal",
+      "title": "Tech Stocks Bounce Back",
+      "url": "https://www.wsj.com/finance/currencies/tech-stocks-bounce-back-b99008c0?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-16T21:13:00Z",
+      "score": -23,
+      "label": "bearish"
+    },
+    {
+      "id": "c0dcf94f2781",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Apple Is Up 20% This Year While Nvidia Fell 34%. Is Apple Now the Expensive One?t",
+      "url": "https://www.tikr.com/blog/apple-is-up-25-this-year-while-nvidia-fell-32-is-apple-now-the-expensive-one?ref=yahoofinance&tlnk=yf-261216-7j23mc4h",
+      "published_at": "2026-12-16T21:07:12Z",
+      "score": 27,
+      "label": "bullish"
+    },
+    {
+      "id": "0eaf451e2511",
+      "source": "news",
+      "publisher": "International Business Times",
+      "title": "Tech Stocks Rebounded After Two Losing Sessions. Markets Gained.",
+      "url": "https://www.ibtimes.com/us-markets-tech-rebound-micron-apple-memory-deal-3810984",
+      "published_at": "2026-12-16T21:04:36Z",
+      "score": 75,
+      "label": "bullish"
+    },
+    {
+      "id": "9e79ab43e5db",
+      "source": "news",
+      "publisher": "The Wall Street Journal",
+      "title": "Why Are Tech Stocks Rallying Today?",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026/card/why-are-tech-stocks-rallying-today--NqmyuA5zxLzNKoXcIy0e?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-16T20:59:01Z",
+      "score": -7,
       "label": "neutral"
     },
     {
-      "id": "e8203dcf26f1",
+      "id": "faace793c633",
       "source": "news",
-      "publisher": "GuruFocus.com",
-      "title": "Apple Begins Mac Mini Assembly in Houston Under $600 Billion US Plan",
-      "url": "https://finance.yahoo.com/technology/articles/apple-begins-mac-mini-assembly-165235432.html",
-      "published_at": "2026-12-15T16:52:35Z",
+      "publisher": "24/7 Wall St.",
+      "title": "Sandisk Surges 12% Alongside Micron\u2019s Rally on an $8.5 Billion Apple Memory Deal, Even as the Stock Sits 17% Below Where It Was a Month Ago",
+      "url": "https://247wallst.com/investing/2026/12/16/sandisk-surges-12-alongside-microns-rally-on-an-8-5-billion-apple-memory-deal-even-as-the-stock-sits-17-below-where-it-was-a-month-ago/",
+      "published_at": "2026-12-16T20:56:49Z",
+      "score": -12,
+      "label": "neutral"
+    },
+    {
+      "id": "b6c9da2ec859",
+      "source": "news",
+      "publisher": "MT Newswires",
+      "title": "Update: Mega-Cap Chipmakers Push US Equity Indexes Higher Amid Rising Treasury Yields, Surging Dollar",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/mega-cap-chipmakers-push-us-205203931.html",
+      "published_at": "2026-12-16T20:52:03Z",
+      "score": 85,
+      "label": "bullish"
+    },
+    {
+      "id": "e176be9f62d6",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Apple Commits $8.5 Billion to Micron Memory Running Past 2030. The Bear Case Needed Prices to Fall in 2028",
+      "url": "https://www.tikr.com/blog/apple-commits-8-5-billion-to-micron-memory-running-past-2030-the-bear-case-needed-prices-to-fall-in-2028?ref=yahoofinance&tlnk=yf-261216-grrgj84f",
+      "published_at": "2026-12-16T20:44:30Z",
+      "score": -93,
+      "label": "bearish"
+    },
+    {
+      "id": "49aa3aa44a1d",
+      "source": "news",
+      "publisher": "MT Newswires",
+      "title": "Sector Update: Tech Stocks Gain Late Afternoon",
+      "url": "https://finance.yahoo.com/technology/ai/articles/sector-tech-stocks-gain-afternoon-204428164.html",
+      "published_at": "2026-12-16T20:44:28Z",
+      "score": 45,
+      "label": "bullish"
+    },
+    {
+      "id": "8ae5f6ec1400",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "\u2018Lock In Committed Supply of a Critical Component,\u2019 Says Dan Ives. Micron Just Jumped 8% on an $8.5 Billion Memory Deal With Apple",
+      "url": "https://247wallst.com/investing/2026/12/16/lock-in-committed-supply-of-a-critical-component-says-dan-ives-micron-just-jumped-8-on-an-8-5-billion-memory-deal-with-apple/",
+      "published_at": "2026-12-16T20:33:26Z",
+      "score": 93,
+      "label": "bullish"
+    },
+    {
+      "id": "030ba2f4de90",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "Billionaire Mark Walter\u2019s Guggenheim: The Top Stock Is Down 37%, the No. 3 Stock Is Up 159%",
+      "url": "https://247wallst.com/investing/2026/12/16/billionaire-mark-walters-guggenheim-the-top-stock-is-down-37-the-no-3-stock-is-up-159/",
+      "published_at": "2026-12-16T20:26:15Z",
+      "score": -95,
+      "label": "bearish"
+    },
+    {
+      "id": "a48ec4fdfd82",
+      "source": "news",
+      "publisher": "Stocktwits",
+      "title": "Dan Ives Says Apple-Micron Deal Shows Multi-Year Supply Management, Not A Near-Term Fix: \u2018What We Want To See\u2026\u2019",
+      "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-says-apple-micron-deal-shows-multi-year-supply-management-not-a-near-term-fix-what-we-want-to-see/cNdGkRORacG",
+      "published_at": "2026-12-16T19:48:03Z",
       "score": 9,
       "label": "neutral"
     },
     {
-      "id": "a7fc4e44b8f1",
+      "id": "7a6e6c20dbbb",
       "source": "news",
-      "publisher": "The Independent",
-      "title": "Apple delays release of controversial new \u2018Recap\u2019 feature for its Watches",
-      "url": "https://www.independent.co.uk/tech/apple-watch-update-siri-recap-listening-b3103267.html",
-      "published_at": "2026-12-15T16:47:58Z",
-      "score": -27,
-      "label": "bearish"
-    },
-    {
-      "id": "051cf399ee3d",
-      "source": "news",
-      "publisher": "Insider Monkey",
-      "title": "Apple (AAPL): Disciplined CapEx Strategy and Double-Digit Segment Growth Drive Rebound",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-disciplined-capex-strategy-162831456.html",
-      "published_at": "2026-12-15T16:28:31Z",
-      "score": 87,
+      "publisher": "TIKR",
+      "title": "S&P Tech Is \u201cSupposed to Grow 44%\u201d in Earnings Next Year, per CNBC\u2019s Closing Bell. Can Nvidia, Microsoft Deliver?",
+      "url": "https://www.tikr.com/blog/sp-tech-is-supposed-to-grow-44-in-earnings-next-year-per-cnbcs-closing-bell-can-nvidia-microsoft-deliver?ref=yahoofinance&tlnk=yf-261216-qm95qh9j",
+      "published_at": "2026-12-16T19:47:34Z",
+      "score": 27,
       "label": "bullish"
     },
     {
-      "id": "e3a8765e55ce",
+      "id": "3dcb0cd50bc8",
       "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "I\u2019m 70 Years Old, I\u2019m Buying Walmart",
-      "url": "https://247wallst.com/investing/2026/12/15/im-70-years-old-im-buying-walmart/",
-      "published_at": "2026-12-15T16:23:45Z",
-      "score": 3,
-      "label": "neutral"
-    },
-    {
-      "id": "f38800feb53e",
-      "source": "news",
-      "publisher": "CryptoProwl",
-      "title": "Coinbase Launches U.S. Stock Perps, Taking On Traditional Exchange Operators",
-      "url": "https://www.cryptoprowl.com/releases/coinbase-launches-us-stock-perps-taking-on-traditional-exchange-operators-8400",
-      "published_at": "2026-12-15T16:13:00Z",
-      "score": 9,
-      "label": "neutral"
-    },
-    {
-      "id": "2308cd6f67d7",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Apple Loses at the Supreme Court and Delays Siri Features",
-      "url": "https://247wallst.com/investing/2026/12/15/apple-loses-at-the-supreme-court-and-delays-siri-features/",
-      "published_at": "2026-12-15T15:42:06Z",
-      "score": -88,
-      "label": "bearish"
-    },
-    {
-      "id": "426d8a6b88cd",
-      "source": "news",
-      "publisher": "MarketBeat",
-      "title": "Cybersecurity Is Defying the Tech Sell-Off: 3 Ways to Play It in 2027",
-      "url": "https://www.marketbeat.com/articles/cybersecurity-is-defying-the-tech-sell-off-3-ways-to-play-it-in-2027/?utm_source=yahoofinance&utm_medium=yahoofinance",
-      "published_at": "2026-12-15T15:35:00Z",
-      "score": 7,
-      "label": "neutral"
-    },
-    {
-      "id": "73494f874028",
-      "source": "news",
-      "publisher": "Zacks",
-      "title": "3 Rare Earth Stocks for 2027 as Supply Security Stays in Sharp Focus",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/3-rare-earth-stocks-2027-151900868.html",
-      "published_at": "2026-12-15T15:19:00Z",
-      "score": 39,
-      "label": "bullish"
-    },
-    {
-      "id": "d6752febc02a",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Microsoft Stock Hits Its Lowest Since July After a Second Outage in 2 Days",
-      "url": "https://247wallst.com/investing/2026/12/15/microsoft-stock-hits-its-lowest-since-july-after-a-second-outage-in-2-days/",
-      "published_at": "2026-12-15T15:08:00Z",
-      "score": -94,
+      "publisher": "Yahoo Finance",
+      "title": "This might be your last chance to buy a Vision Pro \u2014 one of Apple's biggest flops",
+      "url": "https://finance.yahoo.com/technology/article/this-might-be-your-last-chance-to-buy-a-vision-pro--one-of-apples-biggest-flops-194554208.html",
+      "published_at": "2026-12-16T19:45:54Z",
+      "score": -46,
       "label": "bearish"
     }
   ]

@@ -2,19 +2,15 @@
   "schema_version": "1.1",
   "symbol": "NVDA",
   "name": "NVIDIA Corporation",
-  "generated_at": "2026-12-16T09:42:49Z",
+  "generated_at": "2026-12-17T02:02:08Z",
   "is_demo_data": false,
   "quote": {
-    "price": 123.62,
-    "change_pct": -3.07,
-    "as_of": "2026-12-14",
+    "price": 119.22,
+    "change_pct": -3.56,
+    "as_of": "2026-12-15",
     "currency": "USD"
   },
   "prices": [
-    {
-      "date": "2026-06-25",
-      "close": 195.21
-    },
     {
       "date": "2026-06-26",
       "close": 192.01
@@ -490,17 +486,21 @@
     {
       "date": "2026-12-14",
       "close": 123.62
+    },
+    {
+      "date": "2026-12-15",
+      "close": 119.22
     }
   ],
   "forecast": {
     "horizon_days": 5,
     "move": "large",
-    "prob_large": 0.9244,
+    "prob_large": 0.9025,
     "typical_move_pct": 3.502,
-    "confidence": 0.9244,
-    "made_at": "2026-12-16T09:42:49Z",
-    "as_of_date": "2026-12-14",
-    "target_date": "2026-12-21",
+    "confidence": 0.9025,
+    "made_at": "2026-12-17T02:02:08Z",
+    "as_of_date": "2026-12-15",
+    "target_date": "2026-12-22",
     "model_name": "move-xgb",
     "model_version": "20"
   },
@@ -520,7 +520,7 @@
       {
         "source": "news",
         "display_name": "News media",
-        "score": -19,
+        "score": -11,
         "label": "neutral",
         "doc_count": 50,
         "note": "50 articles, last 7 days",
@@ -529,7 +529,7 @@
       }
     ],
     "gap": {
-      "points": 65,
+      "points": 57,
       "most_bullish": "analysts",
       "most_bearish": "news",
       "summary": "Wall Street analysts lean bullish while News media are neutral."
@@ -542,299 +542,299 @@
       "publisher": "Yahoo Finance",
       "title": "Consensus: 51 buy, 12 hold, 2 sell (Dec 2026)",
       "url": null,
-      "published_at": "2026-12-16T09:42:49Z",
+      "published_at": "2026-12-17T02:02:08Z",
       "score": 46,
       "label": "bullish"
     },
     {
-      "id": "c5b7f4146a3d",
+      "id": "44249ad4554a",
       "source": "news",
-      "publisher": "Yahoo Finance",
-      "title": "Stock market today: Dow, S&P 500, Nasdaq futures drift higher, Nvidia stock rises",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html",
-      "published_at": "2026-12-16T09:36:40Z",
-      "score": 71,
+      "publisher": "Investor's Business Daily",
+      "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
+      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&yptr=yahoo",
+      "published_at": "2026-12-17T01:55:04Z",
+      "score": 38,
       "label": "bullish"
     },
     {
-      "id": "5e2cc20a450e",
+      "id": "c5b7ac65e6a4",
       "source": "news",
       "publisher": "Motley Fool",
-      "title": "Should You Buy AI Stocks for 2027? 1 Reason For and 1 Reason Against",
-      "url": "https://www.fool.com/investing/2026/12/16/should-you-buy-ai-stocks-for-2027-1-reason-for-and-1-reason-against/",
-      "published_at": "2026-12-16T09:30:02Z",
-      "score": 3,
-      "label": "neutral"
-    },
-    {
-      "id": "35886de55687",
-      "source": "news",
-      "publisher": "Stocktwits",
-      "title": "Tom Lee Says Wall Street Is \u2018Over-Correcting\u2019 On Fed Rate Hike Fears \u2014 He Is Still \u2018Buying The AI Dip\u2019",
-      "url": "https://stocktwits.com/news-articles/markets/equity/tom-lee-wall-street-over-correcting-fed-rate-hike-fears-still-buying-ai-dip/cNdG2zBRaRu",
-      "published_at": "2026-12-16T09:07:02Z",
-      "score": -39,
-      "label": "bearish"
-    },
-    {
-      "id": "d0df4ecf24f7",
-      "source": "news",
-      "publisher": "Investing.com",
-      "title": "European shares slide for 5th session to 2-week lows amid AI woes",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-slide-5th-session-084149385.html",
-      "published_at": "2026-12-16T08:41:49Z",
-      "score": -95,
-      "label": "bearish"
-    },
-    {
-      "id": "439a164717e3",
-      "source": "news",
-      "publisher": "AFP",
-      "title": "Asian stocks extend selling as traders eye more rate hikes",
-      "url": "https://finance.yahoo.com/economy/policy/articles/asian-stocks-extend-selling-traders-023757545.html",
-      "published_at": "2026-12-16T08:31:56Z",
-      "score": 3,
-      "label": "neutral"
-    },
-    {
-      "id": "bf85acce2640",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Where Will Nvidia Stock Be in 3 Years?",
-      "url": "https://www.fool.com/investing/2026/12/16/where-will-nvidia-stock-be-in-3-years/",
-      "published_at": "2026-12-16T08:30:02Z",
-      "score": -1,
-      "label": "neutral"
-    },
-    {
-      "id": "ded8279c3748",
-      "source": "news",
-      "publisher": "MarketBeat",
-      "title": "Amkor Technology Expects $12 Billion Arizona Project Spending to Peak in 2028\u20132029",
-      "url": "https://www.marketbeat.com/instant-alerts/event-amkor-technology-expects-12-billion-arizona-project-spending-to-peak-in-20282029-2026-12-16/?utm_source=yahoofinance&utm_medium=yahoofinance",
-      "published_at": "2026-12-16T08:12:20Z",
-      "score": 77,
-      "label": "bullish"
-    },
-    {
-      "id": "d2c38a44b99d",
-      "source": "news",
-      "publisher": "Simply Wall St.",
-      "title": "3 Compliance Software Stocks Investors May Watch As Export Rules Tighten",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/3-compliance-software-stocks-investors-080935640.html",
-      "published_at": "2026-12-16T08:09:35Z",
-      "score": 4,
-      "label": "neutral"
-    },
-    {
-      "id": "459e2d832b10",
-      "source": "news",
-      "publisher": "Euronews",
-      "title": "Nvidia shares down 50% from peak as reports of further Huang affairs emerge",
-      "url": "https://www.euronews.com/2026/12/16/nvidia-shares-down-50-from-peak-as-reports-of-further-huang-affairs-emerge",
-      "published_at": "2026-12-16T08:06:36Z",
+      "title": "Nvidia Is Down Nearly 50% From Its High. History Says a $10,000 Investment Made Now Could Be Worth This Much by 2027.",
+      "url": "https://www.fool.com/investing/2026/12/16/nvidia-is-down-nearly-50-from-its-high-history-says-a-usd10-000-investment-made-now-could-be-worth-this-much-by-2027/",
+      "published_at": "2026-12-17T01:38:01Z",
       "score": -96,
       "label": "bearish"
     },
     {
-      "id": "9c5881c48db1",
+      "id": "46781ef7fe53",
       "source": "news",
       "publisher": "Motley Fool",
-      "title": "Nvidia Is Now Down More Than 50%. History Says This Is What Happens Next",
-      "url": "https://www.fool.com/investing/2026/12/16/nvidia-is-now-down-more-than-50-history-says-this-is-when-it-will-recover-those-losse/",
-      "published_at": "2026-12-16T08:05:02Z",
-      "score": -92,
-      "label": "bearish"
-    },
-    {
-      "id": "f10f4d9942ea",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Anthropic Stock Draws Bullish Wall Street Price Targets Up To $300 After IPO Quiet Period",
-      "url": "https://247wallst.com/videos/anthropic-stock-draws-bullish-wall-street-price-targets-up-to-300-after-ipo-quiet-period/",
-      "published_at": "2026-12-16T08:00:23Z",
-      "score": 75,
-      "label": "bullish"
-    },
-    {
-      "id": "8a0858433b2c",
-      "source": "news",
-      "publisher": "Zacks",
-      "title": "Zacks.com featured highlights include Parker-Hannifin, TE Connectivity, Arista Networks, Host Hotels & Resorts and United Rentals",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-parker-075500817.html",
-      "published_at": "2026-12-16T07:55:00Z",
+      "title": "Democrats Will Officially Retake the House and Senate in Less Than 3 Weeks. Here's What History Says the Stock Market Will Do in 2027.",
+      "url": "https://www.fool.com/investing/2026/12/16/democrats-will-officially-retake-the-house-and-senate-in-less-than-3-weeks-here-s-what-history-says-the-stock-market-will-do-in-2027/",
+      "published_at": "2026-12-17T01:20:02Z",
       "score": 2,
       "label": "neutral"
     },
     {
-      "id": "367f02cc9c4e",
+      "id": "d6704da3f4fa",
       "source": "news",
-      "publisher": "Stocktwits",
-      "title": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports \u2014 Nvidia Misses BofA\u2019s Top 5 For 2027",
-      "url": "https://stocktwits.com/news-articles/markets/equity/nvda-avgo-mu-amd-china-trump-chip-exports-nvidia-misses-bofa-top-5-2027/cNdGbpxRaRp",
-      "published_at": "2026-12-16T07:44:36Z",
-      "score": 89,
+      "publisher": "Motley Fool",
+      "title": "4 Financial Stocks to Buy That Are Up More Than 10% Since the Stock Market Peaked in October",
+      "url": "https://www.fool.com/investing/2026/12/16/4-financial-stocks-to-buy-that-are-up-more-than-10-since-the-stock-market-peaked-in-october/",
+      "published_at": "2026-12-17T01:20:02Z",
+      "score": 93,
       "label": "bullish"
     },
     {
-      "id": "41023b3231c9",
-      "source": "news",
-      "publisher": "Zacks",
-      "title": "The Zacks Analyst Blog Highlights NVIDIA, AMD, Micron Technology and Sandisk",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-nvidia-073600464.html",
-      "published_at": "2026-12-16T07:36:00Z",
-      "score": 2,
-      "label": "neutral"
-    },
-    {
-      "id": "da125991d6c7",
-      "source": "news",
-      "publisher": "Stocktwits",
-      "title": "Nvidia\u2019s Huang Faces Fresh Scrutiny As New York Reportedly Probes Board Oversight \u2014 Lutnick Defends Export Controls",
-      "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-huang-faces-fresh-scrutiny-as-new-york-reportedly-probes-board-oversight-lutnick-defends-export-controls/cNdGb9JRaRV",
-      "published_at": "2026-12-16T07:27:21Z",
-      "score": -86,
-      "label": "bearish"
-    },
-    {
-      "id": "d6c123a0f65f",
-      "source": "news",
-      "publisher": "BeInCrypto",
-      "title": "Nvidia Stock Must Double, and Retail Investors Expect a Long Wait",
-      "url": "https://beincrypto.com/nvidia-stock-retail-investors-long-wait/?utm_source=yahoo&utm_medium=syndication",
-      "published_at": "2026-12-16T07:00:00Z",
-      "score": -55,
-      "label": "bearish"
-    },
-    {
-      "id": "d9f475adc4e5",
-      "source": "news",
-      "publisher": "Simply Wall St.",
-      "title": "What Does Nokia (HLSE:NOKIA) Winning Long Term AI Network Deals Mean Now?",
-      "url": "https://finance.yahoo.com/technology/ai/articles/does-nokia-hlse-nokia-winning-061255462.html",
-      "published_at": "2026-12-16T06:12:55Z",
-      "score": 1,
-      "label": "neutral"
-    },
-    {
-      "id": "9abd2fe24dff",
-      "source": "news",
-      "publisher": "Reuters",
-      "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
-      "url": "https://finance.yahoo.com/news/nvidia-ceo-huang-disclosed-more-004536234.html",
-      "published_at": "2026-12-16T05:46:09Z",
-      "score": -42,
-      "label": "bearish"
-    },
-    {
-      "id": "a130399e4d93",
-      "source": "news",
-      "publisher": "Benzinga",
-      "title": "Jensen Huang's Affairs With Foreign Women Spark 'Blackmail' Fears in Congress as Nvidia Defends His Testimony",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huangs-affairs-foreign-women-054359043.html",
-      "published_at": "2026-12-16T05:43:59Z",
-      "score": -83,
-      "label": "bearish"
-    },
-    {
-      "id": "a0d7eee32923",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Nvidia vs. Micron: Which Artificial Intelligence (AI) Stock Is the Better Buy Right Now?",
-      "url": "https://www.fool.com/investing/2026/12/16/nvidia-vs-micron-which-artificial-intelligence-ai-stock-is-the-better-buy-right-now/",
-      "published_at": "2026-12-16T05:20:02Z",
-      "score": 1,
-      "label": "neutral"
-    },
-    {
-      "id": "bd61985d71f0",
-      "source": "news",
-      "publisher": "TheStreet",
-      "title": "Bank of America aggressively revamps Nvidia stock target for 2027",
-      "url": "https://www.thestreet.com/investing/stocks/bank-of-america-aggressively-cuts-nvidia-stock-target-for-2027",
-      "published_at": "2026-12-16T05:03:00Z",
-      "score": -1,
-      "label": "neutral"
-    },
-    {
-      "id": "9a0e6a750348",
-      "source": "news",
-      "publisher": "Reuters",
-      "title": "G20 leaders diverge from Trump before he dines with\u00a0Xi",
-      "url": "https://finance.yahoo.com/news/trump-xi-centre-stage-g20-070528771.html",
-      "published_at": "2026-12-16T05:01:53Z",
-      "score": -31,
-      "label": "bearish"
-    },
-    {
-      "id": "5d42df08332c",
-      "source": "news",
-      "publisher": "Stocktwits",
-      "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge \u2014 SPY, NVDA, QQQ, ANT In Focus",
-      "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-climb-overnight-after-steep-market-loss-on-oil-plunge-spy-nvda-qqq-ant-in-focus/cN56xckRaR9",
-      "published_at": "2026-12-16T04:50:25Z",
-      "score": -4,
-      "label": "neutral"
-    },
-    {
-      "id": "b59f894865a4",
+      "id": "c5ec3bbd7b1e",
       "source": "news",
       "publisher": "CNN Business",
-      "title": "Report: Nvidia CEO Jensen Huang admits to sex with more foreign nationals",
-      "url": "https://www.cnn.com/2026/12/15/business/video/nvidia-huang-congress-testimony?cid=external-feeds_iluminar_yahoo",
-      "published_at": "2026-12-16T04:45:32Z",
-      "score": -61,
+      "title": "Why Commerce Secretary Howard Lutnick is central to the Nvidia scandal",
+      "url": "https://www.cnn.com/business/video/commerce-secretary-howard-lutnick-nvidia-scandal?cid=external-feeds_iluminar_yahoo",
+      "published_at": "2026-12-17T01:12:35Z",
+      "score": -3,
+      "label": "neutral"
+    },
+    {
+      "id": "221aa7c0df2f",
+      "source": "news",
+      "publisher": "Stocktwits",
+      "title": "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks \u2014 META, ANT, NVDA, AVGO In Focus",
+      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-gain-amid-uptick-in-chipmaker-stocks-meta-ant-nvda-avgo-in-focus/cNdTUWSRac5",
+      "published_at": "2026-12-17T00:34:19Z",
+      "score": 77,
+      "label": "bullish"
+    },
+    {
+      "id": "d47960903095",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "The Stock Market Is Doing Something for Only the 3rd Time in 155 Years, and History Says It's Clear What Comes Next for Stocks",
+      "url": "https://www.fool.com/investing/2026/12/16/the-stock-market-is-doing-something-for-only-the-3rd-time-in-155-years-and-history-says-it-s-clear-what-comes-next-for-stocks/",
+      "published_at": "2026-12-17T00:20:02Z",
+      "score": 17,
+      "label": "neutral"
+    },
+    {
+      "id": "75b198187f84",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "The S&P 500 Is Fighting to Stay Positive for 2026 and Joe Terranova Sees One Source of Selling Pressure Fading",
+      "url": "https://247wallst.com/investing/2026/12/16/the-sp-500-is-fighting-to-stay-positive-for-2026-and-joe-terranova-sees-one-source-of-selling-pressure-fading/",
+      "published_at": "2026-12-17T00:07:49Z",
+      "score": -24,
       "label": "bearish"
     },
     {
-      "id": "957baa31bd1c",
+      "id": "98e9a89e7ed8",
       "source": "news",
-      "publisher": "Barrons.com",
-      "title": "Nvidia Stock: Hold Your Breath and Sell. The Stock Could Drop to $100.",
-      "url": "https://www.barrons.com/articles/nvidia-stock-sell-shares-could-drop-to-100-f490e6f8?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-16T04:30:00Z",
+      "publisher": "Reuters",
+      "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+      "url": "https://finance.yahoo.com/news/chinese-companies-hunt-access-ai-000442067.html",
+      "published_at": "2026-12-17T00:04:42Z",
+      "score": 20,
+      "label": "bullish"
+    },
+    {
+      "id": "10bc8dd065b3",
+      "source": "news",
+      "publisher": "The Wall Street Journal",
+      "title": "Missed Warnings and Lax Oversight Put Lutnick in the Hot Seat",
+      "url": "https://www.wsj.com/politics/national-security/missed-warnings-and-lax-oversight-put-lutnick-in-the-hot-seat-8e63f9db?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-17T00:00:00Z",
       "score": -93,
       "label": "bearish"
     },
     {
-      "id": "0b8f2d8eab53",
+      "id": "954eb29dfd71",
       "source": "news",
-      "publisher": "IntelliNews",
-      "title": "Nvidia freeze hands China's AI chip market to Huawei, local rivals",
-      "url": "http://www.intellinews.com/nvidia-freeze-hands-chinas-ai-chip-market-to-huawei-local-rivals/",
-      "published_at": "2026-12-16T04:21:26Z",
-      "score": 8,
+      "publisher": "NY Post",
+      "title": "Anthropic in talks to raise $17B in debt financing to buy Nvidia chips in wake of Jensen Huang scandal: report",
+      "url": "https://nypost.com/2026/12/16/business/anthropic-in-talks-to-raise-17b-to-buy-nvidia-chips/",
+      "published_at": "2026-12-16T23:50:05Z",
+      "score": 14,
       "label": "neutral"
     },
     {
-      "id": "b733cba03416",
+      "id": "7f17ae4eeebe",
       "source": "news",
-      "publisher": "Investor's Business Daily",
-      "title": "Dow Jones Futures: Techs Signal Another Strong Open After Dow, Nvidia Hit New Lows",
-      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-dow-nvidia-hit-new-lows-anthropic-spacex-cloudflare/?src=A00220&yptr=yahoo",
-      "published_at": "2026-12-16T04:09:47Z",
-      "score": -7,
+      "publisher": "Stocktwits",
+      "title": "SpaceX And Broadcom Are Reportedly Building AI Chip That Could Arrive As Early As 2028 In Fresh Blow To Nvidia",
+      "url": "https://stocktwits.com/news-articles/markets/equity/space-x-and-broadcom-are-reportedly-building-ai-chip-that-could-arrive-as-early-as-2028-in-fresh-blow-to-nvidia/cNdGouhRacc",
+      "published_at": "2026-12-16T23:24:43Z",
+      "score": 78,
+      "label": "bullish"
+    },
+    {
+      "id": "d28b3b7fbf64",
+      "source": "news",
+      "publisher": "Yahoo Finance",
+      "title": "History favors Nvidia bulls: The stock's past 50% drops all ended in recovery",
+      "url": "https://finance.yahoo.com/markets/stocks/article/history-favors-nvidia-bulls-the-stocks-past-50-drops-all-ended-in-recovery-232154950.html",
+      "published_at": "2026-12-16T23:21:54Z",
+      "score": -61,
+      "label": "bearish"
+    },
+    {
+      "id": "2f9554d45c8f",
+      "source": "news",
+      "publisher": "NY Post",
+      "title": "Wall Street is scrambling to influence lawmakers with Howard Lutnick caught in the middle as Nvidia saga unwinds on Capitol Hill: sources",
+      "url": "https://nypost.com/2026/12/16/business/wall-street-is-scrambling-to-influence-lawmakers-as-nvidia-saga-unwinds-on-capitol-hill-sources/",
+      "published_at": "2026-12-16T22:57:04Z",
+      "score": -36,
+      "label": "bearish"
+    },
+    {
+      "id": "901e982f724c",
+      "source": "news",
+      "publisher": "TheStreet",
+      "title": "Cathie Wood sells $48.3 million of tumbling semiconductor stock",
+      "url": "https://www.thestreet.com/investing/stocks/cathie-wood-sells-48-3-million-of-tumbling-semiconductor-stock-nvidia-nvda",
+      "published_at": "2026-12-16T22:52:29Z",
+      "score": -6,
       "label": "neutral"
     },
     {
-      "id": "dd3d3b6a5ffc",
+      "id": "6bff2a8317cb",
+      "source": "news",
+      "publisher": "Reuters",
+      "title": "US stocks jump with tech; US yields, dollar also rise",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-fall-sharply-worries-020653606.html",
+      "published_at": "2026-12-16T22:51:50Z",
+      "score": 76,
+      "label": "bullish"
+    },
+    {
+      "id": "52a18bb6bab4",
+      "source": "news",
+      "publisher": "Barrons.com",
+      "title": "SpaceX Is Developing AI Chips With Broadcom, Report Says. The Risk for Nvidia.",
+      "url": "https://www.barrons.com/articles/spacex-broadcom-nvidia-chips-ai-tech-6daf6161?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-16T22:50:00Z",
+      "score": 0,
+      "label": "neutral"
+    },
+    {
+      "id": "bb085650575e",
       "source": "news",
       "publisher": "Investing.com",
-      "title": "Asia stocks dip as AI concerns, hawkish Fed outlook weigh",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-dip-ai-concerns-040312597.html",
-      "published_at": "2026-12-16T04:03:12Z",
-      "score": -94,
+      "title": "SpaceX partners with Broadcom to develop custom AI chip, Reuters reports",
+      "url": "https://finance.yahoo.com/technology/ai/articles/spacex-partners-broadcom-develop-custom-223311851.html",
+      "published_at": "2026-12-16T22:33:11Z",
+      "score": 49,
+      "label": "bullish"
+    },
+    {
+      "id": "a077cc0532c3",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Meta Met Its 2026 Data Center Capacity Target Early and Is Already Building for 2027. That\u2019s Great News for Nvidia",
+      "url": "https://www.tikr.com/blog/meta-met-its-2026-data-center-capacity-target-early-and-is-already-building-for-2027-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-261216-w8x9mw59",
+      "published_at": "2026-12-16T22:21:24Z",
+      "score": 91,
+      "label": "bullish"
+    },
+    {
+      "id": "0325e0245551",
+      "source": "news",
+      "publisher": "Axios",
+      "title": "Jensen Huang and Nvidia face scrutiny over Megaspeed timeline",
+      "url": "https://www.axios.com/2026/12/16/jensen-huang-howard-lutnick-megaspeed#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI",
+      "published_at": "2026-12-16T22:21:08Z",
+      "score": -92,
       "label": "bearish"
     },
     {
-      "id": "152082185eee",
+      "id": "5085fb8ea868",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-nvidia-rises-after-beijing-readout-on-expanded-chip-exports/",
+      "published_at": "2026-12-16T22:16:53Z",
+      "score": 89,
+      "label": "bullish"
+    },
+    {
+      "id": "8139d1498f6c",
+      "source": "news",
+      "publisher": "Yahoo Finance Video",
+      "title": "AI and cybersecurity are on a collision course, Anthropic investor talks cyber risks",
+      "url": "https://finance.yahoo.com/video/ai-and-cybersecurity-are-on-a-collision-course-anthropic-investor-talks-cyber-risks-221308193.html",
+      "published_at": "2026-12-16T22:13:08Z",
+      "score": -63,
+      "label": "bearish"
+    },
+    {
+      "id": "77f16d1af065",
+      "source": "news",
+      "publisher": "Yahoo Finance Video",
+      "title": "What's being misread about Nvidia's chip financing as GPU prices rise",
+      "url": "https://finance.yahoo.com/video/whats-being-misread-about-nvidias-chip-financing-as-gpu-prices-rise-220011592.html",
+      "published_at": "2026-12-16T22:00:11Z",
+      "score": -3,
+      "label": "neutral"
+    },
+    {
+      "id": "287bbecd4fe2",
+      "source": "news",
+      "publisher": "Yahoo Finance Video",
+      "title": "Forget the keyboard: OpenAI wants you to talk to your computer",
+      "url": "https://finance.yahoo.com/video/forget-the-keyboard-openai-wants-you-to-talk-to-your-computer-215724808.html",
+      "published_at": "2026-12-16T21:57:24Z",
+      "score": -2,
+      "label": "neutral"
+    },
+    {
+      "id": "cc36866a5d31",
+      "source": "news",
+      "publisher": "Investor's Business Daily",
+      "title": "Stock Market Today: Dow Snaps Five-Day Slide; Crypto And Homebuilder Plays Stumble",
+      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-retail-sales-anthropic-nvidia/?src=A00220&yptr=yahoo",
+      "published_at": "2026-12-16T21:50:03Z",
+      "score": -91,
+      "label": "bearish"
+    },
+    {
+      "id": "f9c29214549b",
+      "source": "news",
+      "publisher": "Moby",
+      "title": "The Toro Company Q4 2026 Earnings Call Summary",
+      "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-the-toro-company-q4-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
+      "published_at": "2026-12-16T21:50:00Z",
+      "score": -6,
+      "label": "neutral"
+    },
+    {
+      "id": "91cc16cf4b8f",
       "source": "news",
       "publisher": "The Wall Street Journal",
-      "title": "New York Attorney General Probes Nvidia Over Huang\u2019s Affairs, Megaspeed Dealings",
-      "url": "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-16T03:53:00Z",
-      "score": -84,
+      "title": "Stocks to Watch Recap: Anthropic, Jabil, Nvidia, AMD",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026/card/stocks-to-watch-anthropic-nvidia-amd-AecfO24XBlrv2feVIK0o?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-16T21:46:01Z",
+      "score": 2,
+      "label": "neutral"
+    },
+    {
+      "id": "ca7b0373a7dd",
+      "source": "news",
+      "publisher": "MT Newswires",
+      "title": "Update: Dow Ends 5-Day Losing Streak in Tech-Led Wall Street Rebound",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/dow-ends-5-day-losing-214227913.html",
+      "published_at": "2026-12-16T21:42:27Z",
+      "score": -93,
       "label": "bearish"
+    },
+    {
+      "id": "7df1273bf448",
+      "source": "news",
+      "publisher": "The Wall Street Journal",
+      "title": "U.S. Stocks Rise After Tech Deals Ease AI Fears",
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-after-tech-deals-ease-ai-fears-4cc5aee2?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-16T21:41:00Z",
+      "score": 35,
+      "label": "bullish"
     }
   ]
 }
