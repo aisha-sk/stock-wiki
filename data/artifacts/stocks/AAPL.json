@@ -2,19 +2,15 @@
   "schema_version": "1.1",
   "symbol": "AAPL",
   "name": "Apple Inc.",
-  "generated_at": "2026-12-18T01:12:29Z",
+  "generated_at": "2026-12-19T01:00:55Z",
   "is_demo_data": false,
   "quote": {
-    "price": 326.57,
-    "change_pct": -0.34,
-    "as_of": "2026-12-16",
+    "price": 328.73,
+    "change_pct": 0.66,
+    "as_of": "2026-12-17",
     "currency": "USD"
   },
   "prices": [
-    {
-      "date": "2026-06-29",
-      "close": 281.28
-    },
     {
       "date": "2026-06-30",
       "close": 288.89
@@ -490,17 +486,21 @@
     {
       "date": "2026-12-16",
       "close": 326.57
+    },
+    {
+      "date": "2026-12-17",
+      "close": 328.73
     }
   ],
   "forecast": {
     "horizon_days": 5,
     "move": "large",
-    "prob_large": 0.5312,
-    "typical_move_pct": 3.5228,
-    "confidence": 0.5312,
-    "made_at": "2026-12-18T01:12:29Z",
-    "as_of_date": "2026-12-16",
-    "target_date": "2026-12-23",
+    "prob_large": 0.6693,
+    "typical_move_pct": 3.4854,
+    "confidence": 0.6693,
+    "made_at": "2026-12-19T01:00:55Z",
+    "as_of_date": "2026-12-17",
+    "target_date": "2026-12-24",
     "model_name": "move-xgb",
     "model_version": "20"
   },
@@ -520,7 +520,7 @@
       {
         "source": "news",
         "display_name": "News media",
-        "score": 6,
+        "score": 5,
         "label": "neutral",
         "doc_count": 50,
         "note": "50 articles, last 7 days",
@@ -529,7 +529,7 @@
       }
     ],
     "gap": {
-      "points": 20,
+      "points": 21,
       "most_bullish": "analysts",
       "most_bearish": "news",
       "summary": "Wall Street analysts lean bullish while News media are neutral."
@@ -542,298 +542,298 @@
       "publisher": "Yahoo Finance",
       "title": "Consensus: 26 buy, 12 hold, 6 sell (Dec 2026)",
       "url": null,
-      "published_at": "2026-12-18T01:12:29Z",
+      "published_at": "2026-12-19T01:00:55Z",
       "score": 26,
       "label": "bullish"
     },
     {
-      "id": "b12ba2f3fcbf",
-      "source": "news",
-      "publisher": "MarketBeat",
-      "title": "Micron Technology Q1 Earnings Call Highlights",
-      "url": "https://www.marketbeat.com/instant-alerts/transcript-micron-technology-q1-earnings-call-highlights-2026-12-17/?utm_source=yahoofinance&utm_medium=yahoofinance",
-      "published_at": "2026-12-18T00:12:27Z",
-      "score": 1,
-      "label": "neutral"
-    },
-    {
-      "id": "5775288b691f",
+      "id": "708bef5582ed",
       "source": "news",
       "publisher": "24/7 Wall St.",
-      "title": "CNBC\u2019s Scott Wapner Says the Nasdaq Just Did Something It Hasn\u2019t Done Since 2008",
-      "url": "https://247wallst.com/investing/2026/12/17/cnbcs-scott-wapner-says-the-nasdaq-just-did-something-it-hasnt-done-since-2008/",
-      "published_at": "2026-12-18T00:07:50Z",
-      "score": -10,
-      "label": "neutral"
+      "title": "Tim Cook Calls It \u2018A Proud Milestone\u2019 as Apple Starts Assembling Mac Minis in Houston Under Its $600 Billion U.S. Commitment",
+      "url": "https://247wallst.com/investing/2026/12/18/tim-cook-calls-it-a-proud-milestone-as-apple-starts-assembling-mac-minis-in-houston-under-its-600-billion-u-s-commitment/",
+      "published_at": "2026-12-19T00:34:06Z",
+      "score": 82,
+      "label": "bullish"
     },
     {
-      "id": "589f63eda1f8",
-      "source": "news",
-      "publisher": "Simply Wall St.",
-      "title": "How Investors Are Reacting To Apple (AAPL) $8.5 Billion Chip Partnership",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-apple-aapl-8-231925046.html",
-      "published_at": "2026-12-17T23:19:25Z",
-      "score": -1,
-      "label": "neutral"
-    },
-    {
-      "id": "f423f12045d6",
+      "id": "10422fd6cb0e",
       "source": "news",
       "publisher": "Motley Fool",
-      "title": "Stock Market Today, Dec. 17: Apple Rises Amid Micron Deal as Tech Stocks Rebound",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-apple-rises-amid-micron-deal-as-tech-stocks-rebound/",
-      "published_at": "2026-12-17T23:07:28Z",
+      "title": "Apple's Newest iPhone Could Kick Off a Big Upgrade Cycle. Is the Stock a Buy Before 2027?",
+      "url": "https://www.fool.com/investing/2026/12/18/apples-newest-iphone-could-kick-off-a-big-upgrade-cycle-is-the-stock-a-buy-before-2027/",
+      "published_at": "2026-12-18T23:30:01Z",
+      "score": 9,
+      "label": "neutral"
+    },
+    {
+      "id": "ecfdb8f1875c",
+      "source": "news",
+      "publisher": "Barrons.com",
+      "title": "Apple and 4 More Stocks Get Analyst Attention",
+      "url": "https://www.barrons.com/articles/apple-and-4-more-stocks-get-analyst-attention-c47b1426?siteid=yhoof2&yptr=yahoo",
+      "published_at": "2026-12-18T22:34:00Z",
+      "score": 24,
+      "label": "bullish"
+    },
+    {
+      "id": "1a1612034bf1",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "SCHG vs QQQ vs VUG: Which Growth ETF Is the Better Buy for Investors in Their 30s?",
+      "url": "https://247wallst.com/investing/etf/2026/12/18/schg-vs-qqq-vs-vug-which-growth-etf-is-the-better-buy-for-investors-in-their-30s/",
+      "published_at": "2026-12-18T22:33:17Z",
+      "score": 8,
+      "label": "neutral"
+    },
+    {
+      "id": "9008c13e8901",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/",
+      "published_at": "2026-12-18T22:15:10Z",
       "score": 87,
       "label": "bullish"
     },
     {
-      "id": "57fd5ccf5b37",
+      "id": "fa912a5a98e2",
       "source": "news",
-      "publisher": "Barrons.com",
-      "title": "Buffett\u2019s Death Brings Change to Berkshire\u2019s Board. Tim Cook Would Be Good Addition.",
-      "url": "https://www.barrons.com/articles/buffett-berkshire-board-cook-8ec87cc3?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-17T22:57:00Z",
+      "publisher": "Motley Fool",
+      "title": "If Apple and Nvidia Traded at the Same P/E Valuation, This Is How Much Nvidia's Stock Would Be Worth",
+      "url": "https://www.fool.com/investing/2026/12/18/if-apple-and-nvidia-had-the-same-valuation-this-is-how-much-nvidia-s-stock-would-be-worth/",
+      "published_at": "2026-12-18T21:32:02Z",
+      "score": 2,
+      "label": "neutral"
+    },
+    {
+      "id": "fb50b976c9d2",
+      "source": "news",
+      "publisher": "MT Newswires",
+      "title": "US Equity Indexes Rise This Week as Santa Rally in Big Tech Defies Higher Treasury Yields, Dollar's 21-Month High",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-week-211621976.html",
+      "published_at": "2026-12-18T21:16:21Z",
+      "score": 33,
+      "label": "bullish"
+    },
+    {
+      "id": "b45613b2c455",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "VOO Owns More Than 500 Stocks. Vanguard Sells a 0.05% ETF That Keeps Only About 170 of the Biggest",
+      "url": "https://247wallst.com/investing/etf/2026/12/18/voo-owns-more-than-500-stocks-vanguard-sells-a-0-05-etf-that-keeps-only-about-170-of-the-biggest/",
+      "published_at": "2026-12-18T20:33:34Z",
+      "score": -1,
+      "label": "neutral"
+    },
+    {
+      "id": "4604fcc0d0ff",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "America Is \u201cOn Track to Manufacture 40-50%\u201d of Its Advanced Chips, Says Trump\u2019s Commerce Chief. TSMC Is Footing $288 Billion",
+      "url": "https://www.tikr.com/blog/america-is-on-track-to-manufacture-40-50-of-its-advanced-chips-says-trumps-commerce-chief-tsmc-is-footing-288-billion?ref=yahoofinance&tlnk=yf-261218-c6cwqxwg",
+      "published_at": "2026-12-18T19:41:02Z",
+      "score": 55,
+      "label": "bullish"
+    },
+    {
+      "id": "526f0adeb908",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "Why $250,000 Arriving All at Once at 67 Needs a Different Plan Than a Paycheck, and the 3 ETFs That Fit It",
+      "url": "https://247wallst.com/investing/etf/2026/12/18/why-250000-arriving-all-at-once-at-67-needs-a-different-plan-than-a-paycheck-and-the-3-etfs-that-fit-it/",
+      "published_at": "2026-12-18T19:33:31Z",
+      "score": 2,
+      "label": "neutral"
+    },
+    {
+      "id": "a8bb1175c009",
+      "source": "news",
+      "publisher": "Simply Wall St.",
+      "title": "Apple (AAPL) Is Scaling Back Vision Pro Development",
+      "url": "https://finance.yahoo.com/technology/articles/apple-aapl-scaling-back-vision-191135981.html",
+      "published_at": "2026-12-18T19:11:35Z",
+      "score": -86,
+      "label": "bearish"
+    },
+    {
+      "id": "d12092b76ff9",
+      "source": "news",
+      "publisher": "USA TODAY",
+      "title": "How you might qualify for Apple's iPhone settlement",
+      "url": "https://finance.yahoo.com/video/might-qualify-apples-iphone-settlement-185608924.html",
+      "published_at": "2026-12-18T18:56:08Z",
+      "score": 4,
+      "label": "neutral"
+    },
+    {
+      "id": "d2b2bef9fa0e",
+      "source": "news",
+      "publisher": "GuruFocus.com",
+      "title": "MoffettNathanson Flags Growing Risks for Apple Stock in 2027",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/moffettnathanson-flags-growing-risks-apple-180752372.html",
+      "published_at": "2026-12-18T18:07:52Z",
+      "score": -41,
+      "label": "bearish"
+    },
+    {
+      "id": "e4fb175e1c37",
+      "source": "news",
+      "publisher": "Trefis",
+      "title": "Alphabet Stock: What Is Behind Thursday's Move?",
+      "url": "https://www.trefis.com/stock/googl/articles/636833/alphabet-stock-what-is-behind-thursday-s-move/2026-12-18",
+      "published_at": "2026-12-18T17:03:32Z",
+      "score": -19,
+      "label": "neutral"
+    },
+    {
+      "id": "0cac2e8928a7",
+      "source": "news",
+      "publisher": "Kiplinger",
+      "title": "There's a 600% Reason You Should Check Which S&P 500 ETF You're Invested In",
+      "url": "https://www.kiplinger.com/investing/etfs/rsp-vs-spy-why-these-sp-500-etfs-have-such-different-20-year-returns",
+      "published_at": "2026-12-18T15:50:19Z",
       "score": 3,
       "label": "neutral"
     },
     {
-      "id": "f0878a36499f",
+      "id": "1cd816bf8652",
       "source": "news",
-      "publisher": "Barrons.com",
-      "title": "Growth Stocks? Value Stocks? Why Long-Term Investors Shouldn\u2019t Care.",
-      "url": "https://www.barrons.com/advisor/articles/growth-stocks-value-stocks-investing-60c61def?siteid=yhoof2&yptr=yahoo",
-      "published_at": "2026-12-17T22:16:00Z",
-      "score": -4,
+      "publisher": "Associated Press",
+      "title": "BC-Most Active Stocks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153018815.html",
+      "published_at": "2026-12-18T15:30:18Z",
+      "score": 9,
       "label": "neutral"
     },
     {
-      "id": "fb71c5b5f8fd",
-      "source": "news",
-      "publisher": "Yahoo Finance Video",
-      "title": "Tech Stocks Gain Footing, Micron Earnings, Howard Lutnick's Senate Hearing",
-      "url": "https://finance.yahoo.com/video/tech-stocks-gain-footing-micron-earnings-howard-lutnicks-senate-hearing-220924631.html",
-      "published_at": "2026-12-17T22:09:24Z",
-      "score": 20,
-      "label": "bullish"
-    },
-    {
-      "id": "24cf149e056f",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "CNBC\u2019s Joe Terranova Says the Best Investors Can Hope for Right Now Is Market Stabilization",
-      "url": "https://247wallst.com/investing/2026/12/17/cnbcs-joe-terranova-says-the-best-investors-can-hope-for-right-now-is-market-stabilization/",
-      "published_at": "2026-12-17T22:07:56Z",
-      "score": 5,
-      "label": "neutral"
-    },
-    {
-      "id": "7cfe48517f2c",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Joel Greenblatt Wrote \u2018The Little Book That Beats the Market.\u2019 His Firm Runs an S&P 500 ETF That Has Averaged About 13% a Year Since 2020",
-      "url": "https://247wallst.com/investing/etf/2026/12/17/joel-greenblatt-wrote-the-little-book-that-beats-the-market-his-firm-runs-an-sp-500-etf-that-has-averaged-about-13-a-year-since-2020/",
-      "published_at": "2026-12-17T21:33:25Z",
-      "score": 19,
-      "label": "neutral"
-    },
-    {
-      "id": "1ac979fe7dd8",
-      "source": "news",
-      "publisher": "Yahoo Finance Video",
-      "title": "Meta's Alexandr Wang 'spices' things up with Dune-inspired Muse Video 2 launch",
-      "url": "https://finance.yahoo.com/video/metas-alexandr-wang-spices-things-up-with-dune-inspired-muse-video-2-launch-212305415.html",
-      "published_at": "2026-12-17T21:23:05Z",
-      "score": 14,
-      "label": "neutral"
-    },
-    {
-      "id": "d345a35fa6ae",
-      "source": "news",
-      "publisher": "Yahoo Finance",
-      "title": "Micron stock falls despite handily topping estimates amid high expectations",
-      "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html",
-      "published_at": "2026-12-17T21:21:03Z",
-      "score": -77,
-      "label": "bearish"
-    },
-    {
-      "id": "d14a51019890",
-      "source": "news",
-      "publisher": "BeInCrypto",
-      "title": "Micron Stock Falls 5% Despite Record Quarter and $36 Billion Buyback",
-      "url": "https://beincrypto.com/micron-earnings-record-36-billion-buyback/?utm_source=yahoo&utm_medium=syndication",
-      "published_at": "2026-12-17T21:13:33Z",
-      "score": -95,
-      "label": "bearish"
-    },
-    {
-      "id": "c1ec2e0a2374",
-      "source": "news",
-      "publisher": "TipRanks",
-      "title": "Berkshire (BRK.B) Could Be 2027\u2019s Biggest Rate Hike Winner",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/berkshire-brk-b-could-2027-210500092.html",
-      "published_at": "2026-12-17T21:05:00Z",
-      "score": 64,
-      "label": "bullish"
-    },
-    {
-      "id": "b5372d9795f0",
+      "id": "544229264b34",
       "source": "news",
       "publisher": "Motley Fool",
-      "title": "Why GE Vernova Stock Keeps Climbing",
-      "url": "https://www.fool.com/investing/2026/12/17/why-ge-vernova-stock-keeps-climbing/",
-      "published_at": "2026-12-17T20:03:50Z",
-      "score": 6,
+      "title": "TSMC\u2019s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock?",
+      "url": "https://www.fool.com/investing/2026/12/18/tsmc-s-november-revenue-surged-once-again-is-this-a-signal-to-buy-nvidia-stock/",
+      "published_at": "2026-12-18T15:20:02Z",
+      "score": 32,
+      "label": "bullish"
+    },
+    {
+      "id": "981c64289732",
+      "source": "news",
+      "publisher": "Zacks",
+      "title": "MU Q1 Earnings: Buybacks, GARP Appeal, & Apple Deal",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/mu-q1-earnings-buybacks-garp-150800726.html",
+      "published_at": "2026-12-18T15:08:00Z",
+      "score": 1,
       "label": "neutral"
     },
     {
-      "id": "9f35b3540b5f",
+      "id": "c989a0cf5e63",
       "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "The Nasdaq Is Back in the Green for 2026, but Tech Stocks Are Still 22% Off Their High",
-      "url": "https://247wallst.com/investing/2026/12/17/the-nasdaq-is-back-in-the-green-for-2026-but-tech-stocks-are-still-22-off-their-high/",
-      "published_at": "2026-12-17T19:58:30Z",
-      "score": -92,
-      "label": "bearish"
-    },
-    {
-      "id": "b23b687c6a62",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "\u201cA Monster Print From Micron\u201d Is Coming, per Adam Parker. Today\u2019s Report Decides Whether the Selloff Was Wrong",
-      "url": "https://www.tikr.com/blog/a-monster-print-from-micron-is-coming-per-adam-parker-todays-report-decides-whether-the-selloff-was-wrong?ref=yahoofinance&tlnk=yf-261217-44h3wm72",
-      "published_at": "2026-12-17T19:11:05Z",
-      "score": -4,
+      "publisher": "Zacks",
+      "title": "Is Symbotic's Walmart Exposure a Concern for Investors?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/symbotics-walmart-exposure-concern-investors-143600319.html",
+      "published_at": "2026-12-18T14:36:00Z",
+      "score": -15,
       "label": "neutral"
     },
     {
-      "id": "3257884e08c5",
+      "id": "0b5627785067",
       "source": "news",
-      "publisher": "GuruFocus.com",
-      "title": "Wells Fargo Cuts Micron Target 39% Hours Before Earnings",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-cuts-micron-target-185141206.html",
-      "published_at": "2026-12-17T18:51:41Z",
-      "score": -73,
-      "label": "bearish"
-    },
-    {
-      "id": "2bb5ef2ef0b4",
-      "source": "news",
-      "publisher": "Yahoo Finance Video",
-      "title": "Is Micron's $35B buyback program enough to jumpstart the stock?",
-      "url": "https://finance.yahoo.com/video/is-microns-35b-buyback-program-enough-to-jumpstart-the-stock-183444084.html",
-      "published_at": "2026-12-17T18:34:44Z",
-      "score": 23,
+      "publisher": "Motley Fool",
+      "title": "Prediction: A $10,000 Investment in Amazon Made Now Will Be Worth This Much by the End of 2027",
+      "url": "https://www.fool.com/investing/2026/12/18/predict-usd10000-investment-amazon-made-now-worth-this-much-end-2027/",
+      "published_at": "2026-12-18T14:20:02Z",
+      "score": 49,
       "label": "bullish"
     },
     {
-      "id": "74a94dbea236",
+      "id": "b157959d6e2c",
       "source": "news",
-      "publisher": "TIKR",
-      "title": "Jim Cramer: SK Hynix\u2019s Rally \u201cWill Gun the Microns.\u201d Korea Just Handed Micron a Running Start",
-      "url": "https://www.tikr.com/blog/jim-cramer-sk-hynixs-rally-will-gun-the-microns-korea-just-handed-micron-a-running-start?ref=yahoofinance&tlnk=yf-261217-qqv8x7q4",
-      "published_at": "2026-12-17T18:06:31Z",
-      "score": 80,
-      "label": "bullish"
-    },
-    {
-      "id": "fe67898bdbac",
-      "source": "news",
-      "publisher": "GuruFocus.com",
-      "title": "Micron Stocks Rise 2.01% Ahead of $61.5 Billion Quarter Test Tonight",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stocks-rise-2-01-175825902.html",
-      "published_at": "2026-12-17T17:58:25Z",
-      "score": 59,
-      "label": "bullish"
-    },
-    {
-      "id": "40c24d173a8d",
-      "source": "news",
-      "publisher": "GuruFocus.com",
-      "title": "Sandisk Stocks Rise 3.39% as Memory Names Rally Ahead of Micron's Report",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-stocks-rise-3-39-175602230.html",
-      "published_at": "2026-12-17T17:56:02Z",
-      "score": 64,
-      "label": "bullish"
-    },
-    {
-      "id": "022b869213df",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Bought a \u201cGrowth\u201d ETF for Retirement? 37 Cents of Every Dollar Rides on Just 3 Stocks",
-      "url": "https://247wallst.com/investing/2026/12/17/bought-a-growth-etf-for-retirement-37-cents-of-every-dollar-rides-on-just-3-stocks/",
-      "published_at": "2026-12-17T17:51:45Z",
-      "score": 15,
-      "label": "neutral"
-    },
-    {
-      "id": "11b7ab5d4444",
-      "source": "news",
-      "publisher": "Retail Dive",
-      "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
-      "url": "https://www.retaildive.com/news/senator-calls-retailers-keep-tariff-refunds-out-of-executive-pay-packages/886164/",
-      "published_at": "2026-12-17T17:13:00Z",
-      "score": -59,
-      "label": "bearish"
-    },
-    {
-      "id": "569be83fcb5b",
-      "source": "news",
-      "publisher": "NYSE",
-      "title": "Hennion & Walsh\u2019s Kevin Mahn \u2018Follow the Money\u2019 Proved Accurate Theme in 2026",
-      "url": "https://finance.yahoo.com/video/hennion-walsh-kevin-mahn-money-164047086.html",
-      "published_at": "2026-12-17T16:40:47Z",
-      "score": 34,
-      "label": "bullish"
-    },
-    {
-      "id": "882818d8c12c",
-      "source": "news",
-      "publisher": "TheStreet",
-      "title": "Before the bell: Bitcoin bounces, but fund money keeps heading out",
-      "url": "https://www.thestreet.com/crypto/markets/before-the-bell-bitcoin-bounces-but-fund-money-keeps-heading-out",
-      "published_at": "2026-12-17T16:02:48Z",
-      "score": 34,
-      "label": "bullish"
-    },
-    {
-      "id": "69d7b80167be",
-      "source": "news",
-      "publisher": "Benzinga Prediction Markets",
-      "title": "Micron Earnings Prediction Market Preview: Is the Memory Boom Nearing Its Peak?",
-      "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64255035/micron-earnings-memory-boom-peak?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
-      "published_at": "2026-12-17T16:00:10Z",
-      "score": -1,
-      "label": "neutral"
-    },
-    {
-      "id": "038d68d0fd6f",
-      "source": "news",
-      "publisher": "GuruFocus.com",
-      "title": "SK hynix Stocks Climb 4.08% as Apple-Micron Deal Spotlights Tight Memory Supply",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stocks-climb-4-155740933.html",
-      "published_at": "2026-12-17T15:57:40Z",
-      "score": -36,
-      "label": "bearish"
-    },
-    {
-      "id": "f157ace37ca1",
-      "source": "news",
-      "publisher": "Barchart",
-      "title": "Micron Surges on a $8.5 Billion Deal With Apple. What This Really Means for MU Stock.",
-      "url": "https://www.barchart.com/story/news/9332222/micron-surges-on-a-8-5-billion-deal-with-apple-what-this-really-means-for-mu-stock",
-      "published_at": "2026-12-17T15:45:06Z",
+      "publisher": "Trefis",
+      "title": "Is MTUM's 22% Dip a Chance to Buy More?",
+      "url": "https://www.trefis.com/stock/mtum/articles/636707/is-the-mtum-etf-dip-a-chance-to-buy-more/2026-12-18",
+      "published_at": "2026-12-18T14:03:41Z",
       "score": 12,
       "label": "neutral"
     },
     {
-      "id": "28fce76e0eee",
+      "id": "2ac5c9964dbe",
+      "source": "news",
+      "publisher": "Insider Monkey",
+      "title": "Underweight Position in Apple (AAPL) Detracts as Stock Rallies on Strong Demand",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/underweight-position-apple-aapl-detracts-140326887.html",
+      "published_at": "2026-12-18T14:03:26Z",
+      "score": -65,
+      "label": "bearish"
+    },
+    {
+      "id": "67ea419a1a4b",
+      "source": "news",
+      "publisher": "Sourcing Journal",
+      "title": "Senate Democrat Calls on Amazon, Walmart, Nike, Gap Inc. to Refund Tariffs to Consumers",
+      "url": "https://wwd.com/sourcing-journal/industry-news/senate-democrat-calls-amazon-walmart-nike-gap-inc-tariff-refunds-consumers-1239504873/",
+      "published_at": "2026-12-18T13:38:28Z",
+      "score": 56,
+      "label": "bullish"
+    },
+    {
+      "id": "09c53cea9ccc",
+      "source": "news",
+      "publisher": "GuruFocus.com",
+      "title": "Qualcomm's Latest Layoffs Expose a Bigger AI Challenge",
+      "url": "https://finance.yahoo.com/technology/ai/articles/qualcomms-latest-layoffs-expose-bigger-132723689.html",
+      "published_at": "2026-12-18T13:27:23Z",
+      "score": -90,
+      "label": "bearish"
+    },
+    {
+      "id": "9496383b00fc",
       "source": "news",
       "publisher": "Trefis",
-      "title": "XLK, QQQ And VOO: Count The Stocks, Not Funds",
-      "url": "https://www.trefis.com/stock/xlk/articles/635536/voo-qqq-and-xlk-do-you-own-816-000-of-the-same-three-stocks/2026-12-17",
-      "published_at": "2026-12-17T15:41:50Z",
-      "score": -1,
+      "title": "VT Gained A Year After 6 Of 9 Dips",
+      "url": "https://www.trefis.com/stock/vt/articles/636194/should-you-buy-vt-s-dip-a-year-later-it-lost-money-3-times-in-9/2026-12-18",
+      "published_at": "2026-12-18T13:16:55Z",
+      "score": 91,
+      "label": "bullish"
+    },
+    {
+      "id": "fa3337a1f5f9",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "Big Tech Relief Rallies Inside a Selloff Usually Go One of Two Ways",
+      "url": "https://247wallst.com/investing/2026/12/18/big-tech-relief-rallies-inside-a-selloff-usually-go-one-of-two-ways/",
+      "published_at": "2026-12-18T12:48:47Z",
+      "score": -12,
+      "label": "neutral"
+    },
+    {
+      "id": "f82150580ecd",
+      "source": "news",
+      "publisher": "Simply Wall St.",
+      "title": "Cloud AI Today - Customer Service Revolution Fueled By AI And Cloud Growth",
+      "url": "https://finance.yahoo.com/technology/ai/articles/cloud-ai-today-customer-revolution-123753665.html",
+      "published_at": "2026-12-18T12:37:53Z",
+      "score": 53,
+      "label": "bullish"
+    },
+    {
+      "id": "bf7bcfffb5dd",
+      "source": "news",
+      "publisher": "Simply Wall St.",
+      "title": "Apple (AAPL) Stock Could Be 36% Overvalued Despite A Fresh Chip Deal",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-could-36-121211614.html",
+      "published_at": "2026-12-18T12:12:11Z",
+      "score": 83,
+      "label": "bullish"
+    },
+    {
+      "id": "27aa7e2d6b50",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Apple Is \u201ca Year Plus Behind\u201d in AI, per Mark Gurman. Its Premium Multiple Doesn\u2019t Leave Room for That",
+      "url": "https://www.tikr.com/blog/apple-is-a-year-plus-behind-in-ai-per-mark-gurman-its-premium-multiple-doesnt-leave-room-for-that?ref=yahoofinance&tlnk=yf-261218-993vm9c9",
+      "published_at": "2026-12-18T11:50:24Z",
+      "score": -15,
       "label": "neutral"
     }
   ]
