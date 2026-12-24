@@ -2,19 +2,15 @@
   "schema_version": "1.1",
   "symbol": "TSLA",
   "name": "Tesla, Inc.",
-  "generated_at": "2026-12-23T01:57:45Z",
+  "generated_at": "2026-12-24T02:12:57Z",
   "is_demo_data": false,
   "quote": {
-    "price": 391.54,
-    "change_pct": -0.46,
-    "as_of": "2026-12-21",
+    "price": 392.16,
+    "change_pct": 0.16,
+    "as_of": "2026-12-22",
     "currency": "USD"
   },
   "prices": [
-    {
-      "date": "2026-07-02",
-      "close": 393.45
-    },
     {
       "date": "2026-07-06",
       "close": 419.77
@@ -490,17 +486,21 @@
     {
       "date": "2026-12-21",
       "close": 391.54
+    },
+    {
+      "date": "2026-12-22",
+      "close": 392.16
     }
   ],
   "forecast": {
     "horizon_days": 5,
     "move": "quiet",
-    "prob_large": 0.4787,
-    "typical_move_pct": 3.502,
-    "confidence": 0.5213,
-    "made_at": "2026-12-23T01:57:45Z",
-    "as_of_date": "2026-12-21",
-    "target_date": "2026-12-29",
+    "prob_large": 0.4977,
+    "typical_move_pct": 3.52,
+    "confidence": 0.5023,
+    "made_at": "2026-12-24T02:12:57Z",
+    "as_of_date": "2026-12-22",
+    "target_date": "2026-12-30",
     "model_name": "move-xgb",
     "model_version": "21"
   },
@@ -520,7 +520,7 @@
       {
         "source": "news",
         "display_name": "News media",
-        "score": 9,
+        "score": 13,
         "label": "neutral",
         "doc_count": 50,
         "note": "50 articles, last 7 days",
@@ -529,7 +529,7 @@
       }
     ],
     "gap": {
-      "points": 14,
+      "points": 10,
       "most_bullish": "analysts",
       "most_bearish": "news",
       "summary": "The available groups are close together."
@@ -542,299 +542,299 @@
       "publisher": "Yahoo Finance",
       "title": "Consensus: 21 buy, 23 hold, 3 sell (Dec 2026)",
       "url": null,
-      "published_at": "2026-12-23T01:57:45Z",
+      "published_at": "2026-12-24T02:12:57Z",
       "score": 23,
       "label": "bullish"
     },
     {
-      "id": "2722cfe373fc",
+      "id": "e135ba961372",
       "source": "news",
-      "publisher": "Moneywise",
-      "title": "Illinois doctor, 44, decapitated after his Tesla on Autopilot didn\u2019t stop for a semi truck, family\u2019s lawsuit alleges",
-      "url": "https://finance.yahoo.com/technology/ai/articles/illinois-doctor-44-decapitated-tesla-003000568.html",
-      "published_at": "2026-12-23T00:30:00Z",
-      "score": -85,
+      "publisher": "Stocktwits",
+      "title": "ARK Sees Tesla Robotaxis Boosting Demand For Musk\u2019s Boring Company Tunnels: Says Traffic Will Worsen Before Improving",
+      "url": "https://stocktwits.com/news-articles/markets/equity/ark-sees-tesla-robotaxis-boosting-demand-for-musk-s-boring-company-tunnels-says-traffic-will-worsen-before-improving/cNd1c70Ra7P",
+      "published_at": "2026-12-23T23:39:20Z",
+      "score": 85,
+      "label": "bullish"
+    },
+    {
+      "id": "591e344c3c8d",
+      "source": "news",
+      "publisher": "Insider Monkey",
+      "title": "5 Stocks More Popular Than Tesla Among Hedge Funds Heading Into 2027",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-more-popular-tesla-232120132.html",
+      "published_at": "2026-12-23T23:21:20Z",
+      "score": 65,
+      "label": "bullish"
+    },
+    {
+      "id": "13c7d92044ef",
+      "source": "news",
+      "publisher": "TheStreet",
+      "title": "Tesla buyers face surprising shift in year-end deals",
+      "url": "https://www.thestreet.com/automotive/tesla-buyers-face-surprising-shift-in-year-end-deals",
+      "published_at": "2026-12-23T23:17:00Z",
+      "score": 86,
+      "label": "bullish"
+    },
+    {
+      "id": "f99e57eb5fce",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "Did Tesla Really Sell 75% of Its Bitcoin?",
+      "url": "https://247wallst.com/investing/cryptocurrency/2026/12/23/did-tesla-really-sell-75-of-its-bitcoin/",
+      "published_at": "2026-12-23T22:39:03Z",
+      "score": 7,
+      "label": "neutral"
+    },
+    {
+      "id": "2e022758e36a",
+      "source": "news",
+      "publisher": "Yahoo Finance",
+      "title": "Robinhood just handed CEO Vlad Tenev an improbable Elon Musk-style pay package",
+      "url": "https://finance.yahoo.com/markets/article/robinhood-just-handed-ceo-vlad-tenev-an-improbable-elon-musk-style-pay-package-223533104.html",
+      "published_at": "2026-12-23T22:35:33Z",
+      "score": -58,
       "label": "bearish"
     },
     {
-      "id": "12872ccfda2c",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Musk: \u201cThe Limiting Factor for AI Deployment Is Fundamentally Electrical Power.\u201d That\u2019s Good News for Tesla Energy",
-      "url": "https://www.tikr.com/blog/musk-the-limiting-factor-for-ai-deployment-is-fundamentally-electrical-power-thats-good-news-for-tesla-energy?ref=yahoofinance&tlnk=yf-261222-9m7q33hm",
-      "published_at": "2026-12-22T23:50:16Z",
-      "score": 51,
-      "label": "bullish"
-    },
-    {
-      "id": "7742900f800b",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Is Rivian the Next Tesla -- or the Next Lucid? 1 Number Will Decide.",
-      "url": "https://www.fool.com/investing/2026/12/22/is-rivian-the-next-tesla-or-the-next-lucid-1-number-will-decide/",
-      "published_at": "2026-12-22T21:50:02Z",
-      "score": 2,
-      "label": "neutral"
-    },
-    {
-      "id": "37d2e2369a17",
-      "source": "news",
-      "publisher": "LA Times",
-      "title": "Tesla applies for a permit to test its autonomous vehicles in California. Can it compete with Waymo and Zoox?",
-      "url": "https://finance.yahoo.com/technology/ai/articles/tesla-applied-permit-test-autonomous-214724020.html",
-      "published_at": "2026-12-22T21:47:24Z",
-      "score": 39,
-      "label": "bullish"
-    },
-    {
-      "id": "c7fb1bfb05c1",
-      "source": "news",
-      "publisher": "Trefis",
-      "title": "Three 401(k) Rollover Choices That Are Hard To Undo",
-      "url": "https://www.trefis.com/stock/qqq/articles/637754/moving-your-401-k-three-choices-that-are-hard-to-undo/2026-12-22",
-      "published_at": "2026-12-22T20:40:04Z",
-      "score": 1,
-      "label": "neutral"
-    },
-    {
-      "id": "549771a7b137",
-      "source": "news",
-      "publisher": "GuruFocus.com",
-      "title": "Morgan Stanley Sees 98% Upside for SpaceX Stock in AI Push",
-      "url": "https://finance.yahoo.com/technology/ai/articles/morgan-stanley-sees-98-upside-201958813.html",
-      "published_at": "2026-12-22T20:19:58Z",
-      "score": 92,
-      "label": "bullish"
-    },
-    {
-      "id": "707481f318d5",
+      "id": "c7538143ede9",
       "source": "news",
       "publisher": "24/7 Wall St.",
-      "title": "Tesla\u2019s $8 Billion Chip Gamble: What Do Shareholders Get?",
-      "url": "https://247wallst.com/technology-3/2026/12/22/teslas-8-billion-chip-gamble-what-do-shareholders-get/",
-      "published_at": "2026-12-22T20:16:15Z",
+      "title": "He Trusts His EV\u2019s Self-Driving at 66, and After the Fatal Accident a Jury Adds $8 Million to Punish the Carmaker. That Money Goes to His Estate, and the IRS Treats It as Income at the Top Tax Rate",
+      "url": "https://247wallst.com/personal-finance/2026/12/23/he-trusts-his-evs-self-driving-at-66-and-after-the-fatal-accident-a-jury-adds-8-million-to-punish-the-carmaker-that-money-goes-to-his-estate-and-the-irs-treats-it-as-income-at-the-top-tax-rate/",
+      "published_at": "2026-12-23T22:03:04Z",
       "score": -3,
       "label": "neutral"
     },
     {
-      "id": "565a238ff731",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Prediction: These Will Be SpaceX's and Tesla's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
-      "url": "https://www.fool.com/investing/2026/12/22/prediction-these-will-be-spacexs-and-teslas-stock-prices-by-year-end-2027-hint-only-1-is-a-buy/",
-      "published_at": "2026-12-22T19:42:01Z",
-      "score": 1,
-      "label": "neutral"
-    },
-    {
-      "id": "c2b8094775d3",
-      "source": "news",
-      "publisher": "TipRanks",
-      "title": "Morgan Stanley\u2019s 2027 Outlook: What\u2019s Next for SpaceX and Tesla?",
-      "url": "https://finance.yahoo.com/technology/articles/morgan-stanley-2027-outlook-next-193244986.html",
-      "published_at": "2026-12-22T19:32:44Z",
-      "score": 3,
-      "label": "neutral"
-    },
-    {
-      "id": "f22d18788090",
-      "source": "news",
-      "publisher": "Zacks",
-      "title": "2 AI Stocks That Crushed the Mag 7 in 2026 - More Upside Ahead",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/2-ai-stocks-crushed-mag-190000853.html",
-      "published_at": "2026-12-22T19:00:00Z",
-      "score": 18,
-      "label": "neutral"
-    },
-    {
-      "id": "6cee9cdbc3e1",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "In 2026, Elon Musk Made More Than Anyone In The World",
-      "url": "https://247wallst.com/investing/2026/12/22/in-2026-elon-musk-made-more-than-anyone-in-the-world/",
-      "published_at": "2026-12-22T18:13:52Z",
-      "score": 13,
-      "label": "neutral"
-    },
-    {
-      "id": "5f083e329425",
-      "source": "news",
-      "publisher": "Yahoo Finance",
-      "title": "AI investors are getting way too comfortable with a spending boom that could go wrong",
-      "url": "https://finance.yahoo.com/technology/article/ai-investors-are-getting-way-too-comfortable-with-a-spending-boom-that-could-go-wrong-175227642.html",
-      "published_at": "2026-12-22T17:52:27Z",
-      "score": -85,
-      "label": "bearish"
-    },
-    {
-      "id": "ffc375045c41",
-      "source": "news",
-      "publisher": "GuruFocus.com",
-      "title": "Morgan Stanley Sees a 2027 Twist for SpaceX and Tesla Stocks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-sees-2027-twist-171050744.html",
-      "published_at": "2026-12-22T17:10:50Z",
-      "score": 60,
-      "label": "bullish"
-    },
-    {
-      "id": "1600047f2d6a",
-      "source": "news",
-      "publisher": "Trefis",
-      "title": "What Is The Best Case For Rivian Stock Now?",
-      "url": "https://www.trefis.com/stock/rivn/articles/637517/what-is-the-best-case-for-rivian-stock-now/2026-12-22",
-      "published_at": "2026-12-22T17:00:47Z",
-      "score": 1,
-      "label": "neutral"
-    },
-    {
-      "id": "f901f09e2e34",
-      "source": "news",
-      "publisher": "Trefis",
-      "title": "Why Did General Motors Stock Move?",
-      "url": "https://www.trefis.com/stock/gm/articles/637698/why-did-general-motors-stock-move/2026-12-22",
-      "published_at": "2026-12-22T16:50:31Z",
-      "score": -15,
-      "label": "neutral"
-    },
-    {
-      "id": "821d2b14a77e",
-      "source": "news",
-      "publisher": "Trefis",
-      "title": "What Moved Ford Motor Stock On Monday?",
-      "url": "https://www.trefis.com/stock/f/articles/637702/what-moved-ford-motor-stock-on-monday/2026-12-22",
-      "published_at": "2026-12-22T16:41:10Z",
-      "score": -13,
-      "label": "neutral"
-    },
-    {
-      "id": "1ccef3fa9345",
-      "source": "news",
-      "publisher": "Fortune",
-      "title": "Elon Musk called med school \u2018pointless.\u2019 Now Neuralink wants an M.D. to help improve its surgical robot",
-      "url": "https://finance.yahoo.com/healthcare/articles/elon-musk-called-med-school-163904396.html",
-      "published_at": "2026-12-22T16:39:04Z",
-      "score": 6,
-      "label": "neutral"
-    },
-    {
-      "id": "327268b4b662",
-      "source": "news",
-      "publisher": "Trefis",
-      "title": "Nvidia Through VOO: About $108,000 Per $2 Million",
-      "url": "https://www.trefis.com/stock/voo/articles/637348/2-million-in-voo-holds-116-000-of-nvidia-keep-your-own-shares/2026-12-22",
-      "published_at": "2026-12-22T16:30:25Z",
-      "score": 1,
-      "label": "neutral"
-    },
-    {
-      "id": "3bc44b43891c",
-      "source": "news",
-      "publisher": "Zacks",
-      "title": "3 EV Stocks for 2027 as Competition Puts Profit Growth to a Fresh Test",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/3-ev-stocks-2027-competition-153000675.html",
-      "published_at": "2026-12-22T15:30:00Z",
-      "score": 83,
-      "label": "bullish"
-    },
-    {
-      "id": "a7fb521a42d1",
-      "source": "news",
-      "publisher": "Stocktwits",
-      "title": "Tesla\u2019s EU Registrations Soar 141% In November, But Piper Sandler Cuts Q4 Delivery Forecast On China Weakness",
-      "url": "https://stocktwits.com/news-articles/markets/equity/tesla-eu-registrations-soar-in-november-but-piper-sandler-cuts-q4-delivery-forecast-on-china-weakness/cNdhjMWRaIb",
-      "published_at": "2026-12-22T15:21:40Z",
-      "score": -84,
-      "label": "bearish"
-    },
-    {
-      "id": "20f22914473c",
+      "id": "e430f0f25273",
       "source": "news",
       "publisher": "Yahoo Finance Video",
-      "title": "3 things pushing Alphabet higher, potential for a 2026 Santa Claus rally, Huang interview takeaways",
-      "url": "https://finance.yahoo.com/video/3-things-pushing-alphabet-higher-potential-for-a-2026-santa-claus-rally-huang-interview-takeaways-150513773.html",
-      "published_at": "2026-12-22T15:05:13Z",
+      "title": "Tesla delivers its first Cybercab to a private owner",
+      "url": "https://finance.yahoo.com/video/tesla-delivers-its-first-cybercab-to-a-private-owner-214717308.html",
+      "published_at": "2026-12-23T21:47:17Z",
       "score": 17,
       "label": "neutral"
     },
     {
-      "id": "1b73b660c412",
+      "id": "6fad69ea29c6",
       "source": "news",
-      "publisher": "GuruFocus.com",
-      "title": "Morgan Stanley Sends Bullish Message for Tesla and SpaceX Investors",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-sends-bullish-message-150205977.html",
-      "published_at": "2026-12-22T15:02:05Z",
-      "score": 90,
-      "label": "bullish"
-    },
-    {
-      "id": "790f19eedda0",
-      "source": "news",
-      "publisher": "Zacks",
-      "title": "GM Stock Added to Nasdaq 100: Worth Adding to Your 2027 Portfolio?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/gm-stock-added-nasdaq-100-145500521.html",
-      "published_at": "2026-12-22T14:55:00Z",
-      "score": 13,
-      "label": "neutral"
-    },
-    {
-      "id": "e949a38e7864",
-      "source": "news",
-      "publisher": "Yahoo Finance Video",
-      "title": "Could 2026 be the year for a Santa Claus Rally?",
-      "url": "https://finance.yahoo.com/video/could-2026-be-the-year-for-a-santa-claus-rally-144506824.html",
-      "published_at": "2026-12-22T14:45:06Z",
-      "score": 2,
-      "label": "neutral"
-    },
-    {
-      "id": "48eff4554633",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Lyft Is the Real Loser in Wells Fargo\u2019s Tesla Robotaxi Math",
-      "url": "https://www.tikr.com/blog/lyft-is-the-real-loser-in-wells-fargos-tesla-robotaxi-math?ref=yahoofinance&tlnk=yf-261222-7m4pwf79",
-      "published_at": "2026-12-22T14:38:07Z",
-      "score": -46,
-      "label": "bearish"
-    },
-    {
-      "id": "c0dec448d1c6",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "The Next Stop for Uber Stock Could Surprise Wall Street",
-      "url": "https://247wallst.com/investing/2026/12/22/the-next-stop-for-uber-stock-could-surprise-wall-street/",
-      "published_at": "2026-12-22T14:33:06Z",
-      "score": 16,
-      "label": "neutral"
-    },
-    {
-      "id": "2f1a5a69e10c",
-      "source": "news",
-      "publisher": "Trefis",
-      "title": "Is Alphabet Stock Priced Right Versus Big Tech Peers?",
-      "url": "https://www.trefis.com/stock/googl/articles/637479/is-alphabet-stock-priced-right-versus-big-tech-peers/2026-12-22",
-      "published_at": "2026-12-22T14:20:23Z",
-      "score": 19,
-      "label": "neutral"
-    },
-    {
-      "id": "3a89bcd24622",
-      "source": "news",
-      "publisher": "TheStreet",
-      "title": "Rivian\u2019s $2,500 self-driving offer puts Elon Musk on notice",
-      "url": "https://www.thestreet.com/automotive/rivians-2500-self-driving-offer-puts-elon-musk-on-notice",
-      "published_at": "2026-12-22T14:03:00Z",
+      "publisher": "Benzinga",
+      "title": "Tom Lee Calls Tesla a \u2018Granny Shot\u2019 After Elon Musk Predicts Used Model S, X Could Outprice New Ones",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tom-lee-calls-tesla-granny-213004583.html",
+      "published_at": "2026-12-23T21:30:04Z",
       "score": 27,
       "label": "bullish"
     },
     {
-      "id": "f1bf441f7a33",
+      "id": "daefb943327f",
       "source": "news",
-      "publisher": "Yahoo Finance Video",
-      "title": "The 3 events that shaped Tesla in 2026",
-      "url": "https://finance.yahoo.com/video/the-3-events-that-shaped-tesla-in-2026-135930499.html",
-      "published_at": "2026-12-22T13:59:30Z",
+      "publisher": "Simply Wall St.",
+      "title": "Tesla (TSLA), Why Is It Back In The Spotlight?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-why-back-spotlight-211318680.html",
+      "published_at": "2026-12-23T21:13:18Z",
+      "score": 1,
+      "label": "neutral"
+    },
+    {
+      "id": "a4ae59ad7b2e",
+      "source": "news",
+      "publisher": "MT Newswires",
+      "title": "Sector Update: Consumer Stocks Advance Late Afternoon",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-advance-afternoon-205744122.html",
+      "published_at": "2026-12-23T20:57:44Z",
+      "score": 55,
+      "label": "bullish"
+    },
+    {
+      "id": "a02ac0dc8146",
+      "source": "news",
+      "publisher": "Trefis",
+      "title": "IRA, Roth Or Brokerage: Which To Tap First In Retirement?",
+      "url": "https://www.trefis.com/stock/spy/articles/638136/ira-roth-or-brokerage-which-to-tap-first-in-retirement/2026-12-23",
+      "published_at": "2026-12-23T20:50:04Z",
       "score": -1,
       "label": "neutral"
+    },
+    {
+      "id": "d60756c693b4",
+      "source": "news",
+      "publisher": "Investing.com",
+      "title": "Tesla delivers first Cybercab to private buyer",
+      "url": "https://finance.yahoo.com/technology/articles/tesla-delivers-first-cybercab-private-204714439.html",
+      "published_at": "2026-12-23T20:47:14Z",
+      "score": 22,
+      "label": "bullish"
+    },
+    {
+      "id": "af44fb7af201",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Musk: Tesla\u2019s First Customer Cybercab \u201cDelivered Itself, Naturally.\u201d Now Tesla Has to Sell Thousands More",
+      "url": "https://www.tikr.com/blog/musk-teslas-first-customer-cybercab-delivered-itself-naturally-now-tesla-has-to-sell-thousands-more?ref=yahoofinance&tlnk=yf-261223-v3cwwfx7",
+      "published_at": "2026-12-23T20:02:52Z",
+      "score": 8,
+      "label": "neutral"
+    },
+    {
+      "id": "375ca87a3c91",
+      "source": "news",
+      "publisher": "Trefis",
+      "title": "Does AOM ETF Protect Your Savings In A Crash?",
+      "url": "https://www.trefis.com/stock/aom/articles/638119/does-ishares-aom-etf-protect-your-savings-in-a-crash/2026-12-23",
+      "published_at": "2026-12-23T19:40:04Z",
+      "score": 3,
+      "label": "neutral"
+    },
+    {
+      "id": "1e07d9268fa0",
+      "source": "news",
+      "publisher": "TipRanks",
+      "title": "SpaceX Stock Gets a Boost as Dan Ives Raises Price Target After Starship\u2019s First Full Recovery",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-stock-gets-boost-dan-191500414.html",
+      "published_at": "2026-12-23T19:15:00Z",
+      "score": 90,
+      "label": "bullish"
+    },
+    {
+      "id": "83e3097c88de",
+      "source": "news",
+      "publisher": "MT Newswires",
+      "title": "Sector Update: Consumer Stocks Advance in Afternoon Trading",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-advance-afternoon-184528858.html",
+      "published_at": "2026-12-23T18:45:28Z",
+      "score": 77,
+      "label": "bullish"
+    },
+    {
+      "id": "23a1be6a15c0",
+      "source": "news",
+      "publisher": "Stocktwits",
+      "title": "Cybercab Arrives On Its Own: Tesla Begins Personal Deliveries Of Steering-Wheel-Less Vehicle In Austin",
+      "url": "https://stocktwits.com/news-articles/markets/equity/cybercab-arrives-on-its-own-tesla-begins-personal-deliveries-of-steering-wheel-less-vehicle-in-austin/cNdKv7eRae6",
+      "published_at": "2026-12-23T18:39:33Z",
+      "score": 26,
+      "label": "bullish"
+    },
+    {
+      "id": "5607255550e0",
+      "source": "news",
+      "publisher": "NY Post",
+      "title": "Elon Musk\u2019s Tesla delivers first Cybercab to private customer, hitting major milestone despite probe",
+      "url": "https://nypost.com/2026/12/23/business/elon-musks-tesla-delivers-first-cybercab-to-private-customer-in-major-milestone/",
+      "published_at": "2026-12-23T18:36:12Z",
+      "score": 87,
+      "label": "bullish"
+    },
+    {
+      "id": "e35454ff9926",
+      "source": "news",
+      "publisher": "GuruFocus.com",
+      "title": "Musk Claims a 2 Million-Car Pace. Tesla Built 1.76 Million Over Four Quarters",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/musk-claims-2-million-car-183002281.html",
+      "published_at": "2026-12-23T18:30:02Z",
+      "score": 14,
+      "label": "neutral"
+    },
+    {
+      "id": "54dd827ddb5a",
+      "source": "news",
+      "publisher": "Yahoo Finance",
+      "title": "Tesla delivers first Cybercab to private individual",
+      "url": "https://finance.yahoo.com/markets/article/tesla-delivers-first-cybercab-to-private-individual-180521479.html",
+      "published_at": "2026-12-23T18:05:21Z",
+      "score": 20,
+      "label": "bullish"
+    },
+    {
+      "id": "09072c357bbb",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Tesla, Boeing, and 3 Under-the-Radar Stocks Set to Soar in 2027",
+      "url": "https://www.fool.com/investing/2026/12/23/tesla-boeing-and-3-under-the-radar-stocks-set-to-soar-in-2027/",
+      "published_at": "2026-12-23T17:51:01Z",
+      "score": 75,
+      "label": "bullish"
+    },
+    {
+      "id": "b35b75b41b05",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Tesla, SpaceX, and Rocket Lab Heading Into 2027: Here's the Price Where I'd Buy Each One.",
+      "url": "https://www.fool.com/investing/2026/12/23/tesla-spacex-rocket-lab-head-into-2027-price-where-id-buy-each/",
+      "published_at": "2026-12-23T17:49:01Z",
+      "score": 2,
+      "label": "neutral"
+    },
+    {
+      "id": "f51d34b8cbc5",
+      "source": "news",
+      "publisher": "Trefis",
+      "title": "Is Ford Stock Ready For A $2.2 Billion Germany Bill?",
+      "url": "https://www.trefis.com/stock/f/articles/637998/is-ford-stock-ready-for-a-2-2-billion-germany-bill/2026-12-23",
+      "published_at": "2026-12-23T17:00:09Z",
+      "score": 10,
+      "label": "neutral"
+    },
+    {
+      "id": "2527044cbfa7",
+      "source": "news",
+      "publisher": "GuruFocus.com",
+      "title": "Tesla Stock Struggles to Reclaim $400 as Legal Risks and Delivery Fears Mount",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-struggles-reclaim-400-165109363.html",
+      "published_at": "2026-12-23T16:51:09Z",
+      "score": -95,
+      "label": "bearish"
+    },
+    {
+      "id": "9badc1f44941",
+      "source": "news",
+      "publisher": "Stocktwits",
+      "title": "Tesla Reportedly Looks To Enter Robotaxi Race In Germany \u2013 Hamburg Rollout Eyed In 2027",
+      "url": "https://stocktwits.com/news-articles/markets/equity/tesla-reportedly-looks-to-enter-robotaxi-race-in-germany-hamburg-rollout-eyed-in-2027/cNdKsbyRaeu",
+      "published_at": "2026-12-23T16:39:52Z",
+      "score": 20,
+      "label": "bullish"
+    },
+    {
+      "id": "a8ab17aa8320",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "\u2018Tesla Went From Zero to 2M Cars/Year,\u2019 Says Elon Musk. TSLA Has Jumped 12% in a Month but Is Still Down 14% This Year",
+      "url": "https://247wallst.com/investing/2026/12/23/tesla-went-from-zero-to-2m-cars-year-says-elon-musk-tsla-has-jumped-12-in-a-month-but-is-still-down-14-this-year/",
+      "published_at": "2026-12-23T16:04:23Z",
+      "score": -95,
+      "label": "bearish"
+    },
+    {
+      "id": "4421be11160c",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Musk Calls Cybercab \u201cSomething Special.\u201d Tesla Halted It in Two Texas Suburbs After a Crash. Bulls Need a Restart Date",
+      "url": "https://www.tikr.com/blog/musk-calls-cybercab-something-special-tesla-halted-it-in-two-texas-suburbs-after-a-crash-bulls-need-a-restart-date?ref=yahoofinance&tlnk=yf-261223-hgv6992h",
+      "published_at": "2026-12-23T15:34:28Z",
+      "score": 0,
+      "label": "neutral"
+    },
+    {
+      "id": "59c9aeba6019",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Tesla Bulls Spread \u201cthe Myth\u201d That Robotaxis Beat Uber on Cost, per Gary Black. Who\u2019s Right?",
+      "url": "https://www.tikr.com/blog/tesla-bulls-spread-the-myth-that-robotaxis-beat-uber-on-cost-per-gary-black-whos-right?ref=yahoofinance&tlnk=yf-261223-rpgmjqqg",
+      "published_at": "2026-12-23T15:19:45Z",
+      "score": 7,
+      "label": "neutral"
+    },
+    {
+      "id": "e9e543029ba3",
+      "source": "news",
+      "publisher": "Yahoo Finance Video",
+      "title": "Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia",
+      "url": "https://finance.yahoo.com/video/markets-outlook-bitcoin-security-threats-sps-credit-rating-cut-of-nvidia-150733105.html",
+      "published_at": "2026-12-23T15:07:33Z",
+      "score": -86,
+      "label": "bearish"
     }
   ]
 }

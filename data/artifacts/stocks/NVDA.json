@@ -2,19 +2,15 @@
   "schema_version": "1.1",
   "symbol": "NVDA",
   "name": "NVIDIA Corporation",
-  "generated_at": "2026-12-23T01:57:45Z",
+  "generated_at": "2026-12-24T02:12:57Z",
   "is_demo_data": false,
   "quote": {
-    "price": 141.44,
-    "change_pct": 0.16,
-    "as_of": "2026-12-21",
+    "price": 134.93,
+    "change_pct": -4.6,
+    "as_of": "2026-12-22",
     "currency": "USD"
   },
   "prices": [
-    {
-      "date": "2026-07-02",
-      "close": 194.3
-    },
     {
       "date": "2026-07-06",
       "close": 195.02
@@ -490,17 +486,21 @@
     {
       "date": "2026-12-21",
       "close": 141.44
+    },
+    {
+      "date": "2026-12-22",
+      "close": 134.93
     }
   ],
   "forecast": {
     "horizon_days": 5,
     "move": "large",
-    "prob_large": 0.7852,
-    "typical_move_pct": 3.502,
-    "confidence": 0.7852,
-    "made_at": "2026-12-23T01:57:45Z",
-    "as_of_date": "2026-12-21",
-    "target_date": "2026-12-29",
+    "prob_large": 0.5461,
+    "typical_move_pct": 3.52,
+    "confidence": 0.5461,
+    "made_at": "2026-12-24T02:12:57Z",
+    "as_of_date": "2026-12-22",
+    "target_date": "2026-12-30",
     "model_name": "move-xgb",
     "model_version": "21"
   },
@@ -520,7 +520,7 @@
       {
         "source": "news",
         "display_name": "News media",
-        "score": -16,
+        "score": 11,
         "label": "neutral",
         "doc_count": 50,
         "note": "50 articles, last 7 days",
@@ -529,7 +529,7 @@
       }
     ],
     "gap": {
-      "points": 62,
+      "points": 35,
       "most_bullish": "analysts",
       "most_bearish": "news",
       "summary": "Wall Street analysts lean bullish while News media are neutral."
@@ -542,299 +542,299 @@
       "publisher": "Yahoo Finance",
       "title": "Consensus: 51 buy, 12 hold, 2 sell (Dec 2026)",
       "url": null,
-      "published_at": "2026-12-23T01:57:45Z",
+      "published_at": "2026-12-24T02:12:57Z",
       "score": 46,
       "label": "bullish"
     },
     {
-      "id": "3384d8b8d860",
-      "source": "news",
-      "publisher": "TheStreet",
-      "title": "Strategist picks Chevron & Pfizer for dividends as S&P risks rise",
-      "url": "https://www.thestreet.com/investing/chevron-pfizer-could-offer-income-security-as-sp-500-risks-rise",
-      "published_at": "2026-12-23T01:21:27Z",
-      "score": -1,
-      "label": "neutral"
-    },
-    {
-      "id": "528dd322e76f",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Prediction: Sandisk Stock Will Skyrocket in 2027 After This Incredible News From Micron Technology",
-      "url": "https://www.fool.com/investing/2026/12/22/prediction-sandisk-stock-will-skyrocket-in-2027-after-this-incredible-news-from-micron-technology/",
-      "published_at": "2026-12-23T01:20:02Z",
-      "score": 63,
-      "label": "bullish"
-    },
-    {
-      "id": "ab6a4ccf89e3",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Lululemon vs. Nike: Which Beaten-Down Stock Is the Better Buy for 2027?",
-      "url": "https://www.fool.com/investing/2026/12/22/lululemon-vs-nike-which-beaten-down-stock-is-the-better-buy-for-2027/",
-      "published_at": "2026-12-23T01:05:02Z",
-      "score": 3,
-      "label": "neutral"
-    },
-    {
-      "id": "3cfec415379a",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Why FMC Stock Flopped Today",
-      "url": "https://www.fool.com/investing/2026/12/22/why-fmc-stock-flopped-today/",
-      "published_at": "2026-12-23T01:03:21Z",
-      "score": -7,
-      "label": "neutral"
-    },
-    {
-      "id": "9fe16a27c1ea",
+      "id": "6a6112064f83",
       "source": "news",
       "publisher": "Investing.com",
-      "title": "U.S. stock futures steady after Wall St declines on AI chip export curbs",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-005801223.html",
-      "published_at": "2026-12-23T00:58:01Z",
-      "score": -84,
+      "title": "U.S. stock futures steady after Wall St gains on trade truce extension",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-014356256.html",
+      "published_at": "2026-12-24T01:43:56Z",
+      "score": -21,
       "label": "bearish"
     },
     {
-      "id": "c401cb485518",
-      "source": "news",
-      "publisher": "Insider Monkey",
-      "title": "Marvell (MRVL) Could Soar in 2027 as AI Giants Ramp Up Spending on Custom Chips",
-      "url": "https://finance.yahoo.com/technology/ai/articles/marvell-mrvl-could-soar-2027-004449239.html",
-      "published_at": "2026-12-23T00:44:49Z",
-      "score": 92,
-      "label": "bullish"
-    },
-    {
-      "id": "39b8885e1405",
-      "source": "news",
-      "publisher": "Insider Monkey",
-      "title": "Synopsys (SNPS) Could Be a Big AI Winner in 2027 as Michael Burry Bets on Nvidia\u2019s Rebound",
-      "url": "https://finance.yahoo.com/technology/ai/articles/synopsys-snps-could-big-ai-004338577.html",
-      "published_at": "2026-12-23T00:43:38Z",
-      "score": 76,
-      "label": "bullish"
-    },
-    {
-      "id": "a12463436b6e",
-      "source": "news",
-      "publisher": "Insider Monkey",
-      "title": "KLA Corp. (KLAC): Why This AI Chip Winner Could Keep Soaring in 2027 as Michael Burry Bets on Nvidia",
-      "url": "https://finance.yahoo.com/technology/ai/articles/kla-corp-klac-why-ai-004129733.html",
-      "published_at": "2026-12-23T00:41:29Z",
-      "score": 3,
-      "label": "neutral"
-    },
-    {
-      "id": "76da3334b465",
-      "source": "news",
-      "publisher": "Insider Monkey",
-      "title": "Michael Burry Is Betting on Nvidia\u2019s Rebound. Is Astera Labs (ALAB) the Next AI Stock to Watch?",
-      "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-betting-nvidia-rebound-004009015.html",
-      "published_at": "2026-12-23T00:40:09Z",
-      "score": 6,
-      "label": "neutral"
-    },
-    {
-      "id": "997f1b0bb2c8",
-      "source": "news",
-      "publisher": "Insider Monkey",
-      "title": "5 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-ai-stocks-buy-003937841.html",
-      "published_at": "2026-12-23T00:39:37Z",
-      "score": 14,
-      "label": "neutral"
-    },
-    {
-      "id": "4a51f4ee8ce5",
+      "id": "6956dbf2e731",
       "source": "news",
       "publisher": "Motley Fool",
-      "title": "Apple Is on Track to Be the Best \"Magnificent Seven\" Stock of 2026. History Says What the Year's Leader Usually Does Next.",
-      "url": "https://www.fool.com/investing/2026/12/22/apple-is-on-track-to-be-the-best-magnificent-seven-stock-of-2026-history-says-what-the-year-s-leader-usually-does-next/",
-      "published_at": "2026-12-23T00:36:01Z",
-      "score": 7,
+      "title": "Why Seabridge Gold Was a Golden Stock on Wednesday",
+      "url": "https://www.fool.com/investing/2026/12/23/why-seabridge-gold-was-a-golden-stock-on-wednesday/",
+      "published_at": "2026-12-24T01:05:57Z",
+      "score": 11,
       "label": "neutral"
     },
     {
-      "id": "1ac1a203174d",
+      "id": "b1ab1421df67",
       "source": "news",
-      "publisher": "Stocktwits",
-      "title": "S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data \u2014 NVDA, SPCX, BAC, INFQ, COHR In Focus",
-      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-on-chip-export-jitters-while-futures-gain-ahead-of-pce-data-nvda-spcx-bac-infq-cohr-in-focus/cNdKPEBRaIi",
-      "published_at": "2026-12-23T00:30:20Z",
-      "score": -88,
-      "label": "bearish"
-    },
-    {
-      "id": "8070bab13412",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Why Flowers Foods Stock Trounced the Market on Tuesday",
-      "url": "https://www.fool.com/investing/2026/12/22/why-flowers-foods-stock-trounced-the-market-on-tuesday/",
-      "published_at": "2026-12-23T00:29:36Z",
-      "score": -27,
-      "label": "bearish"
-    },
-    {
-      "id": "d5049aee64b7",
-      "source": "news",
-      "publisher": "Insider Monkey",
-      "title": "5 Stocks That Now Pay Over $1,000 a Year in Dividends on $10,000 Invested a Decade Ago",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-now-pay-over-002629006.html",
-      "published_at": "2026-12-23T00:26:29Z",
-      "score": 2,
-      "label": "neutral"
-    },
-    {
-      "id": "1cb7f8333073",
-      "source": "news",
-      "publisher": "Insider Monkey",
-      "title": "5 Non-Tech Stocks That Beat Nvidia Over the Last 5 Years",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/5-non-tech-stocks-beat-001718928.html",
-      "published_at": "2026-12-23T00:17:18Z",
-      "score": 62,
-      "label": "bullish"
-    },
-    {
-      "id": "fe074a48bd63",
-      "source": "news",
-      "publisher": "Simply Wall St.",
-      "title": "Coherent Stock Is Down 12.6% Has The Bull Case Changed?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/coherent-stock-down-12-6-001337209.html",
-      "published_at": "2026-12-23T00:13:37Z",
+      "publisher": "BeInCrypto",
+      "title": "Taiwan\u2019s Worst December in 26 Years Could Signal Trouble for Nvidia",
+      "url": "https://beincrypto.com/nvidia-stock-taiwan-market-sell-off-2027/?utm_source=yahoo&utm_medium=syndication",
+      "published_at": "2026-12-24T00:31:33Z",
       "score": -95,
       "label": "bearish"
     },
     {
-      "id": "5275629067f3",
-      "source": "news",
-      "publisher": "Insider Monkey",
-      "title": "Cardinal Health (CAH) Overtook Nvidia in November. What Changed?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cardinal-health-cah-overtook-nvidia-001328775.html",
-      "published_at": "2026-12-23T00:13:28Z",
-      "score": 0,
-      "label": "neutral"
-    },
-    {
-      "id": "40796c1fd956",
-      "source": "news",
-      "publisher": "Insider Monkey",
-      "title": "Even If We Exclude Its Dividends, Valero Energy (VLO) Still Beats Nvidia\u2019s 5-Year Total Return",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/even-exclude-dividends-valero-energy-001309169.html",
-      "published_at": "2026-12-23T00:13:09Z",
-      "score": 93,
-      "label": "bullish"
-    },
-    {
-      "id": "a035f2136a4a",
+      "id": "383ffbb38d07",
       "source": "news",
       "publisher": "Motley Fool",
-      "title": "Why Sandisk Stock Plunged Today",
-      "url": "https://www.fool.com/investing/2026/12/22/why-sandisk-stock-plunged-today/",
-      "published_at": "2026-12-23T00:00:05Z",
-      "score": -69,
-      "label": "bearish"
-    },
-    {
-      "id": "84658948082a",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Opinion: Nvidia\u2019s Estimates Are \u201cLikely Too High on End-Demand,\u201d per Dan Niles. Here\u2019s the Downside Scenario",
-      "url": "https://www.tikr.com/blog/opinion-nvidias-estimates-are-likely-too-high-on-end-demand-per-dan-niles-heres-the-downside-scenario?ref=yahoofinance&tlnk=yf-261222-v87r3mwh",
-      "published_at": "2026-12-22T23:56:26Z",
-      "score": -46,
-      "label": "bearish"
-    },
-    {
-      "id": "ea796e103c07",
-      "source": "news",
-      "publisher": "Investing.com",
-      "title": "Trump signals skepticism on chip export bill in WSJ interview",
-      "url": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html",
-      "published_at": "2026-12-22T23:31:42Z",
-      "score": 20,
-      "label": "bullish"
-    },
-    {
-      "id": "bc73553bb18d",
-      "source": "news",
-      "publisher": "Insider Monkey",
-      "title": "5 Most Valuable Companies in the World Right Now",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/5-most-valuable-companies-world-231630398.html",
-      "published_at": "2026-12-22T23:16:30Z",
-      "score": 16,
-      "label": "neutral"
-    },
-    {
-      "id": "14126ca12462",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/",
-      "published_at": "2026-12-22T22:40:02Z",
-      "score": -95,
-      "label": "bearish"
-    },
-    {
-      "id": "5f52064a3d6d",
-      "source": "news",
-      "publisher": "MT Newswires",
-      "title": "Update: US Equity Indexes Fall as Semiconductor Manufacturers Slide After House Passes Chips Export Control Legislation",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-semiconductor-223624112.html",
-      "published_at": "2026-12-22T22:36:24Z",
+      "title": "Why Hub Group Stock Dived by Almost 12% Today",
+      "url": "https://www.fool.com/investing/2026/12/23/why-hub-group-stock-dived-by-almost-12-today/",
+      "published_at": "2026-12-24T00:31:31Z",
       "score": -96,
       "label": "bearish"
     },
     {
-      "id": "5150f7ce6f60",
+      "id": "c6bb7cdb7375",
       "source": "news",
-      "publisher": "Fortune",
-      "title": "Nvidia\u2019s $300 billion day meets a 331-0 vote \u2014\u00a0and a $150 billion dip",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-300-billion-day-meets-214501553.html",
-      "published_at": "2026-12-22T21:45:01Z",
+      "publisher": "Stocktwits",
+      "title": "Altimeter\u2019s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says \u2018Too Cheap To Ignore\u2019",
+      "url": "https://stocktwits.com/news-articles/markets/equity/altimeter-s-brad-gerstner-scoops-up-nvidia-and-core-weave-after-steep-selloff-says-too-cheap-to-ignore/cNdk9NqRa73",
+      "published_at": "2026-12-24T00:03:19Z",
+      "score": 4,
+      "label": "neutral"
+    },
+    {
+      "id": "6668d723bbf8",
+      "source": "news",
+      "publisher": "Stocktwits",
+      "title": "SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.9B",
+      "url": "https://stocktwits.com/news-articles/markets/equity/space-x-shorts-lose-700-m-after-dual-starship-catch-and-report-of-250-b-nvidia-chip-buy-says-s3-partners-longs-gain-1-9-b/cNd1cFlRa75",
+      "published_at": "2026-12-23T23:55:38Z",
+      "score": 80,
+      "label": "bullish"
+    },
+    {
+      "id": "45ba7345806f",
+      "source": "news",
+      "publisher": "International Business Times",
+      "title": "Nvidia Spent $70 Billion Backing Companies In 2026. What Happens To The AI Boom If It Stops Writing Checks?",
+      "url": "https://www.ibtimes.com/nvidia-ai-investments-chip-demand-2027-3811256",
+      "published_at": "2026-12-23T23:35:01Z",
+      "score": -49,
+      "label": "bearish"
+    },
+    {
+      "id": "58872457af2b",
+      "source": "news",
+      "publisher": "Simply Wall St.",
+      "title": "Is First AI Cloud Launch Altering The Investment Case For IREN (IREN)?",
+      "url": "https://finance.yahoo.com/technology/ai/articles/first-ai-cloud-launch-altering-231536254.html",
+      "published_at": "2026-12-23T23:15:36Z",
+      "score": 9,
+      "label": "neutral"
+    },
+    {
+      "id": "db0826d04a52",
+      "source": "news",
+      "publisher": "InvestorsHub",
+      "title": "Dow Closes Above 50,000 as Nvidia Rebounds and U.S.-China Truce Is Extended",
+      "url": "https://investorshub.advfn.com/market-news/article/42315/dow-closes-above-50000-nvidia-rebound-us-china-truce",
+      "published_at": "2026-12-23T23:10:32Z",
+      "score": 25,
+      "label": "bullish"
+    },
+    {
+      "id": "34f591c66a87",
+      "source": "news",
+      "publisher": "Insider Monkey",
+      "title": "Coherent (COHR) Could Be a Major AI Winner in 2027 as Wall Street Bets on Optical Networking",
+      "url": "https://finance.yahoo.com/technology/ai/articles/coherent-cohr-could-major-ai-231025452.html",
+      "published_at": "2026-12-23T23:10:25Z",
+      "score": 84,
+      "label": "bullish"
+    },
+    {
+      "id": "18a38d9d02a8",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/",
+      "published_at": "2026-12-23T23:10:10Z",
+      "score": 87,
+      "label": "bullish"
+    },
+    {
+      "id": "1715eb179827",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Is AbbVie the Next Big Weight Loss Stock?",
+      "url": "https://www.fool.com/investing/2026/12/23/is-abbvie-the-next-big-weight-loss-stock/",
+      "published_at": "2026-12-23T22:50:03Z",
+      "score": 2,
+      "label": "neutral"
+    },
+    {
+      "id": "8d5b5d2426eb",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Why Anthropic Stock Surged Today",
+      "url": "https://www.fool.com/investing/2026/12/23/why-anthropic-stock-surged-today/",
+      "published_at": "2026-12-23T22:32:01Z",
+      "score": 13,
+      "label": "neutral"
+    },
+    {
+      "id": "f23d75389575",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Oklo's First Aurora Reactor Targets 2028. Here Are the Regulatory Milestones That Decide Whether It Gets There.",
+      "url": "https://www.fool.com/investing/2026/12/23/oklos-first-aurora-reactor-targets-late-2027-here-are-the-regulatory-milestones-that-decide-whether-it-gets-there/",
+      "published_at": "2026-12-23T22:32:01Z",
+      "score": 0,
+      "label": "neutral"
+    },
+    {
+      "id": "c0b6c8b4dd9c",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "The 3 Best Comeback Stocks to Buy for 2027",
+      "url": "https://www.fool.com/investing/2026/12/23/the-3-best-comeback-stocks-to-buy-for-2027/",
+      "published_at": "2026-12-23T22:32:01Z",
+      "score": 7,
+      "label": "neutral"
+    },
+    {
+      "id": "132dc04c38a5",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Stock Market Today, Dec. 23: Space Exploration Technologies Rises on Reported Nvidia Chip Deal Talks",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-space-exploration-technologies-rises-on-reported-nvidia-chip-deal-talks/",
+      "published_at": "2026-12-23T22:29:00Z",
+      "score": 91,
+      "label": "bullish"
+    },
+    {
+      "id": "fbc7186b5bfd",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Meta Stock: What the EU's TikTok Addictive-Design Fine Means for Meta Platforms",
+      "url": "https://www.fool.com/investing/2026/12/23/meta-stock-what-the-eu-s-tiktok-addictive-design-fine-means-for-meta-platforms/",
+      "published_at": "2026-12-23T22:20:03Z",
+      "score": 10,
+      "label": "neutral"
+    },
+    {
+      "id": "025e58dc2440",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Applied Digital Soars 8% as Gerstner Buys Back Into CoreWeave: \u201cToo Cheap to Ignore\u201d",
+      "url": "https://www.tikr.com/blog/applied-digital-soars-8-as-gerstner-buys-back-into-coreweave-too-cheap-to-ignore?ref=yahoofinance&tlnk=yf-261223-39vjp9rw",
+      "published_at": "2026-12-23T22:14:19Z",
+      "score": 9,
+      "label": "neutral"
+    },
+    {
+      "id": "a50c1b4c812d",
+      "source": "news",
+      "publisher": "Simply Wall St.",
+      "title": "Nvidia (NVDA) Has A Reported $250 Billion Order From A Major Customer",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-reported-250-billion-220946760.html",
+      "published_at": "2026-12-23T22:09:46Z",
       "score": 73,
       "label": "bullish"
     },
     {
-      "id": "dc3d691d2fec",
+      "id": "9e61fe90a39c",
       "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Prediction: Here's the Corning Stock Price I Expect When 2027 Ends",
-      "url": "https://www.fool.com/investing/2026/12/22/prediction-here-s-the-corning-stock-price-i-expect-when-2027-ends/",
-      "published_at": "2026-12-22T21:37:02Z",
-      "score": 1,
-      "label": "neutral"
-    },
-    {
-      "id": "6d7c5f2b724c",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "3 Reasons Netflix Could Bounce Back in 2027",
-      "url": "https://www.fool.com/investing/2026/12/22/3-reasons-netflix-could-bounce-back-in-2027/",
-      "published_at": "2026-12-22T21:37:02Z",
-      "score": 38,
-      "label": "bullish"
-    },
-    {
-      "id": "4b4389694ca7",
-      "source": "news",
-      "publisher": "MT Newswires",
-      "title": "Update: Wall Street Snaps 4-Day Rally Amid Looming Chip Export Curbs",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-snaps-4-day-213658641.html",
-      "published_at": "2026-12-22T21:36:58Z",
+      "publisher": "Simply Wall St.",
+      "title": "IREN (IREN) Dropped, What Is Behind Its Latest Update?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/iren-iren-dropped-behind-latest-220938098.html",
+      "published_at": "2026-12-23T22:09:38Z",
       "score": -5,
       "label": "neutral"
     },
     {
-      "id": "328f53fc612b",
+      "id": "9907ace79d35",
       "source": "news",
-      "publisher": "NY Post",
-      "title": "Nasdaq tanks, Nvidia slides as new China chip export rules spook investors",
-      "url": "https://nypost.com/2026/12/22/business/nasdaq-tanks-nvidia-slides-as-new-china-chip-export-rules-spook-investors/",
-      "published_at": "2026-12-22T21:32:04Z",
-      "score": -95,
+      "publisher": "Stocktwits",
+      "title": "Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is \u2018A Natural Winner\u2019 As Nvidia Reign Fades",
+      "url": "https://stocktwits.com/news-articles/markets/equity/big-short-investor-michael-burry-goes-long-avgo-after-quick-nvda-exit-says-broadcom-is-a-natural-winner-as-nvidia-reign-fades/cNdK6QjRa7c",
+      "published_at": "2026-12-23T21:51:38Z",
+      "score": 65,
+      "label": "bullish"
+    },
+    {
+      "id": "9a0a212c770f",
+      "source": "news",
+      "publisher": "Yahoo Finance",
+      "title": "US, China agree to extend trade truce for another 6 months, Trump says",
+      "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-trump-says-224801779.html",
+      "published_at": "2026-12-23T21:50:39Z",
+      "score": 85,
+      "label": "bullish"
+    },
+    {
+      "id": "9d044ba66d0d",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Anthropic or Nvidia: Which AI Stock Wins in 2027?",
+      "url": "https://www.fool.com/investing/2026/12/23/anthropic-or-nvidia-which-ai-stock-wins-in-2027/",
+      "published_at": "2026-12-23T21:50:02Z",
+      "score": 2,
+      "label": "neutral"
+    },
+    {
+      "id": "78d14d0e0dc3",
+      "source": "news",
+      "publisher": "Trefis",
+      "title": "How Solid Is First Solar's 58% Margin?",
+      "url": "https://www.trefis.com/stock/fslr/articles/637961/one-number-that-makes-fslr-a-buy/2026-12-23",
+      "published_at": "2026-12-23T21:43:56Z",
+      "score": 24,
+      "label": "bullish"
+    },
+    {
+      "id": "d1d85ff8cba6",
+      "source": "news",
+      "publisher": "TheStreet",
+      "title": "Wall Street veteran issues warning on buying the AI stock dip",
+      "url": "https://www.thestreet.com/investing/wall-street-veteran-issues-warning-on-buying-the-ai-stock-dip",
+      "published_at": "2026-12-23T21:34:04Z",
+      "score": -31,
       "label": "bearish"
+    },
+    {
+      "id": "f3d9ac7917ed",
+      "source": "news",
+      "publisher": "Associated Press",
+      "title": "How major US stock indexes fared Wednesday 12/23/2026",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213131036.html",
+      "published_at": "2026-12-23T21:31:31Z",
+      "score": -23,
+      "label": "bearish"
+    },
+    {
+      "id": "2b2e1bf5c4d9",
+      "source": "news",
+      "publisher": "Reuters",
+      "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html",
+      "published_at": "2026-12-23T21:30:01Z",
+      "score": 17,
+      "label": "neutral"
+    },
+    {
+      "id": "a0a72eac3655",
+      "source": "news",
+      "publisher": "Insider Monkey",
+      "title": "Dell Technologies (DELL) is Crushing Wall Street With a 186% YTD Rally",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/dell-technologies-dell-crushing-wall-212736179.html",
+      "published_at": "2026-12-23T21:27:36Z",
+      "score": 84,
+      "label": "bullish"
+    },
+    {
+      "id": "dcc48d9cf3a2",
+      "source": "news",
+      "publisher": "AFP",
+      "title": "US stocks rise, stoking 'Santa Claus rally' hopes despite high inflation",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-split-trump-weighs-030149937.html",
+      "published_at": "2026-12-23T21:21:03Z",
+      "score": 76,
+      "label": "bullish"
     }
   ]
 }
