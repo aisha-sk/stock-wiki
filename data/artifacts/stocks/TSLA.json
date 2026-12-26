@@ -2,19 +2,15 @@
   "schema_version": "1.1",
   "symbol": "TSLA",
   "name": "Tesla, Inc.",
-  "generated_at": "2026-12-25T02:08:04Z",
+  "generated_at": "2026-12-26T02:01:31Z",
   "is_demo_data": false,
   "quote": {
-    "price": 394.02,
-    "change_pct": 0.47,
-    "as_of": "2026-12-23",
+    "price": 393.52,
+    "change_pct": -0.13,
+    "as_of": "2026-12-24",
     "currency": "USD"
   },
   "prices": [
-    {
-      "date": "2026-07-07",
-      "close": 402.9
-    },
     {
       "date": "2026-07-08",
       "close": 394.06
@@ -490,17 +486,21 @@
     {
       "date": "2026-12-23",
       "close": 394.02
+    },
+    {
+      "date": "2026-12-24",
+      "close": 393.52
     }
   ],
   "forecast": {
     "horizon_days": 5,
     "move": "large",
-    "prob_large": 0.5865,
-    "typical_move_pct": 3.5228,
-    "confidence": 0.5865,
-    "made_at": "2026-12-25T02:08:04Z",
-    "as_of_date": "2026-12-23",
-    "target_date": "2026-12-31",
+    "prob_large": 0.7127,
+    "typical_move_pct": 3.5242,
+    "confidence": 0.7127,
+    "made_at": "2026-12-26T02:01:31Z",
+    "as_of_date": "2026-12-24",
+    "target_date": "2027-01-04",
     "model_name": "move-xgb",
     "model_version": "21"
   },
@@ -520,8 +520,8 @@
       {
         "source": "news",
         "display_name": "News media",
-        "score": 19,
-        "label": "neutral",
+        "score": 21,
+        "label": "bullish",
         "doc_count": 50,
         "note": "50 articles, last 7 days",
         "method": "finbert",
@@ -529,7 +529,7 @@
       }
     ],
     "gap": {
-      "points": 4,
+      "points": 2,
       "most_bullish": "analysts",
       "most_bearish": "news",
       "summary": "The available groups are close together."
@@ -542,8 +542,108 @@
       "publisher": "Yahoo Finance",
       "title": "Consensus: 21 buy, 23 hold, 3 sell (Dec 2026)",
       "url": null,
-      "published_at": "2026-12-25T02:08:04Z",
+      "published_at": "2026-12-26T02:01:31Z",
       "score": 23,
+      "label": "bullish"
+    },
+    {
+      "id": "7c11bad9f354",
+      "source": "news",
+      "publisher": "TheStreet",
+      "title": "Tesla's new $29,990 car comes with an expensive catch",
+      "url": "https://www.thestreet.com/automotive/tesla-29990-cybercab-monthly-subscription-cost-geographic-restrictions",
+      "published_at": "2026-12-25T19:03:00Z",
+      "score": 16,
+      "label": "neutral"
+    },
+    {
+      "id": "03fd3757ebb6",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "\u2018Tesla FSD Is Mindblowing,\u2019 Says Elon Musk, Who Also Floated 200 MPGe for Cybercab. Tesla Has Jumped 8% in a Week",
+      "url": "https://247wallst.com/investing/2026/12/25/tesla-fsd-is-mindblowing-says-elon-musk-who-also-floated-200-mpge-for-cybercab-tesla-has-jumped-8-in-a-week/",
+      "published_at": "2026-12-25T17:07:17Z",
+      "score": 92,
+      "label": "bullish"
+    },
+    {
+      "id": "27bfba307c75",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its 2010 IPO",
+      "url": "https://247wallst.com/investing/2026/12/25/gm-is-about-to-beat-tesla-stock-two-years-in-a-row-for-the-first-time-since-its-2010-ipo/",
+      "published_at": "2026-12-25T16:42:46Z",
+      "score": 88,
+      "label": "bullish"
+    },
+    {
+      "id": "79adde614cc0",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "Tesla Has a 2027 SpaceX Shot\u2014Dan Ives Explains the Math",
+      "url": "https://247wallst.com/investing/2026/12/25/tesla-has-a-2027-spacex-shot-dan-ives-explains-the-math/",
+      "published_at": "2026-12-25T14:07:33Z",
+      "score": 3,
+      "label": "neutral"
+    },
+    {
+      "id": "0e12a6f8a76d",
+      "source": "news",
+      "publisher": "International Business Times",
+      "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
+      "url": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217",
+      "published_at": "2026-12-25T11:11:01Z",
+      "score": 66,
+      "label": "bullish"
+    },
+    {
+      "id": "8305a7167739",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Tesla \u201cHas Not Assumed Product Liability\u201d for Privately Owned Cybercabs, per Jim Chanos. So Who Pays When One Crashes?",
+      "url": "https://www.tikr.com/blog/tesla-has-not-assumed-product-liability-for-privately-owned-cybercabs-per-jim-chanos-so-who-pays-when-one-crashes?ref=yahoofinance&tlnk=yf-261225-mww66473",
+      "published_at": "2026-12-25T09:55:06Z",
+      "score": -23,
+      "label": "bearish"
+    },
+    {
+      "id": "006f6b48c43c",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
+      "url": "https://www.fool.com/investing/2026/12/25/1-magnificent-seven-stock-buy-ahead-of-2027-1-to-sell/",
+      "published_at": "2026-12-25T09:30:02Z",
+      "score": 4,
+      "label": "neutral"
+    },
+    {
+      "id": "a170c45931f3",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year.",
+      "url": "https://www.fool.com/investing/2026/12/24/wall-street-expects-tesla-to-deliver-about-479-600-vehicles-in-q4-this-is-the-number-that-would-make-2026-a-record-year/",
+      "published_at": "2026-12-25T03:05:01Z",
+      "score": 84,
+      "label": "bullish"
+    },
+    {
+      "id": "810dbfc7ebc8",
+      "source": "news",
+      "publisher": "TheStreet",
+      "title": "Uber founder sends Elon Musk a rare message",
+      "url": "https://www.thestreet.com/automotive/uber-founder-sends-elon-musk-message-tesla-cybercab",
+      "published_at": "2026-12-25T02:37:00Z",
+      "score": 27,
+      "label": "bullish"
+    },
+    {
+      "id": "d82300ecd5da",
+      "source": "news",
+      "publisher": "Benzinga",
+      "title": "Tesla Plans Thousands of New Jobs in Germany\u2019s Giga Berlin Facility as Elon Musk Ramps Up Cybercab Ambitions",
+      "url": "https://finance.yahoo.com/technology/articles/tesla-plans-thousands-jobs-germany-013004664.html",
+      "published_at": "2026-12-25T01:30:04Z",
+      "score": 35,
       "label": "bullish"
     },
     {
@@ -565,6 +665,16 @@
       "published_at": "2026-12-24T21:34:34Z",
       "score": 4,
       "label": "neutral"
+    },
+    {
+      "id": "e38d5479041c",
+      "source": "news",
+      "publisher": "CRE Daily",
+      "title": "Giga Texas Chip Plant Wins $40M Grant for $8B Expansion",
+      "url": "https://www.credaily.com/briefs/giga-texas-chip-plant-wins-40m-grant-for-8b-expansion/",
+      "published_at": "2026-12-24T17:58:21Z",
+      "score": 89,
+      "label": "bullish"
     },
     {
       "id": "ace6792fc5fc",
@@ -624,6 +734,36 @@
       "url": "https://www.trefis.com/stock/qqq/articles/638384/can-you-retire-on-the-nasdaq-100-fund-qqq-alone/2026-12-24",
       "published_at": "2026-12-24T16:50:12Z",
       "score": 4,
+      "label": "neutral"
+    },
+    {
+      "id": "f716df560b56",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Musk Would \u201cBe Disappointed\u201d if Tesla Solar Isn\u2019t in Volume Production Within 12 Months. Its Texas Plant Targets 2029",
+      "url": "https://www.tikr.com/blog/musk-would-be-disappointed-if-tesla-solar-isnt-in-volume-production-within-12-months-its-texas-plant-targets-2029?ref=yahoofinance&tlnk=yf-261225-vgr7jc82",
+      "published_at": "2026-12-24T16:49:37Z",
+      "score": -1,
+      "label": "neutral"
+    },
+    {
+      "id": "c7f3ab089c80",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Musk: \u201cMany Machines Are Needed to Make the Machines to Make the Machines.\u201d Optimus Means Tesla Buys Machine Tools Too",
+      "url": "https://www.tikr.com/blog/musk-many-machines-are-needed-to-make-the-machines-to-make-the-machines-optimus-means-tesla-buys-machine-tools-too?ref=yahoofinance&tlnk=yf-261225-qw8x5rrr",
+      "published_at": "2026-12-24T16:49:34Z",
+      "score": 2,
+      "label": "neutral"
+    },
+    {
+      "id": "026425925fbe",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Should You Pay $400 for a Share of Tesla Before 2027?",
+      "url": "https://www.fool.com/investing/2026/12/24/should-you-pay-usd400-for-a-share-of-tesla-before-2027/",
+      "published_at": "2026-12-24T16:40:02Z",
+      "score": 0,
       "label": "neutral"
     },
     {
@@ -694,146 +834,6 @@
       "url": "https://247wallst.com/investing/2026/12/24/a-major-breakthrough-could-change-the-future-of-tesla-stock/",
       "published_at": "2026-12-24T15:04:05Z",
       "score": 6,
-      "label": "neutral"
-    },
-    {
-      "id": "02370188b556",
-      "source": "news",
-      "publisher": "Barchart",
-      "title": "\u2018I\u2019ve Never Wanted Anything for Christmas\u2019: Elon Musk Reveals His Real Wish, and Making It Happen on Mars Could Earn Him 1 Billion SpaceX Shares",
-      "url": "https://www.barchart.com/story/news/9428521/ive-never-wanted-anything-for-christmas-elon-musk-reveals-his-real-wish-and-making-it-happen-on-mars-could-earn-him-1-billion-spacex-shares",
-      "published_at": "2026-12-24T15:00:04Z",
-      "score": 12,
-      "label": "neutral"
-    },
-    {
-      "id": "1aeb35d44fe2",
-      "source": "news",
-      "publisher": "Yahoo Finance",
-      "title": "Elon Musk's $29,990 Tesla Cybercab could be a wake-up call for investors",
-      "url": "https://finance.yahoo.com/markets/stocks/article/elon-musks-29990-tesla-cybercab-could-be-a-wake-up-call-for-investors-150000284.html",
-      "published_at": "2026-12-24T15:00:00Z",
-      "score": 10,
-      "label": "neutral"
-    },
-    {
-      "id": "19cf6062af91",
-      "source": "news",
-      "publisher": "Yahoo Finance Video",
-      "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
-      "url": "https://finance.yahoo.com/video/magnificent-7-stocks-need-this-to-go-right-in-2027-to-get-their-magic-back-145702556.html",
-      "published_at": "2026-12-24T14:57:02Z",
-      "score": 11,
-      "label": "neutral"
-    },
-    {
-      "id": "6e4f59ae1fca",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Vlad Tenev\u2019s $17 Billion Robinhood Award Needs HOOD Stock at $834",
-      "url": "https://247wallst.com/investing/2026/12/24/vlad-tenevs-17-billion-robinhood-award-needs-hood-stock-at-834/",
-      "published_at": "2026-12-24T14:52:44Z",
-      "score": 0,
-      "label": "neutral"
-    },
-    {
-      "id": "c1449a20a2bd",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Elon Musk Just Said He\u2019d Be \u2018Disappointed\u2019 if Solar Isn\u2019t in Volume Production Within 12 Months. Here\u2019s What It Means for a 65-Year-Old With $200,000 in Tesla",
-      "url": "https://247wallst.com/investing/2026/12/24/elon-musk-just-said-hed-be-disappointed-if-solar-isnt-in-volume-production-within-12-months-heres-what-it-means-for-a-65-year-old-with-200000-in-tesla/",
-      "published_at": "2026-12-24T14:51:33Z",
-      "score": -1,
-      "label": "neutral"
-    },
-    {
-      "id": "b5b3ebb91b66",
-      "source": "news",
-      "publisher": "Investing.com",
-      "title": "Robinhood CEO Vlad Tenev could earn $17 billion in Musk-style pay deal",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/robinhood-ceo-vlad-tenev-could-143632844.html",
-      "published_at": "2026-12-24T14:36:32Z",
-      "score": 3,
-      "label": "neutral"
-    },
-    {
-      "id": "686c00b87a39",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "A Travis Kalanick Return \u201cCould Be Worth 15 Points\u201d in Uber Stock, per Josh Brown. Uber\u2019s Business Isn\u2019t the Problem",
-      "url": "https://www.tikr.com/blog/uber-stock-travis-kalanick-return-josh-brown?ref=yahoofinance&tlnk=yf-261224-v5wwvmg2",
-      "published_at": "2026-12-24T14:21:09Z",
-      "score": 2,
-      "label": "neutral"
-    },
-    {
-      "id": "c8deb1ce51fe",
-      "source": "news",
-      "publisher": "Yahoo Finance Video",
-      "title": "Who is responsible when a car with no steering wheel crashes?",
-      "url": "https://finance.yahoo.com/video/who-is-responsible-when-a-car-with-no-steering-wheel-crashes-141547820.html",
-      "published_at": "2026-12-24T14:15:47Z",
-      "score": -55,
-      "label": "bearish"
-    },
-    {
-      "id": "b3cd91ccde3e",
-      "source": "news",
-      "publisher": "Yahoo Finance",
-      "title": "Nvidia's biggest fans keep buying the dip as the pros turn to Micron",
-      "url": "https://finance.yahoo.com/markets/article/nvidias-biggest-fans-keep-buying-the-dip-as-the-pros-turn-to-micron-141000669.html",
-      "published_at": "2026-12-24T14:10:00Z",
-      "score": 13,
-      "label": "neutral"
-    },
-    {
-      "id": "7ea22bae5ae3",
-      "source": "news",
-      "publisher": "The Real Deal",
-      "title": "Chipmaker NXP landed Austin\u2019s biggest office lease of 2026",
-      "url": "https://finance.yahoo.com/real-estate/articles/chipmaker-nxp-landed-austin-biggest-140000815.html",
-      "published_at": "2026-12-24T14:00:00Z",
-      "score": 45,
-      "label": "bullish"
-    },
-    {
-      "id": "21970dfe8ecf",
-      "source": "news",
-      "publisher": "Trefis",
-      "title": "Is General Motors Stock Paying You Enough For The Swings?",
-      "url": "https://www.trefis.com/stock/gm/articles/638262/is-general-motors-stock-paying-you-enough-for-the-swings/2026-12-24",
-      "published_at": "2026-12-24T13:51:55Z",
-      "score": 4,
-      "label": "neutral"
-    },
-    {
-      "id": "c81f1fdbf73f",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "SoFi vs. Lemonade: AI Claims Bots vs. 56% Lending Contribution Margins\u2014Pick Your Chaos",
-      "url": "https://247wallst.com/investing/2026/12/24/sofi-vs-lemonade-ai-claims-bots-vs-56-lending-contribution-margins-pick-your-chaos/",
-      "published_at": "2026-12-24T13:49:02Z",
-      "score": 13,
-      "label": "neutral"
-    },
-    {
-      "id": "1475cf38c935",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Wall Street Is Split Down the Middle on Whether Tesla Breaks Its 2023 Record",
-      "url": "https://247wallst.com/investing/2026/12/24/wall-street-is-split-down-the-middle-on-whether-tesla-breaks-its-2023-record/",
-      "published_at": "2026-12-24T13:37:15Z",
-      "score": -29,
-      "label": "bearish"
-    },
-    {
-      "id": "26a8ab76df0a",
-      "source": "news",
-      "publisher": "Benzinga Prediction Markets",
-      "title": "Tesla Delivers Two Cybercabs, but Did Elon Musk Keep His $30,000 Promise?",
-      "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64428018/tesla-cybercab-polymarket-dispute?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
-      "published_at": "2026-12-24T13:17:03Z",
-      "score": 5,
       "label": "neutral"
     }
   ]
