@@ -2,19 +2,15 @@
   "schema_version": "1.1",
   "symbol": "AAPL",
   "name": "Apple Inc.",
-  "generated_at": "2026-12-28T02:32:15Z",
+  "generated_at": "2026-12-29T04:08:20Z",
   "is_demo_data": false,
   "quote": {
-    "price": 345.67,
-    "change_pct": 0.95,
-    "as_of": "2026-12-24",
+    "price": 343.76,
+    "change_pct": -0.55,
+    "as_of": "2026-12-28",
     "currency": "USD"
   },
   "prices": [
-    {
-      "date": "2026-07-08",
-      "close": 312.88
-    },
     {
       "date": "2026-07-09",
       "close": 315.71
@@ -490,17 +486,21 @@
     {
       "date": "2026-12-24",
       "close": 345.67
+    },
+    {
+      "date": "2026-12-28",
+      "close": 343.76
     }
   ],
   "forecast": {
     "horizon_days": 5,
-    "move": "quiet",
-    "prob_large": 0.4024,
-    "typical_move_pct": 3.5348,
-    "confidence": 0.5976,
-    "made_at": "2026-12-28T02:32:15Z",
-    "as_of_date": "2026-12-24",
-    "target_date": "2027-01-04",
+    "move": "large",
+    "prob_large": 0.6247,
+    "typical_move_pct": 3.5248,
+    "confidence": 0.6247,
+    "made_at": "2026-12-29T04:08:20Z",
+    "as_of_date": "2026-12-28",
+    "target_date": "2027-01-05",
     "model_name": "move-xgb",
     "model_version": "22"
   },
@@ -520,7 +520,7 @@
       {
         "source": "news",
         "display_name": "News media",
-        "score": 10,
+        "score": -1,
         "label": "neutral",
         "doc_count": 50,
         "note": "50 articles, last 7 days",
@@ -529,10 +529,10 @@
       }
     ],
     "gap": {
-      "points": 16,
+      "points": 27,
       "most_bullish": "analysts",
       "most_bearish": "news",
-      "summary": "The available groups are close together."
+      "summary": "Wall Street analysts lean bullish while News media are neutral."
     }
   },
   "headlines": [
@@ -542,298 +542,298 @@
       "publisher": "Yahoo Finance",
       "title": "Consensus: 26 buy, 12 hold, 6 sell (Dec 2026)",
       "url": null,
-      "published_at": "2026-12-28T02:32:15Z",
+      "published_at": "2026-12-29T04:08:20Z",
       "score": 26,
       "label": "bullish"
     },
     {
-      "id": "923a417fdf2c",
-      "source": "news",
-      "publisher": "BeInCrypto",
-      "title": "How a Chinese Attack on Taiwan Could Hit US Stocks as White House Sounds Alarm",
-      "url": "https://beincrypto.com/chinese-attack-taiwan-us-stocks/?utm_source=yahoo&utm_medium=syndication",
-      "published_at": "2026-12-27T21:45:00Z",
-      "score": -56,
-      "label": "bearish"
-    },
-    {
-      "id": "46d281105979",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "3 Stocks I'd Be Comfortable Holding Forever, Starting With Berkshire Hathaway",
-      "url": "https://www.fool.com/investing/2026/12/27/3-stocks-i-d-be-comfortable-holding-forever-starting-with-berkshire-hathaway/",
-      "published_at": "2026-12-27T20:43:02Z",
-      "score": 5,
-      "label": "neutral"
-    },
-    {
-      "id": "32c1346c19c3",
-      "source": "news",
-      "publisher": "Barchart",
-      "title": "Nike Doesn\u2019t Expect Sales to Grow Again Until 2029. What It Means If You\u2019re Holding NKE Stock for a Comeback.",
-      "url": "https://www.barchart.com/story/news/9447727/nike-doesnt-expect-sales-to-grow-again-until-2029-what-it-means-if-youre-holding-nke-stock-for-a-comeback",
-      "published_at": "2026-12-27T19:21:00Z",
-      "score": 9,
-      "label": "neutral"
-    },
-    {
-      "id": "aef869de5b12",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Where Will Micron Stock Be in 5 Years?",
-      "url": "https://www.fool.com/investing/2026/12/27/where-will-micron-stock-be-in-5-years/",
-      "published_at": "2026-12-27T18:23:02Z",
-      "score": 0,
-      "label": "neutral"
-    },
-    {
-      "id": "5cc3ad6aef93",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "The Best \"Magnificent Seven\" Stocks to Buy With $1,000 Right Now",
-      "url": "https://www.fool.com/investing/2026/12/27/the-best-magnificent-seven-stocks-to-buy-with-1000-right-now/",
-      "published_at": "2026-12-27T17:20:03Z",
-      "score": 5,
-      "label": "neutral"
-    },
-    {
-      "id": "8834c4cab833",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Apple Is Up 27.5% in 2026. Its January Report Must Show the Memory Squeeze Is Peaking",
-      "url": "https://www.tikr.com/blog/apple-is-up-27-5-in-2026-its-january-report-must-show-the-memory-squeeze-is-peaking?ref=yahoofinance&tlnk=yf-261227-2f3gfjrr",
-      "published_at": "2026-12-27T16:51:08Z",
-      "score": -64,
-      "label": "bearish"
-    },
-    {
-      "id": "1b55cd3a8cf8",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "\u201cIt\u2019s Time to Move On\u201d From the Magnificent 7, per Steve Sosnick. So Where Does That Leave Nvidia?",
-      "url": "https://www.tikr.com/blog/its-time-to-move-on-from-the-magnificent-7-per-steve-sosnick-so-where-does-that-leave-nvidia?ref=yahoofinance&tlnk=yf-261227-2hhx4j86",
-      "published_at": "2026-12-27T16:36:44Z",
-      "score": 3,
-      "label": "neutral"
-    },
-    {
-      "id": "e4553f83953e",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Not Apple. Not Nvidia. This Could Be 2027\u2019s Biggest Stock Winner",
-      "url": "https://247wallst.com/investing/2026/12/27/not-apple-not-nvidia-this-could-be-2027s-biggest-stock-winner/",
-      "published_at": "2026-12-27T16:33:12Z",
-      "score": -2,
-      "label": "neutral"
-    },
-    {
-      "id": "7fec91d5a3d4",
-      "source": "news",
-      "publisher": "Trefis",
-      "title": "Google Owns $279 Billion Of Anthropic. Buy Google Instead?",
-      "url": "https://www.trefis.com/stock/googl/articles/638677/google-owns-279-billion-of-anthropic-buy-google-instead/2026-12-27",
-      "published_at": "2026-12-27T16:30:04Z",
-      "score": -2,
-      "label": "neutral"
-    },
-    {
-      "id": "1e56f5e7a15f",
-      "source": "news",
-      "publisher": "Yahoo Finance",
-      "title": "Trump's index-style stocks won as his namesake brand lost $3 billion: Chart of the Day",
-      "url": "https://finance.yahoo.com/markets/article/trumps-index-style-stocks-won-as-his-namesake-brand-lost-3-billion-chart-of-the-day-140000459.html",
-      "published_at": "2026-12-27T14:00:00Z",
-      "score": -11,
-      "label": "neutral"
-    },
-    {
-      "id": "2fa6ddcf25a5",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Apple Will Be \u201cEventually Swallowed by the Digital Singularity,\u201d per Naval Ravikant. Can Its Premium Survive?",
-      "url": "https://www.tikr.com/blog/apple-will-be-eventually-swallowed-by-the-digital-singularity-per-naval-ravikant-can-its-premium-survive?ref=yahoofinance&tlnk=yf-261227-m9jq89h8",
-      "published_at": "2026-12-27T13:02:18Z",
-      "score": -2,
-      "label": "neutral"
-    },
-    {
-      "id": "485e6582e168",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
-      "url": "https://www.fool.com/investing/2026/12/26/meet-unstoppable-vanguard-etf-with-56-9-portfolio-parked-magnificent-seven-stocks/",
-      "published_at": "2026-12-26T22:35:02Z",
-      "score": 41,
-      "label": "bullish"
-    },
-    {
-      "id": "4282eb1db27f",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
-      "url": "https://www.fool.com/investing/2026/12/26/taiwan-semiconductor-tsmc-makes-chips-for-nvidia-amd-apple-and-broadcom-here-s-why-that-s-a-superpower/",
-      "published_at": "2026-12-26T20:35:02Z",
-      "score": 12,
-      "label": "neutral"
-    },
-    {
-      "id": "849bf927b97f",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "SCHD Doesn\u2019t Own Apple or Nvidia. Fidelity\u2019s High Dividend ETF Owns Both, Yields About 3% and Has Averaged Nearly 13% a Year Since 2016",
-      "url": "https://247wallst.com/investing/etf/2026/12/26/schd-doesnt-own-apple-or-nvidia-fidelitys-high-dividend-etf-owns-both-yields-about-3-and-has-averaged-nearly-13-a-year-since-2016/",
-      "published_at": "2026-12-26T17:33:15Z",
-      "score": 15,
-      "label": "neutral"
-    },
-    {
-      "id": "7aad929df6f3",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Alphabet vs. Apple: Which Warren Buffett Stock Is the Better Buy for 2027?",
-      "url": "https://www.fool.com/investing/2026/12/26/alphabet-vs-apple-which-warren-buffett-stock-is-the-better-buy-for-2027/",
-      "published_at": "2026-12-26T17:20:02Z",
-      "score": 3,
-      "label": "neutral"
-    },
-    {
-      "id": "7b87c8dd1e2b",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "The Calculator Company Is Beating Every Magnificent Seven Stock in 2026",
-      "url": "https://247wallst.com/investing/2026/12/26/the-calculator-company-is-beating-every-magnificent-seven-stock-in-2026/",
-      "published_at": "2026-12-26T16:27:35Z",
-      "score": 70,
-      "label": "bullish"
-    },
-    {
-      "id": "b16db54a81ff",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Meet President Donald Trump's 3 Largest Stock Holdings",
-      "url": "https://www.fool.com/investing/2026/12/26/meet-president-donald-trump-3-largest-stock-holdings/",
-      "published_at": "2026-12-26T16:26:02Z",
-      "score": 3,
-      "label": "neutral"
-    },
-    {
-      "id": "d51de8b89ff5",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Apple Made Twice as Much Free Cash Flow as Microsoft, Meta, Alphabet and Amazon Combined",
-      "url": "https://247wallst.com/investing/2026/12/26/apple-made-twice-as-much-free-cash-flow-as-microsoft-meta-alphabet-and-amazon-combined/",
-      "published_at": "2026-12-26T15:38:40Z",
-      "score": 15,
-      "label": "neutral"
-    },
-    {
-      "id": "7e6769be3292",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Apple \u201cWill Get Consumer AI Right,\u201d per Josh Brown. Mark Gurman Says It Can\u2019t Catch Up. Who\u2019s Right?",
-      "url": "https://www.tikr.com/blog/apple-will-get-consumer-ai-right-per-josh-brown-mark-gurman-says-it-cant-catch-up-whos-right?ref=yahoofinance&tlnk=yf-261226-3wrxp6x8",
-      "published_at": "2026-12-26T15:20:22Z",
-      "score": -9,
-      "label": "neutral"
-    },
-    {
-      "id": "a2ffc24d9ca5",
-      "source": "news",
-      "publisher": "Unchained",
-      "title": "Who Should Control Access to AI? Nadim Kobeissi Says Not the AI Labs",
-      "url": "https://unchainedcrypto.com/who-should-control-access-to-ai-nadim-kobeissi-says-not-the-ai-labs/",
-      "published_at": "2026-12-26T14:15:00Z",
-      "score": 1,
-      "label": "neutral"
-    },
-    {
-      "id": "d46db7ddb501",
-      "source": "news",
-      "publisher": "Yahoo Finance",
-      "title": "Apple and Warren Buffett's Berkshire Hathaway were the AI trade's best hedges in 2026: Chart of the Day",
-      "url": "https://finance.yahoo.com/markets/article/apple-and-warren-buffetts-berkshire-hathaway-were-the-ai-trades-best-hedges-in-2026-chart-of-the-day-140000019.html",
-      "published_at": "2026-12-26T14:00:00Z",
-      "score": 22,
-      "label": "bullish"
-    },
-    {
-      "id": "eeef014c70e1",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Nvidia Is Down 24% and the Rest of the S&P 500 Is Finally Winning",
-      "url": "https://247wallst.com/investing/2026/12/26/nvidia-is-down-24-and-the-rest-of-the-sp-500-is-finally-winning/",
-      "published_at": "2026-12-26T13:18:28Z",
-      "score": -96,
-      "label": "bearish"
-    },
-    {
-      "id": "8aedcac01d42",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Should You Sell Apple Stock Like Warren Buffett Did?",
-      "url": "https://www.fool.com/investing/2026/12/26/should-you-sell-apple-stock-like-warren-buffett-did/",
-      "published_at": "2026-12-26T11:47:02Z",
-      "score": 1,
-      "label": "neutral"
-    },
-    {
-      "id": "7ef654f712ad",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Berkshire Hathaway Has 52% of Its Stock Portfolio in 3 Stocks. American Express Alone Is 15%",
-      "url": "https://www.tikr.com/blog/berkshire-hathaway-has-52-of-its-stock-portfolio-in-3-stocks-american-express-alone-is-15?ref=yahoofinance&tlnk=yf-261227-547r4hx4",
-      "published_at": "2026-12-26T06:19:02Z",
-      "score": 0,
-      "label": "neutral"
-    },
-    {
-      "id": "4a443e081456",
+      "id": "aa9c03d6511b",
       "source": "news",
       "publisher": "TheStreet",
-      "title": "Apple shoppers face a surprising deadline after Christmas",
-      "url": "https://www.thestreet.com/technology/apple-shoppers-face-a-surprising-deadline-after-christmas",
-      "published_at": "2026-12-26T02:37:00Z",
-      "score": -88,
+      "title": "Jim Cramer calls major tech stock a 'buy, buy, buy'",
+      "url": "https://www.thestreet.com/investing/stocks/ibm-jim-cramer-tells-investors-buy-on-quantum-computing-cybersecurity-ai",
+      "published_at": "2026-12-29T04:07:00Z",
+      "score": 11,
+      "label": "neutral"
+    },
+    {
+      "id": "ed3d4f3eb6d8",
+      "source": "news",
+      "publisher": "Investing.com",
+      "title": "Chinese AI app Tipsy doubles valuation to over $1 billion, Bloomberg reports",
+      "url": "https://finance.yahoo.com/technology/ai/articles/chinese-ai-app-tipsy-doubles-035430748.html",
+      "published_at": "2026-12-29T03:54:30Z",
+      "score": 85,
+      "label": "bullish"
+    },
+    {
+      "id": "f18335be9e48",
+      "source": "news",
+      "publisher": "Stocktwits",
+      "title": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China\u2019s Biggest DRAM Supplier From Military Blacklist",
+      "url": "https://stocktwits.com/news-articles/markets/equity/pressure-for-micron-and-sk-hynix-but-a-boon-for-apple-pentagon-removes-china-s-biggest-dram-supplier-from-military-blacklist/cNdwXGDRaaF",
+      "published_at": "2026-12-29T02:21:43Z",
+      "score": 79,
+      "label": "bullish"
+    },
+    {
+      "id": "36e74f56bd85",
+      "source": "news",
+      "publisher": "Bloomberg",
+      "title": "Chinese AI Companion App Barred by Apple Scores $1 Billion Value",
+      "url": "https://finance.yahoo.com/technology/ai/articles/chinese-ai-companion-app-barred-012623439.html",
+      "published_at": "2026-12-29T01:26:23Z",
+      "score": -86,
       "label": "bearish"
     },
     {
-      "id": "91d4fdc5cf61",
+      "id": "61009dd149e0",
       "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Vanguard's Tech ETF Leaves Out 4 \"Magnificent Seven\" Stocks. Here's the Fund I'd Pair With It in 2027.",
-      "url": "https://www.fool.com/investing/2026/12/25/vanguard-s-tech-etf-leaves-out-4-magnificent-seven-stocks-here-s-the-fund-i-d-pair-with-it-in-2027/",
-      "published_at": "2026-12-26T01:51:02Z",
+      "publisher": "Stocktwits",
+      "title": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage \u2014  BE, NVDA, ASML, AAPL, IONQ In Focus",
+      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-slip-as-geopolitics-take-centerstage-be-nvda-asml-aapl-ionq-in-focus/cNdwBrIRaaS",
+      "published_at": "2026-12-29T00:19:50Z",
+      "score": -94,
+      "label": "bearish"
+    },
+    {
+      "id": "5dede6f17f5e",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "The Big Short Investor Steve Eisman Warns You Can Be Right About AI and Still Lose a Lot of Money",
+      "url": "https://247wallst.com/investing/2026/12/28/the-big-short-investor-steve-eisman-warns-you-can-be-right-about-ai-and-still-lose-a-lot-of-money/",
+      "published_at": "2026-12-29T00:07:17Z",
+      "score": -36,
+      "label": "bearish"
+    },
+    {
+      "id": "5e2990bb627d",
+      "source": "news",
+      "publisher": "Stocktwits",
+      "title": "AAPL Stock On Track To Be Top Gainer Among Mag7 In 2026; This Analyst Thinks Siri AI Could Decide Its 2027 Performance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/aapl-stock-on-track-to-be-top-gainer-among-mag7-in-2026-this-analyst-thinks-siri-ai-could-decide-its-2027-performance/cNduRXaRaa0",
+      "published_at": "2026-12-28T23:16:06Z",
+      "score": 86,
+      "label": "bullish"
+    },
+    {
+      "id": "e175d7052683",
+      "source": "news",
+      "publisher": "Simply Wall St.",
+      "title": "Apple (AAPL) In Focus After Lawmakers Warn China Chip Curbs Could Threaten Taiwan",
+      "url": "https://finance.yahoo.com/technology/articles/apple-aapl-focus-lawmakers-warn-231204121.html",
+      "published_at": "2026-12-28T23:12:04Z",
+      "score": -74,
+      "label": "bearish"
+    },
+    {
+      "id": "c22a6051d6bc",
+      "source": "news",
+      "publisher": "Yahoo Finance Video",
+      "title": "US Chip Controls Are at a Crossroads. Is Washington Ready for What's Next?",
+      "url": "https://finance.yahoo.com/video/us-chip-controls-are-at-a-crossroads-is-washington-ready-for-whats-next-225034759.html",
+      "published_at": "2026-12-28T22:50:34Z",
       "score": 1,
       "label": "neutral"
     },
     {
-      "id": "00f228979dfe",
+      "id": "d6ed4b36b752",
+      "source": "news",
+      "publisher": "Trefis",
+      "title": "Why VB's 7% Dip Matters Less Than Your Stake",
+      "url": "https://www.trefis.com/stock/vb/articles/639019/is-vanguard-s-small-cap-etf-vb-worth-buying-on-this-dip/2026-12-28",
+      "published_at": "2026-12-28T22:38:30Z",
+      "score": -2,
+      "label": "neutral"
+    },
+    {
+      "id": "51094d6c77db",
+      "source": "news",
+      "publisher": "TipRanks",
+      "title": "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-aapl-premium-business-204900254.html",
+      "published_at": "2026-12-28T20:49:00Z",
+      "score": 8,
+      "label": "neutral"
+    },
+    {
+      "id": "09b99710fb4a",
+      "source": "news",
+      "publisher": "Zacks",
+      "title": "Top Analyst Reports for Apple, Visa & Cisco",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-apple-visa-202500132.html",
+      "published_at": "2026-12-28T20:25:00Z",
+      "score": 4,
+      "label": "neutral"
+    },
+    {
+      "id": "0e6b8ae7a86f",
       "source": "news",
       "publisher": "24/7 Wall St.",
-      "title": "Billionaire George Soros\u2019 Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%",
-      "url": "https://247wallst.com/investing/2026/12/25/billionaire-george-soros-fund-increased-its-stake-in-one-magnificent-seven-stock-by-596-while-cutting-another-by-26/",
-      "published_at": "2026-12-25T21:48:35Z",
+      "title": "Warren Buffett Wanted a Moat. This $12 Billion ETF Owns Only Companies Morningstar Says Have One, and Has Averaged About 13.8% a Year Since 2012",
+      "url": "https://247wallst.com/investing/etf/2026/12/28/warren-buffett-wanted-a-moat-this-12-billion-etf-owns-only-companies-morningstar-says-have-one-and-has-averaged-about-13-8-a-year-since-2012/",
+      "published_at": "2026-12-28T19:33:26Z",
+      "score": 5,
+      "label": "neutral"
+    },
+    {
+      "id": "a60a08e26763",
+      "source": "news",
+      "publisher": "Barchart",
+      "title": "What to Know About the Pentagon Changes Sending Micron Stock Falling Today",
+      "url": "https://www.barchart.com/story/news/9456597/what-to-know-about-the-pentagon-changes-sending-micron-stock-falling-today",
+      "published_at": "2026-12-28T18:51:18Z",
+      "score": -86,
+      "label": "bearish"
+    },
+    {
+      "id": "f287e3a6a348",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Are Magnificent Seven Stocks Cheap Right Now? (Hint: There's Only One)",
+      "url": "https://www.fool.com/investing/2026/12/28/are-magnificent-seven-stocks-cheap-right-now-hint-there-s-only-one/",
+      "published_at": "2026-12-28T17:20:02Z",
+      "score": 3,
+      "label": "neutral"
+    },
+    {
+      "id": "c14e48098847",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "\u201cI Would Short Nvidia,\u201d Says SaaStr\u2019s Jason Lemkin, and Buy Apple, Amazon and Meta. Who\u2019s Right?",
+      "url": "https://www.tikr.com/blog/i-would-short-nvidia-says-saastrs-jason-lemkin-and-buy-apple-amazon-and-meta-whos-right?ref=yahoofinance&tlnk=yf-261228-3gr7g8ww",
+      "published_at": "2026-12-28T17:06:04Z",
+      "score": 2,
+      "label": "neutral"
+    },
+    {
+      "id": "e7d2d098c1d7",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Ranking the Best Magnificent Seven Stocks for 2027",
+      "url": "https://www.fool.com/investing/2026/12/28/ranking-the-best-magnificent-seven-stocks-for-2027/",
+      "published_at": "2026-12-28T16:35:01Z",
+      "score": 4,
+      "label": "neutral"
+    },
+    {
+      "id": "0deaa562f2dd",
+      "source": "news",
+      "publisher": "Yahoo Finance",
+      "title": "Micron, SK Hynix slide as US removes major Chinese chipmaker from military companies list",
+      "url": "https://finance.yahoo.com/markets/article/micron-sk-hynix-slide-as-us-removes-major-chinese-chipmaker-from-military-companies-list-160509261.html",
+      "published_at": "2026-12-28T16:05:09Z",
+      "score": -94,
+      "label": "bearish"
+    },
+    {
+      "id": "bd541be1a0f8",
+      "source": "news",
+      "publisher": "MT Newswires",
+      "title": "Broadcom Growth Potential 'Transformational' Amid Rising Custom AI Chip Demand, Tigress Financial Says",
+      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-growth-potential-apos-transformational-155116129.html",
+      "published_at": "2026-12-28T15:51:16Z",
       "score": 93,
       "label": "bullish"
     },
     {
-      "id": "99c941197c58",
+      "id": "7639147f7fb1",
       "source": "news",
       "publisher": "24/7 Wall St.",
-      "title": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It\u2019s Dragging the Whole Market Down",
-      "url": "https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/",
-      "published_at": "2026-12-25T21:02:45Z",
-      "score": -39,
+      "title": "Stock Of The Year: Apple",
+      "url": "https://247wallst.com/investing/2026/12/28/stock-of-the-year-apple/",
+      "published_at": "2026-12-28T15:13:28Z",
+      "score": 7,
+      "label": "neutral"
+    },
+    {
+      "id": "ad79e08021cc",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "Apple Led the Magnificent Seven in 2026, but It Has 6 Sell Ratings Heading Into 2027. Here\u2019s Why",
+      "url": "https://247wallst.com/investing/2026/12/28/apple-led-the-magnificent-seven-in-2026-but-it-has-6-sell-ratings-heading-into-2027-heres-why/",
+      "published_at": "2026-12-28T15:03:44Z",
+      "score": 2,
+      "label": "neutral"
+    },
+    {
+      "id": "ea365cd6b782",
+      "source": "news",
+      "publisher": "Yahoo Finance Video",
+      "title": "US strikes Cuba, Chip Act to become law, Singapore charges Megaspeed",
+      "url": "https://finance.yahoo.com/video/us-strikes-cuba-chip-act-to-become-law-singapore-charges-megaspeed-144031796.html",
+      "published_at": "2026-12-28T14:40:31Z",
+      "score": -57,
       "label": "bearish"
     },
     {
-      "id": "a239286ca713",
+      "id": "dc394e33802d",
       "source": "news",
-      "publisher": "Motley Fool",
-      "title": "The Best 4 Stocks to Own for 2027 That Aren't Nvidia",
-      "url": "https://www.fool.com/investing/2026/12/25/the-best-4-stocks-to-own-for-2027-that-aren-t-nvidia/",
-      "published_at": "2026-12-25T18:03:01Z",
-      "score": 5,
+      "publisher": "24/7 Wall St.",
+      "title": "Micron Just Landed Apple\u2014Why 2027 Earnings Power Still Re-Rates It",
+      "url": "https://247wallst.com/investing/2026/12/28/micron-just-landed-apple-why-2027-earnings-power-still-re-rates-it/",
+      "published_at": "2026-12-28T14:17:33Z",
+      "score": 15,
+      "label": "neutral"
+    },
+    {
+      "id": "79f0743239cf",
+      "source": "news",
+      "publisher": "Trefis",
+      "title": "IRA Deadline: Sell Apple Stock Or Move The Shares?",
+      "url": "https://www.trefis.com/stock/aapl/articles/638579/your-ira-must-pay-78-431-sell-apple-stock-or-move-it/2026-12-28",
+      "published_at": "2026-12-28T14:05:05Z",
+      "score": -5,
+      "label": "neutral"
+    },
+    {
+      "id": "23f6ad9b1c50",
+      "source": "news",
+      "publisher": "Trefis",
+      "title": "For Apple Stock, Memory Costs Matter More Than Demand",
+      "url": "https://www.trefis.com/stock/aapl/articles/639057/for-apple-stock-memory-costs-matter-more-than-demand/2026-12-28",
+      "published_at": "2026-12-28T14:01:18Z",
+      "score": -1,
+      "label": "neutral"
+    },
+    {
+      "id": "d4799fa25bb8",
+      "source": "news",
+      "publisher": "Trefis",
+      "title": "Qualcomm Owners Should Worry More About Phones Than Apple",
+      "url": "https://www.trefis.com/stock/qcom/articles/638985/qualcomm-owners-should-worry-more-about-phones-than-apple/2026-12-28",
+      "published_at": "2026-12-28T14:00:13Z",
+      "score": -2,
+      "label": "neutral"
+    },
+    {
+      "id": "35504c82eee4",
+      "source": "news",
+      "publisher": "Trefis",
+      "title": "Selling Old Apple Can Cost More Than It Protects",
+      "url": "https://www.trefis.com/stock/aapl/articles/639037/selling-old-apple-can-cost-more-than-it-protects/2026-12-28",
+      "published_at": "2026-12-28T13:50:05Z",
+      "score": -25,
+      "label": "bearish"
+    },
+    {
+      "id": "99f566a26cde",
+      "source": "news",
+      "publisher": "Yahoo Finance",
+      "title": "In 2027, we'll become bot bosses",
+      "url": "https://finance.yahoo.com/technology/article/in-2027-well-become-bot-bosses-134035945.html",
+      "published_at": "2026-12-28T13:40:35Z",
+      "score": 6,
+      "label": "neutral"
+    },
+    {
+      "id": "266940c8e2ab",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "He Gets His Best Ideas on His Bike, and at 65 One Is That a Man Who Rides 100 Miles a Week Can Skip Medicare Part B. A Driver\u2019s Open Car Door Proves Him Wrong",
+      "url": "https://247wallst.com/personal-finance/2026/12/28/he-gets-his-best-ideas-on-his-bike-and-at-65-one-of-them-is-that-a-man-who-rides-100-miles-a-week-can-skip-medicare-part-b-a-drivers-open-car-door-proves-him-wrong/",
+      "published_at": "2026-12-28T13:01:45Z",
+      "score": 1,
       "label": "neutral"
     }
   ]
