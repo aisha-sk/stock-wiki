@@ -2,7 +2,7 @@
   "schema_version": "1.1",
   "symbol": "AAPL",
   "name": "Apple Inc.",
-  "generated_at": "2026-12-30T02:24:42Z",
+  "generated_at": "2026-12-31T02:08:14Z",
   "is_demo_data": false,
   "quote": {
     "price": 343.4,
@@ -495,10 +495,10 @@
   "forecast": {
     "horizon_days": 5,
     "move": "quiet",
-    "prob_large": 0.2827,
-    "typical_move_pct": 3.5245,
-    "confidence": 0.7173,
-    "made_at": "2026-12-30T02:24:42Z",
+    "prob_large": 0.3009,
+    "typical_move_pct": 3.5239,
+    "confidence": 0.6991,
+    "made_at": "2026-12-31T02:08:14Z",
     "as_of_date": "2026-12-29",
     "target_date": "2027-01-06",
     "model_name": "move-xgb",
@@ -520,7 +520,7 @@
       {
         "source": "news",
         "display_name": "News media",
-        "score": -1,
+        "score": -4,
         "label": "neutral",
         "doc_count": 50,
         "note": "50 articles, last 7 days",
@@ -529,7 +529,7 @@
       }
     ],
     "gap": {
-      "points": 27,
+      "points": 30,
       "most_bullish": "analysts",
       "most_bearish": "news",
       "summary": "Wall Street analysts lean bullish while News media are neutral."
@@ -542,9 +542,289 @@
       "publisher": "Yahoo Finance",
       "title": "Consensus: 26 buy, 12 hold, 6 sell (Dec 2026)",
       "url": null,
-      "published_at": "2026-12-30T02:24:42Z",
+      "published_at": "2026-12-31T02:08:14Z",
       "score": 26,
       "label": "bullish"
+    },
+    {
+      "id": "19d20f7234ee",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "Jim Cramer Has Been Picking Stocks for Decades but Says Your First $10,000 Belongs in an Index Fund",
+      "url": "https://247wallst.com/investing/2026/12/30/jim-cramer-has-been-picking-stocks-for-decades-but-says-your-first-10000-belongs-in-an-index-fund/",
+      "published_at": "2026-12-31T00:07:19Z",
+      "score": -1,
+      "label": "neutral"
+    },
+    {
+      "id": "f6fcdf2976c4",
+      "source": "news",
+      "publisher": "Stocktwits",
+      "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation \u2014  ANT, UBER, INTC, NVDA, SPCX In Focus",
+      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-for-third-session-amid-broader-tech-weakness-while-fed-minutes-reveal-lingering-inflation-ant-uber-intc-nvda-spcx-in-focus/cNdzimRRaXP",
+      "published_at": "2026-12-30T23:51:20Z",
+      "score": -89,
+      "label": "bearish"
+    },
+    {
+      "id": "c3d31ff5840d",
+      "source": "news",
+      "publisher": "GuruFocus.com",
+      "title": "Report: Apple Accepts Stunning 30% Samsung Memory Price Hike",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/report-apple-accepts-stunning-30-231131001.html",
+      "published_at": "2026-12-30T23:11:31Z",
+      "score": 71,
+      "label": "bullish"
+    },
+    {
+      "id": "2378b14dc2b9",
+      "source": "news",
+      "publisher": "TheStreet",
+      "title": "Your Apple iPhone upgrade may soon get more expensive",
+      "url": "https://www.thestreet.com/investing/stocks/apple-iphone-upgrade-more-expensive-paying-samsung-more-for-mobile-dram-chips",
+      "published_at": "2026-12-30T22:51:11Z",
+      "score": 6,
+      "label": "neutral"
+    },
+    {
+      "id": "18fec413bf88",
+      "source": "news",
+      "publisher": "Trefis",
+      "title": "Borrowing Mistakes Are Rarest Around 53. How Do You Stay Sharp?",
+      "url": "https://www.trefis.com/stock/spy/articles/638875/money-mistakes-are-rarest-at-53-how-do-you-stay-sharp/2026-12-30",
+      "published_at": "2026-12-30T20:30:55Z",
+      "score": -28,
+      "label": "bearish"
+    },
+    {
+      "id": "eb66f6824bf7",
+      "source": "news",
+      "publisher": "Trefis",
+      "title": "Netflix Stock Fell A Third, Its Business Did Not",
+      "url": "https://www.trefis.com/stock/nflx/articles/640151/netflix-stock-fell-a-third-its-business-did-not/2026-12-30",
+      "published_at": "2026-12-30T20:17:08Z",
+      "score": -95,
+      "label": "bearish"
+    },
+    {
+      "id": "bbe8bd74e9cf",
+      "source": "news",
+      "publisher": "Yahoo Finance Video",
+      "title": "Biggest AI takeaways from 2026 and a 2027 look-ahead for pharma and industrial stocks",
+      "url": "https://finance.yahoo.com/video/biggest-ai-takeaways-from-2026-and-a-2027-look-ahead-for-pharma-and-industrial-stocks-184335608.html",
+      "published_at": "2026-12-30T18:43:35Z",
+      "score": 59,
+      "label": "bullish"
+    },
+    {
+      "id": "cb44eb906a6e",
+      "source": "news",
+      "publisher": "TheStreet",
+      "title": "PUBG maker-backed app store making shopping easier",
+      "url": "https://www.thestreet.com/crypto/markets/pubg-maker-backed-app-store-making-shopping-easier",
+      "published_at": "2026-12-30T18:30:00Z",
+      "score": 13,
+      "label": "neutral"
+    },
+    {
+      "id": "5178d316d75b",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "Where Investors Are Moving Their Money After Bitcoin Just Crashed From $120K to $48K",
+      "url": "https://247wallst.com/videos/where-investors-are-moving-their-money-after-bitcoin-just-crashed-from-120k-to-48k/",
+      "published_at": "2026-12-30T18:16:00Z",
+      "score": 40,
+      "label": "bullish"
+    },
+    {
+      "id": "0e9322ba04c0",
+      "source": "news",
+      "publisher": "Yahoo Finance Video",
+      "title": "Does the AI risk feel 'more existential' for the first time?",
+      "url": "https://finance.yahoo.com/video/does-the-ai-risk-feel-more-existential-for-the-first-time-180845781.html",
+      "published_at": "2026-12-30T18:08:45Z",
+      "score": -8,
+      "label": "neutral"
+    },
+    {
+      "id": "822bb5f3ece0",
+      "source": "news",
+      "publisher": "Stocktwits",
+      "title": "Intel Reportedly Eyes Acquiring Chip Startup RosaicLabs To Boost CPU Sales",
+      "url": "https://stocktwits.com/news-articles/markets/equity/intel-reportedly-eyes-acquiring-chip-startup-rosaic-labs-to-boost-cpu-sales/cNdzehiRaQx",
+      "published_at": "2026-12-30T18:07:09Z",
+      "score": 90,
+      "label": "bullish"
+    },
+    {
+      "id": "b94e14bf9376",
+      "source": "news",
+      "publisher": "Yahoo Finance",
+      "title": "Apple's memory costs are surging \u2014 why that's a warning for Micron and Samsung",
+      "url": "https://finance.yahoo.com/markets/article/apples-memory-costs-are-surging--why-thats-a-warning-for-micron-and-samsung-174907768.html",
+      "published_at": "2026-12-30T17:49:07Z",
+      "score": -89,
+      "label": "bearish"
+    },
+    {
+      "id": "26aecc3fc6d9",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Apple and Amazon Went From Worst to First in the \"Magnificent Seven\"",
+      "url": "https://www.fool.com/investing/2026/12/30/apple-and-amazon-went-from-worst-to-first-in-the-magnificent-seven/",
+      "published_at": "2026-12-30T16:20:02Z",
+      "score": 61,
+      "label": "bullish"
+    },
+    {
+      "id": "b199960331a1",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Alphabet Is Down 11% in 2026 While Apple Is Up 26%: Which Is the Better Buy?",
+      "url": "https://www.tikr.com/blog/alphabet-is-down-11-in-2026-while-apple-is-up-26-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261230-97j4f5wg",
+      "published_at": "2026-12-30T16:10:35Z",
+      "score": -76,
+      "label": "bearish"
+    },
+    {
+      "id": "e8d0f8a8ff95",
+      "source": "news",
+      "publisher": "Yahoo Finance Video",
+      "title": "Wall Street's year-end momentum loss, Cyber risks afoot, Meta's AI Chief in hot water",
+      "url": "https://finance.yahoo.com/video/wall-streets-year-end-momentum-loss-cyber-risks-afoot-metas-ai-chief-in-hot-water-150510316.html",
+      "published_at": "2026-12-30T15:05:10Z",
+      "score": -88,
+      "label": "bearish"
+    },
+    {
+      "id": "21e6e5b52483",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Qualcomm Is Down 6% in 2026 While Lattice Semiconductor Is Up 135%: Which Is the Better Buy?",
+      "url": "https://www.tikr.com/blog/qualcomm-is-down-6-in-2026-while-lattice-semiconductor-is-up-135-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261230-9hmrrr7c",
+      "published_at": "2026-12-30T14:56:16Z",
+      "score": -73,
+      "label": "bearish"
+    },
+    {
+      "id": "49be324cc224",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Apple Handed Shareholders $102.1 Billion in Fiscal 2026",
+      "url": "https://www.fool.com/investing/2026/12/30/apple-handed-shareholders-usd102-1-billion-in-fiscal-2026/",
+      "published_at": "2026-12-30T14:35:02Z",
+      "score": 7,
+      "label": "neutral"
+    },
+    {
+      "id": "9ea1e86a7b1b",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Opinion: AI Will Create Companies \u201cBigger Than Apple, Bigger Than NVIDIA.\u201d Today\u2019s Giants Aren\u2019t Guaranteed to Stay on Top",
+      "url": "https://www.tikr.com/blog/opinion-ai-will-create-companies-bigger-than-apple-bigger-than-nvidia-todays-giants-arent-guaranteed-to-stay-on-top?ref=yahoofinance&tlnk=yf-261230-xw64hxpr",
+      "published_at": "2026-12-30T14:11:26Z",
+      "score": 16,
+      "label": "neutral"
+    },
+    {
+      "id": "530097393504",
+      "source": "news",
+      "publisher": "Trefis",
+      "title": "VBR ETF: What $100,000 From 2016 Is Worth Today",
+      "url": "https://www.trefis.com/stock/vbr/articles/639872/vbr-etf-what-100-000-from-2016-is-worth-today/2026-12-30",
+      "published_at": "2026-12-30T13:35:35Z",
+      "score": 2,
+      "label": "neutral"
+    },
+    {
+      "id": "a6e507f3f762",
+      "source": "news",
+      "publisher": "Trefis",
+      "title": "Your Qualcomm Stock Is Cheaper, Not Safer",
+      "url": "https://www.trefis.com/stock/qcom/articles/640159/your-qualcomm-stock-is-cheaper-not-safer/2026-12-30",
+      "published_at": "2026-12-30T13:10:35Z",
+      "score": 8,
+      "label": "neutral"
+    },
+    {
+      "id": "0e51efd401a2",
+      "source": "news",
+      "publisher": "Trefis",
+      "title": "Will Netflix Stock Recover Before You Need The Money?",
+      "url": "https://www.trefis.com/stock/nflx/articles/640287/will-netflix-stock-recover-one-comeback-took-over-four-years/2026-12-30",
+      "published_at": "2026-12-30T12:20:16Z",
+      "score": 16,
+      "label": "neutral"
+    },
+    {
+      "id": "a7dfb9b602d1",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Jim Cramer: \u201cMany Think\u201d DRAM Prices \u201cAre Peaking.\u201d Micron\u2019s Long-Term Contracts Have to Stop Another 2023",
+      "url": "https://www.tikr.com/blog/jim-cramer-many-think-dram-prices-are-peaking-microns-long-term-contracts-have-to-stop-another-2023?ref=yahoofinance&tlnk=yf-261230-mfqp59wm",
+      "published_at": "2026-12-30T11:16:39Z",
+      "score": -89,
+      "label": "bearish"
+    },
+    {
+      "id": "add28f010fd4",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "1,000 Shares of Apple Can Move From an IRA to a Roth Without Being Sold. At About $341 a Share, That Adds Roughly $341,500 to Your Taxable Income",
+      "url": "https://247wallst.com/personal-finance/2026/12/30/1000-shares-of-apple-can-move-from-an-ira-to-a-roth-without-being-sold-at-about-341-a-share-that-adds-roughly-341500-to-your-taxable-income/",
+      "published_at": "2026-12-30T10:42:44Z",
+      "score": 3,
+      "label": "neutral"
+    },
+    {
+      "id": "50f8de5a495a",
+      "source": "news",
+      "publisher": "Yahoo Finance",
+      "title": "Space Capital CEO: 10 predictions for the space economy in 2027",
+      "url": "https://finance.yahoo.com/markets/article/space-capital-ceo-10-predictions-for-the-space-economy-in-2027-100000968.html",
+      "published_at": "2026-12-30T10:00:00Z",
+      "score": 6,
+      "label": "neutral"
+    },
+    {
+      "id": "39b3d1668053",
+      "source": "news",
+      "publisher": "Investing.com",
+      "title": "Apple to pay Samsung about 30% more for mobile DRAM as supply tightens - report",
+      "url": "https://finance.yahoo.com/technology/articles/apple-pay-samsung-30-more-092432762.html",
+      "published_at": "2026-12-30T09:24:32Z",
+      "score": 51,
+      "label": "bullish"
+    },
+    {
+      "id": "143b3649abd1",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Apple Is \u201cTough to Justify\u201d at 37x Earnings, per Scott Galloway. He Still Owns It",
+      "url": "https://www.tikr.com/blog/apple-is-tough-to-justify-at-37x-earnings-per-scott-galloway-he-still-owns-it?ref=yahoofinance&tlnk=yf-261230-wqwf5g3f",
+      "published_at": "2026-12-30T08:07:43Z",
+      "score": 0,
+      "label": "neutral"
+    },
+    {
+      "id": "7c1d5e227656",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "President Donald Trump's 3 Largest Stock Holdings: The 2 Stocks I'd Buy and 1 I'd Hold",
+      "url": "https://www.fool.com/investing/2026/12/30/president-donald-trump-s-3-largest-stock-holdings-the-2-stocks-i-d-buy-and-1-i-d-hold/",
+      "published_at": "2026-12-30T07:20:02Z",
+      "score": 2,
+      "label": "neutral"
+    },
+    {
+      "id": "24f76c1ee9d8",
+      "source": "news",
+      "publisher": "Stocktwits",
+      "title": "Dow, S&P 500, Nasdaq Futures Recover Overnight Ahead Of Fed December Minutes \u2014 PANW, RBLX, AAPL, FTNT In Focus",
+      "url": "https://stocktwits.com/news-articles/markets/equity/dow-sp500-nasdaq-futures-today-cuba-iran-santa-rally-fed-minutes-year-enddow-sp500-nasdaq-futures-today-cuba-iran-santa-rally-fed-minutes-year-end/cNdyNLuRaf8",
+      "published_at": "2026-12-30T03:47:23Z",
+      "score": -7,
+      "label": "neutral"
     },
     {
       "id": "b6d6aba01c75",
@@ -555,286 +835,6 @@
       "published_at": "2026-12-29T23:23:53Z",
       "score": -1,
       "label": "neutral"
-    },
-    {
-      "id": "f8c1c88a25ec",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Tim Cook Was Told He\u2019d Be \u2018a Fool\u2019 to Leave Compaq for Apple in 1998. Apple Promised to Buy Back His Stock Options for $3 Million if He Wanted Out. He Cashed Them In Early, and They Would Be Worth $27 Billion Today",
-      "url": "https://247wallst.com/investing/2026/12/29/tim-cook-was-told-hed-be-a-fool-to-leave-compaq-for-apple-in-1998-apple-promised-to-buy-back-his-stock-options-for-3-million-if-he-wanted-out-he-cashed-them-in-early-and-they-would-be-worth/",
-      "published_at": "2026-12-29T22:23:00Z",
-      "score": 4,
-      "label": "neutral"
-    },
-    {
-      "id": "a69064c87033",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Trump: \u201cAlmost All Chips Are Made in China (Taiwan!).\u201d Here\u2019s the Downside Scenario for TSMC and Nvidia",
-      "url": "https://www.tikr.com/blog/trump-almost-all-chips-are-made-in-china-taiwan-heres-the-downside-scenario-for-tsmc-and-nvidia?ref=yahoofinance&tlnk=yf-261229-ffpm33m9",
-      "published_at": "2026-12-29T21:48:40Z",
-      "score": -16,
-      "label": "neutral"
-    },
-    {
-      "id": "ccbb5b7cc47b",
-      "source": "news",
-      "publisher": "GuruFocus.com",
-      "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html",
-      "published_at": "2026-12-29T21:39:00Z",
-      "score": 17,
-      "label": "neutral"
-    },
-    {
-      "id": "58622a2b275e",
-      "source": "news",
-      "publisher": "GuruFocus.com",
-      "title": "Mizuho Sends a Wake-Up Call to Nvidia Stock Investors",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-sends-wake-call-nvidia-213705313.html",
-      "published_at": "2026-12-29T21:37:05Z",
-      "score": -1,
-      "label": "neutral"
-    },
-    {
-      "id": "c6c9b3dac6ef",
-      "source": "news",
-      "publisher": "Barchart",
-      "title": "Nvidia Was the Worst-Performing Mag 7 This Year. How to Play NVDA Stock in 2027.",
-      "url": "https://www.barchart.com/story/news/9469636/nvidia-was-the-worst-performing-mag-7-this-year-how-to-play-nvda-stock-in-2027",
-      "published_at": "2026-12-29T19:55:08Z",
-      "score": -18,
-      "label": "neutral"
-    },
-    {
-      "id": "a9950af2fecf",
-      "source": "news",
-      "publisher": "Trefis",
-      "title": "Qualcomm Looks Cheap at 13x, Until You Strip Out the Tax Benefit",
-      "url": "https://www.trefis.com/stock/qcom/articles/639699/falling-operating-profit-explains-qualcomm-stock-s-discount/2026-12-29",
-      "published_at": "2026-12-29T19:22:35Z",
-      "score": 6,
-      "label": "neutral"
-    },
-    {
-      "id": "4309f96a3ce4",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Alphabet vs. Apple: Which AI Stock Is the Better Buy for 2027 and Beyond?",
-      "url": "https://www.fool.com/investing/2026/12/29/alphabet-vs-apple-which-ai-stock-is-the-better-buy-for-2027-and-beyond/",
-      "published_at": "2026-12-29T17:50:02Z",
-      "score": 5,
-      "label": "neutral"
-    },
-    {
-      "id": "fa11807d11f4",
-      "source": "news",
-      "publisher": "Kiplinger",
-      "title": "All 30 Dow Jones Stocks Ranked: Buy, Sell or Hold?",
-      "url": "https://www.kiplinger.com/investing/stocks/blue-chip-stocks/602319/all-30-dow-jones-stocks-ranked-the-pros-weigh-in",
-      "published_at": "2026-12-29T17:36:11Z",
-      "score": -3,
-      "label": "neutral"
-    },
-    {
-      "id": "c592c6cff628",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Apple Wants CXMT Chips, and The Pentagon Just Took It Off the China Military List",
-      "url": "https://247wallst.com/investing/2026/12/29/apple-wants-cxmt-chips-and-the-pentagon-just-took-it-off-the-china-military-list/",
-      "published_at": "2026-12-29T17:13:44Z",
-      "score": 2,
-      "label": "neutral"
-    },
-    {
-      "id": "fd0baa052e3b",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Nvidia Will Move to Recurring Revenue \u201cJust Like Apple Did,\u201d per Brad Gerstner. Its Balance Sheet Pays for the Shift",
-      "url": "https://www.tikr.com/blog/nvidia-will-move-to-recurring-revenue-just-like-apple-did-per-brad-gerstner-its-balance-sheet-pays-for-the-shift?ref=yahoofinance&tlnk=yf-261229-9x97r6r5",
-      "published_at": "2026-12-29T16:36:35Z",
-      "score": 37,
-      "label": "bullish"
-    },
-    {
-      "id": "6b72c20137f8",
-      "source": "news",
-      "publisher": "Insider Monkey",
-      "title": "Apple (AAPL) Surged Following Record June Quarter Revenue and iPhone Growth",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-surged-following-record-161621864.html",
-      "published_at": "2026-12-29T16:16:21Z",
-      "score": 93,
-      "label": "bullish"
-    },
-    {
-      "id": "0a7436f77637",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "The Last Time Nvidia Stock Was the Magnificent Seven\u2019s Worst, It Gained 76% the Next Year",
-      "url": "https://247wallst.com/investing/2026/12/29/the-last-time-nvidia-stock-was-the-magnificent-sevens-worst-it-gained-76-the-next-year/",
-      "published_at": "2026-12-29T15:53:41Z",
-      "score": -40,
-      "label": "bearish"
-    },
-    {
-      "id": "bd9235496d5c",
-      "source": "news",
-      "publisher": "Euronews",
-      "title": "World's most valuable companies: How does Europe compare with the US?",
-      "url": "https://www.euronews.com/2026/12/29/worlds-most-valuable-companies-how-does-europe-compare-with-the-us",
-      "published_at": "2026-12-29T14:55:24Z",
-      "score": 14,
-      "label": "neutral"
-    },
-    {
-      "id": "4e407232176a",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "S&P 500 Today: What Investors Need to Know Before the Stock Market Opens",
-      "url": "https://247wallst.com/investing/2026/12/29/sp-500-today-what-investors-need-to-know-before-the-stock-market-opens-4/",
-      "published_at": "2026-12-29T14:28:57Z",
-      "score": -1,
-      "label": "neutral"
-    },
-    {
-      "id": "8e977f97f11f",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "\u2018A Qualified Fourth Supplier Gives Buyers Real Leverage,\u2019 Says Counterpoint\u2019s Neil Shah. Micron Has Tumbled 8% in a Week. Here\u2019s What It Means for a 65-Year-Old With $200,000 in MU",
-      "url": "https://247wallst.com/investing/2026/12/29/a-qualified-fourth-supplier-gives-buyers-real-leverage-says-counterpoints-neil-shah-micron-has-tumbled-8-in-a-week-heres-what-it-means-for-a-65-year-old-with-200000-in-mu/",
-      "published_at": "2026-12-29T14:11:34Z",
-      "score": -80,
-      "label": "bearish"
-    },
-    {
-      "id": "843267177166",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Apple vs. Meta: Steady 30% Climb vs. 20% Analyst Upside\u2014Stop Calling Both \u201cSafe\u201d AI Plays",
-      "url": "https://247wallst.com/investing/2026/12/29/apple-vs-meta-steady-30-climb-vs-20-analyst-upside-stop-calling-both-safe-ai-plays/",
-      "published_at": "2026-12-29T13:59:27Z",
-      "score": 5,
-      "label": "neutral"
-    },
-    {
-      "id": "155e3c331e1f",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Plot Twist: Trump\u2019s Pentagon Drops China\u2019s CXMT From Its Blacklist. Micron Falls, but CXMT\u2019s HBM Trails by a Generation",
-      "url": "https://www.tikr.com/blog/cxmt-pentagon-blacklist-micron-hbm-stock?ref=yahoofinance&tlnk=yf-261229-f3xwff88",
-      "published_at": "2026-12-29T13:51:14Z",
-      "score": -76,
-      "label": "bearish"
-    },
-    {
-      "id": "cb8ef817f437",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Opinion: Nvidia Will Be \u201cthe Top Performing\u201d Megacap of 2027, per Gene Munster. Time to Buy the Dip?",
-      "url": "https://www.tikr.com/blog/opinion-nvidia-will-be-the-top-performing-megacap-of-2027-per-gene-munster-time-to-buy-the-dip?ref=yahoofinance&tlnk=yf-261229-wpj7g27r",
-      "published_at": "2026-12-29T13:51:00Z",
-      "score": 13,
-      "label": "neutral"
-    },
-    {
-      "id": "b6eba759e1b9",
-      "source": "news",
-      "publisher": "Zacks",
-      "title": "Can Apple Sustain Its Gross Margin Expansion Amid Rising Memory Costs?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-sustain-gross-margin-expansion-133800980.html",
-      "published_at": "2026-12-29T13:38:00Z",
-      "score": 91,
-      "label": "bullish"
-    },
-    {
-      "id": "eff7c3222f8a",
-      "source": "news",
-      "publisher": "Investing.com",
-      "title": "Apple near-term technical outlook: neutral momentum at a key decision point",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-near-term-technical-outlook-130150263.html",
-      "published_at": "2026-12-29T13:01:50Z",
-      "score": -15,
-      "label": "neutral"
-    },
-    {
-      "id": "51a8f4f56883",
-      "source": "news",
-      "publisher": "Zacks",
-      "title": "The Zacks Analyst Blog Highlights Apple, Visa, Cisco Systems, XMax and Perma-Pipe International",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-apple-125500880.html",
-      "published_at": "2026-12-29T12:55:00Z",
-      "score": 3,
-      "label": "neutral"
-    },
-    {
-      "id": "95a0da330577",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Dropping CXMT From the Blacklist Makes It Easier for Apple to Buy Chinese Memory. Micron\u2019s Phone Pullback Looks Timely",
-      "url": "https://www.tikr.com/blog/apple-cxmt-chinese-memory-micron-stock?ref=yahoofinance&tlnk=yf-261229-f3c2rchw",
-      "published_at": "2026-12-29T12:50:51Z",
-      "score": -30,
-      "label": "bearish"
-    },
-    {
-      "id": "1b730b078996",
-      "source": "news",
-      "publisher": "Trefis",
-      "title": "Apple Stock At $344: What If China Hits Back?",
-      "url": "https://www.trefis.com/stock/aapl/articles/639488/apple-stock-at-344-what-if-china-hits-back/2026-12-29",
-      "published_at": "2026-12-29T12:50:39Z",
-      "score": -39,
-      "label": "bearish"
-    },
-    {
-      "id": "bfb7777144ec",
-      "source": "news",
-      "publisher": "Simply Wall St.",
-      "title": "Cloud AI Today - Oman Boosts AI Adoption With Omantel-Dyna Partnership",
-      "url": "https://finance.yahoo.com/technology/ai/articles/cloud-ai-today-oman-boosts-123724458.html",
-      "published_at": "2026-12-29T12:37:24Z",
-      "score": 94,
-      "label": "bullish"
-    },
-    {
-      "id": "75ec983b1443",
-      "source": "news",
-      "publisher": "GuruFocus.com",
-      "title": "Taiwan Warns Trump That America's AI Ambitions Need Its Chips",
-      "url": "https://finance.yahoo.com/technology/ai/articles/taiwan-warns-trump-americas-ai-122854612.html",
-      "published_at": "2026-12-29T12:28:54Z",
-      "score": -13,
-      "label": "neutral"
-    },
-    {
-      "id": "ef644553a2df",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Here\u2019s Who Pays If the World\u2019s Biggest Chipmaker Hikes Prices 10% in 2027",
-      "url": "https://247wallst.com/investing/2026/12/29/heres-who-pays-if-the-worlds-biggest-chipmaker-hikes-prices-10-in-2027/",
-      "published_at": "2026-12-29T12:25:40Z",
-      "score": 8,
-      "label": "neutral"
-    },
-    {
-      "id": "d274c3cfefc8",
-      "source": "news",
-      "publisher": "Barchart",
-      "title": "Qualcomm Stock Underperformed. Here\u2019s What Analysts Predict for 2027.",
-      "url": "https://www.barchart.com/story/news/9463311/qualcomm-stock-underperformed-heres-what-analysts-predict-for-2027",
-      "published_at": "2026-12-29T12:15:03Z",
-      "score": -7,
-      "label": "neutral"
-    },
-    {
-      "id": "4cf6ff1d7a1c",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "1 Unstoppable AI Stock That Could Soar by 59% in 2027, According to Wall Street",
-      "url": "https://www.fool.com/investing/2026/12/29/1-unstoppable-ai-stock-could-soar-59-in-2027-according-wall-street/",
-      "published_at": "2026-12-29T12:11:01Z",
-      "score": 85,
-      "label": "bullish"
     }
   ]
 }
