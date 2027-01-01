@@ -2,19 +2,15 @@
   "schema_version": "1.1",
   "symbol": "NVDA",
   "name": "NVIDIA Corporation",
-  "generated_at": "2026-12-31T02:08:14Z",
+  "generated_at": "2027-01-01T02:23:49Z",
   "is_demo_data": false,
   "quote": {
-    "price": 140.11,
-    "change_pct": -1.23,
-    "as_of": "2026-12-29",
+    "price": 136.67,
+    "change_pct": -2.46,
+    "as_of": "2026-12-30",
     "currency": "USD"
   },
   "prices": [
-    {
-      "date": "2026-07-10",
-      "close": 210.39
-    },
     {
       "date": "2026-07-13",
       "close": 202.98
@@ -490,17 +486,21 @@
     {
       "date": "2026-12-29",
       "close": 140.11
+    },
+    {
+      "date": "2026-12-30",
+      "close": 136.67
     }
   ],
   "forecast": {
     "horizon_days": 5,
-    "move": "large",
-    "prob_large": 0.6923,
-    "typical_move_pct": 3.5239,
-    "confidence": 0.6923,
-    "made_at": "2026-12-31T02:08:14Z",
-    "as_of_date": "2026-12-29",
-    "target_date": "2027-01-06",
+    "move": "quiet",
+    "prob_large": 0.415,
+    "typical_move_pct": 3.5228,
+    "confidence": 0.585,
+    "made_at": "2027-01-01T02:23:49Z",
+    "as_of_date": "2026-12-30",
+    "target_date": "2027-01-07",
     "model_name": "move-xgb",
     "model_version": "22"
   },
@@ -513,14 +513,14 @@
         "score": 46,
         "label": "bullish",
         "doc_count": 65,
-        "note": "65 analysts, Dec 2026",
+        "note": "65 analysts, Jan 2027",
         "method": "ratings",
         "previous_score": 46
       },
       {
         "source": "news",
         "display_name": "News media",
-        "score": 2,
+        "score": -9,
         "label": "neutral",
         "doc_count": 50,
         "note": "50 articles, last 7 days",
@@ -529,7 +529,7 @@
       }
     ],
     "gap": {
-      "points": 44,
+      "points": 55,
       "most_bullish": "analysts",
       "most_bearish": "news",
       "summary": "Wall Street analysts lean bullish while News media are neutral."
@@ -537,303 +537,303 @@
   },
   "headlines": [
     {
-      "id": "997d3c49106d",
+      "id": "d216fb2bab41",
       "source": "analysts",
       "publisher": "Yahoo Finance",
-      "title": "Consensus: 51 buy, 12 hold, 2 sell (Dec 2026)",
+      "title": "Consensus: 51 buy, 12 hold, 2 sell (Jan 2027)",
       "url": null,
-      "published_at": "2026-12-31T02:08:14Z",
+      "published_at": "2027-01-01T02:23:49Z",
       "score": 46,
       "label": "bullish"
     },
     {
-      "id": "d0b4050fc353",
+      "id": "772ae1dc43e4",
       "source": "news",
       "publisher": "Motley Fool",
-      "title": "Why Akamai Technologies Stock Was a Winner on Wednesday",
-      "url": "https://www.fool.com/investing/2026/12/30/why-akamai-technologies-stock-was-a-winner-on-wednesday/",
-      "published_at": "2026-12-31T01:46:28Z",
-      "score": 17,
-      "label": "neutral"
-    },
-    {
-      "id": "523b2bf466b1",
-      "source": "news",
-      "publisher": "TheStreet",
-      "title": "Nvidia-linked stock hits 52-week high despite declining revenue",
-      "url": "https://www.thestreet.com/investing/stocks/rapid7-nvidia-linked-stock-hits-52-week-high-despite-declining-revenue",
-      "published_at": "2026-12-31T01:37:00Z",
-      "score": 33,
-      "label": "bullish"
-    },
-    {
-      "id": "87891a37588f",
-      "source": "news",
-      "publisher": "Simply Wall St.",
-      "title": "What Is Nvidia (NVDA) CEO Jensen Huang Set To Tell Congress On AI?",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-ceo-jensen-huang-010924170.html",
-      "published_at": "2026-12-31T01:09:24Z",
-      "score": -1,
-      "label": "neutral"
-    },
-    {
-      "id": "073de76ae557",
-      "source": "news",
-      "publisher": "TheStreet",
-      "title": "Elon Musk\u2019s Nvidia post misses a big 2027 stock warning",
-      "url": "https://www.thestreet.com/investing/stocks/elon-musk-nvidia-post-misses-2027-stock-warning",
-      "published_at": "2026-12-31T00:37:00Z",
-      "score": 5,
-      "label": "neutral"
-    },
-    {
-      "id": "19d20f7234ee",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Jim Cramer Has Been Picking Stocks for Decades but Says Your First $10,000 Belongs in an Index Fund",
-      "url": "https://247wallst.com/investing/2026/12/30/jim-cramer-has-been-picking-stocks-for-decades-but-says-your-first-10000-belongs-in-an-index-fund/",
-      "published_at": "2026-12-31T00:07:19Z",
-      "score": -1,
-      "label": "neutral"
-    },
-    {
-      "id": "af96e503a404",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Why Cisco Stock Bumped Higher Today",
-      "url": "https://www.fool.com/investing/2026/12/30/why-cisco-stock-bumped-higher-today/",
-      "published_at": "2026-12-31T00:06:30Z",
-      "score": 43,
-      "label": "bullish"
-    },
-    {
-      "id": "f6fcdf2976c4",
-      "source": "news",
-      "publisher": "Stocktwits",
-      "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation \u2014  ANT, UBER, INTC, NVDA, SPCX In Focus",
-      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-for-third-session-amid-broader-tech-weakness-while-fed-minutes-reveal-lingering-inflation-ant-uber-intc-nvda-spcx-in-focus/cNdzimRRaXP",
-      "published_at": "2026-12-30T23:51:20Z",
-      "score": -89,
+      "title": "Quanta Services' $63.7 Billion Backlog, Explained",
+      "url": "https://www.fool.com/investing/2026/12/31/quanta-services-637-billion-backlog-explained/",
+      "published_at": "2027-01-01T01:57:01Z",
+      "score": -86,
       "label": "bearish"
     },
     {
-      "id": "8e8a14b011a4",
+      "id": "9618b665dd9f",
       "source": "news",
       "publisher": "Motley Fool",
-      "title": "The Biggest Stock Market Losers of 2026 Could Be 2027's Winners. Here Are 3 to Watch.",
-      "url": "https://www.fool.com/investing/2026/12/30/the-biggest-stock-market-losers-of-2026-could-be-2027-s-winners-here-are-3-to-watch/",
-      "published_at": "2026-12-30T23:21:01Z",
-      "score": -9,
-      "label": "neutral"
-    },
-    {
-      "id": "d05b42238721",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Musk: Sun-Powered AI Could Be \u201cQuadrillions More Than Human.\u201d SpaceX\u2019s Valuation Rides on Putting It in Orbit",
-      "url": "https://www.tikr.com/blog/musk-sun-powered-ai-could-be-quadrillions-more-than-human-spacexs-valuation-rides-on-putting-it-in-orbit?ref=yahoofinance&tlnk=yf-261230-4wc282vf",
-      "published_at": "2026-12-30T23:20:39Z",
-      "score": 9,
-      "label": "neutral"
-    },
-    {
-      "id": "ec12ed662b62",
-      "source": "news",
-      "publisher": "GuruFocus.com",
-      "title": "Google Could Match Nvidia's AI Chip Production in 2027",
-      "url": "https://finance.yahoo.com/technology/ai/articles/google-could-match-nvidias-ai-231510180.html",
-      "published_at": "2026-12-30T23:15:10Z",
-      "score": 86,
-      "label": "bullish"
-    },
-    {
-      "id": "e9e955adf7f8",
-      "source": "news",
-      "publisher": "GuruFocus.com",
-      "title": "Nvidia, Microsoft and Alphabet Just Got Major Vote of Confidence From Options Traders",
-      "url": "https://finance.yahoo.com/markets/options/articles/nvidia-microsoft-alphabet-just-got-231325292.html",
-      "published_at": "2026-12-30T23:13:25Z",
-      "score": 73,
-      "label": "bullish"
-    },
-    {
-      "id": "2042e0af5d2f",
-      "source": "news",
-      "publisher": "GuruFocus.com",
-      "title": "Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert",
-      "url": "https://finance.yahoo.com/technology/ai/articles/googles-quiet-ai-chip-surge-231016023.html",
-      "published_at": "2026-12-30T23:10:16Z",
-      "score": -33,
+      "title": "Should You Sell the Semiconductor ETF After One of Its Worst Quarters Ever?",
+      "url": "https://www.fool.com/investing/2026/12/31/should-you-sell-the-semiconductor-etf-after-one-of-its-worst-quarters-ever/",
+      "published_at": "2027-01-01T01:57:01Z",
+      "score": -85,
       "label": "bearish"
     },
     {
-      "id": "e5a490727050",
-      "source": "news",
-      "publisher": "Stocktwits",
-      "title": "OpenAI Reportedly Weighs \u2018Full Vertical Integration\u2019 As AI Reshapes Silicon and Data Centers",
-      "url": "https://stocktwits.com/news-articles/markets/equity/open-ai-reportedly-weighs-full-vertical-integration-as-ai-reshapes-silicon-and-data-centers/cNdzLKLRaXT",
-      "published_at": "2026-12-30T23:09:28Z",
-      "score": 55,
-      "label": "bullish"
-    },
-    {
-      "id": "66e4bdb12c36",
+      "id": "cfe8463b3e78",
       "source": "news",
       "publisher": "Motley Fool",
-      "title": "I'm Calling It: Nvidia Will Be a Very Different Stock After Jan. 3, 2027 for 1 Reason",
-      "url": "https://www.fool.com/investing/2026/12/30/i-m-calling-it-nvidia-will-be-a-very-different-stock-after-jan-3-2027-for-1-reason/",
-      "published_at": "2026-12-30T22:57:02Z",
-      "score": 0,
-      "label": "neutral"
-    },
-    {
-      "id": "a88e96cf1654",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "This Dividend Stock Is About to Join an Exclusive Club. History Says It's a Buy Before It Does.",
-      "url": "https://www.fool.com/investing/2026/12/30/this-dividend-stock-is-about-to-join-an-exclusive-club-history-says-it-s-a-buy-before-it-does/",
-      "published_at": "2026-12-30T22:44:01Z",
-      "score": 4,
-      "label": "neutral"
-    },
-    {
-      "id": "46c1fac75395",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "3 Great Companies on My Watch List for 2027, and the Stock Price I'd Want for Each",
-      "url": "https://www.fool.com/investing/2026/12/30/3-great-companies-on-my-watch-list-for-2027-and-the-stock-price-i-d-want-for-each/",
-      "published_at": "2026-12-30T22:44:01Z",
-      "score": 3,
-      "label": "neutral"
-    },
-    {
-      "id": "fc9c25323bbf",
-      "source": "news",
-      "publisher": "TheStreet",
-      "title": "Micron stock has a 2027 pricing problem",
-      "url": "https://www.thestreet.com/investing/stocks/micron-stock-2027-pricing-problem-trendforce",
-      "published_at": "2026-12-30T22:33:00Z",
-      "score": 3,
-      "label": "neutral"
-    },
-    {
-      "id": "fdd046b81084",
-      "source": "news",
-      "publisher": "GuruFocus.com",
-      "title": "Jensen Huang Gives Away $126 Million of Nvidia Stock in a Single Day",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-gives-away-126-221032920.html",
-      "published_at": "2026-12-30T22:10:32Z",
-      "score": -2,
-      "label": "neutral"
-    },
-    {
-      "id": "262db03781e4",
-      "source": "news",
-      "publisher": "Yahoo Finance Video",
-      "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
-      "url": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html",
-      "published_at": "2026-12-30T22:05:00Z",
-      "score": -31,
+      "title": "Why JetBlue Stock Dived by Almost 14% Today",
+      "url": "https://www.fool.com/investing/2026/12/31/why-jetblue-stock-dived-by-almost-14-today/",
+      "published_at": "2027-01-01T01:30:35Z",
+      "score": -95,
       "label": "bearish"
     },
     {
-      "id": "4307deaeb61c",
-      "source": "news",
-      "publisher": "Yahoo Finance Video",
-      "title": "OpenAI's chip bet could change its IPO story",
-      "url": "https://finance.yahoo.com/video/openais-chip-bet-could-change-its-ipo-story-220355143.html",
-      "published_at": "2026-12-30T22:03:55Z",
-      "score": -15,
-      "label": "neutral"
-    },
-    {
-      "id": "3b2d44f5d2e9",
-      "source": "news",
-      "publisher": "GuruFocus.com",
-      "title": "Cathie Wood's ARK Raises TSMC Stake 29% While Halving Nvidia",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-woods-ark-raises-tsmc-215902193.html",
-      "published_at": "2026-12-30T21:59:02Z",
-      "score": 71,
-      "label": "bullish"
-    },
-    {
-      "id": "cbee8e6ca203",
+      "id": "6be428abd443",
       "source": "news",
       "publisher": "Motley Fool",
-      "title": "Prediction: Here's What a $12,000 Investment in Nvidia Stock Could Be Worth by the End of 2027",
-      "url": "https://www.fool.com/investing/2026/12/30/prediction-here-s-what-a-12-000-investment-in-nvidia-stock-could-be-worth-by-the-end-of-2027/",
-      "published_at": "2026-12-30T21:58:01Z",
-      "score": 7,
-      "label": "neutral"
+      "title": "This Is the Biggest Lesson for Investors After a Month of Stock Market Volatility",
+      "url": "https://www.fool.com/investing/2026/12/31/biggest-lesson-for-investors-after-month-of-stock-market-volatility/",
+      "published_at": "2027-01-01T00:50:02Z",
+      "score": -30,
+      "label": "bearish"
     },
     {
-      "id": "e0eb89e5a09c",
+      "id": "782c8b70955c",
       "source": "news",
-      "publisher": "Associated Press",
-      "title": "How major US stock indexes fared Wednesday 12/30/2026",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html",
-      "published_at": "2026-12-30T21:42:25Z",
+      "publisher": "Motley Fool",
+      "title": "Why Savara Stock Flatlined on Thursday",
+      "url": "https://www.fool.com/investing/2026/12/31/why-savara-stock-flatlined-on-thursday/",
+      "published_at": "2027-01-01T00:24:21Z",
       "score": -26,
       "label": "bearish"
     },
     {
-      "id": "c0ce47a8f288",
+      "id": "4a23f46cd140",
       "source": "news",
-      "publisher": "TheStreet",
-      "title": "Longtime fund manager offers blunt market opinion for 2027",
-      "url": "https://www.thestreet.com/investing/longtime-fund-manager-offers-blunt-market-opinion-for-2027",
-      "published_at": "2026-12-30T21:35:03Z",
-      "score": -5,
+      "publisher": "Motley Fool",
+      "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
+      "url": "https://www.fool.com/investing/2026/12/31/spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-or-bad-news-for-spacex-stock/",
+      "published_at": "2027-01-01T00:05:01Z",
+      "score": -45,
+      "label": "bearish"
+    },
+    {
+      "id": "bf3efb323d2f",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
+      "url": "https://www.fool.com/investing/2026/12/31/prediction-nvidia-stock-will-trade-at-this-price-by-the-end-of-2027/",
+      "published_at": "2026-12-31T22:53:01Z",
+      "score": 2,
       "label": "neutral"
     },
     {
-      "id": "05fb44114ff8",
+      "id": "b03f89260d76",
       "source": "news",
       "publisher": "Motley Fool",
-      "title": "Nvidia vs. SpaceX: Here's The Better Artificial Intelligence (AI) Stock to Buy With $1,000 Right Now",
-      "url": "https://www.fool.com/investing/2026/12/30/nvidia-vs-spacex-heres-the-better-artificial-intelligence-ai-stock-to-buy-with-1000-right-now/",
-      "published_at": "2026-12-30T21:35:01Z",
+      "title": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/",
+      "published_at": "2026-12-31T22:39:21Z",
+      "score": -96,
+      "label": "bearish"
+    },
+    {
+      "id": "efccb0574fc4",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "3 Tech Giants to Buy in January and Hold for 20 Years",
+      "url": "https://www.fool.com/investing/2026/12/31/3-tech-giants-to-buy-in-january-and-hold-for-20-years/",
+      "published_at": "2026-12-31T22:36:02Z",
       "score": 8,
       "label": "neutral"
     },
     {
-      "id": "48a9923bcad7",
+      "id": "5f6432368cec",
       "source": "news",
-      "publisher": "Trefis",
-      "title": "Why Broadcom\u2019s $15.7B AI Loan Deserves a Closer Look",
-      "url": "https://www.trefis.com/stock/avgo/articles/640270/broadcom-sells-ai-chips-faster-than-buyers-pay/2026-12-30",
-      "published_at": "2026-12-30T21:33:00Z",
-      "score": 5,
+      "publisher": "Yahoo Finance Video",
+      "title": "Anthropic's privacy problem just hit Wall Street",
+      "url": "https://finance.yahoo.com/video/anthropics-privacy-problem-just-hit-wall-street-220729280.html",
+      "published_at": "2026-12-31T22:07:29Z",
+      "score": -4,
       "label": "neutral"
     },
     {
-      "id": "514f8d09fad3",
+      "id": "7b767823b58b",
       "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Baidu Stock Trades for Less Than Its Net Cash and Investments. Buy the Dip?",
-      "url": "https://247wallst.com/investing/2026/12/30/baidu-stock-trades-for-less-than-its-net-cash-and-investments-buy-the-dip/",
-      "published_at": "2026-12-30T21:32:35Z",
-      "score": -12,
+      "publisher": "Yahoo Finance Video",
+      "title": "GOP aide: House Democrats' AI agenda will be 'very aggressive'",
+      "url": "https://finance.yahoo.com/video/gop-aide-house-democrats-ai-agenda-will-be-very-aggressive-220258519.html",
+      "published_at": "2026-12-31T22:02:58Z",
+      "score": 69,
+      "label": "bullish"
+    },
+    {
+      "id": "b90526cca6f2",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Musk: \u201cDynamic Looping Is Next\u201d for Grok. That\u2019s Good News for SpaceX\u2019s Serving Bill",
+      "url": "https://www.tikr.com/blog/musk-dynamic-looping-is-next-for-grok-thats-good-news-for-spacexs-serving-bill?ref=yahoofinance&tlnk=yf-261231-xfgpfx8g",
+      "published_at": "2026-12-31T21:50:23Z",
+      "score": 87,
+      "label": "bullish"
+    },
+    {
+      "id": "38e15d2aff45",
+      "source": "news",
+      "publisher": "Zacks",
+      "title": "Nvidia (NVDA) Registers a Bigger Fall Than the Market: Important Facts to Note",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-registers-bigger-fall-214503628.html",
+      "published_at": "2026-12-31T21:45:03Z",
+      "score": -1,
       "label": "neutral"
     },
     {
-      "id": "cc79e4deddf9",
+      "id": "dc34385e52c2",
       "source": "news",
-      "publisher": "Bloomberg",
-      "title": "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
-      "url": "https://finance.yahoo.com/video/us-stocks-fall-third-day-212436391.html",
-      "published_at": "2026-12-30T21:24:36Z",
+      "publisher": "Investing.com",
+      "title": "Nvidia closes 2026 down 28%, erases $1.3 trillion in value",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-closes-2026-down-28-213814032.html",
+      "published_at": "2026-12-31T21:38:14Z",
+      "score": -96,
+      "label": "bearish"
+    },
+    {
+      "id": "134bbe910634",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI\u2019s Chips as Nvidia Pushes Back. That\u2019s More OpenAI Risk for Broadcom",
+      "url": "https://www.tikr.com/blog/broadcom-reportedly-agrees-to-lend-oracle-up-to-15-7-billion-for-openais-chips-as-nvidia-pushes-back-thats-more-openai-risk-for-broadcom?ref=yahoofinance&tlnk=yf-261231-7gmvh9jw",
+      "published_at": "2026-12-31T21:20:25Z",
+      "score": 66,
+      "label": "bullish"
+    },
+    {
+      "id": "96f860b6e1e3",
+      "source": "news",
+      "publisher": "Kiplinger",
+      "title": "Dow Slides 441 Points in Final Session of 2026: Stock Market Today",
+      "url": "https://www.kiplinger.com/investing/stocks/dow-slides-441-points-in-final-session-of-2026-stock-market-today",
+      "published_at": "2026-12-31T21:09:15Z",
+      "score": -95,
+      "label": "bearish"
+    },
+    {
+      "id": "b07a19af18f1",
+      "source": "news",
+      "publisher": "Simply Wall St.",
+      "title": "Is T. Rowe Price Group (TROW) Below Fair Value On Weaker Momentum?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/t-rowe-price-group-trow-210745020.html",
+      "published_at": "2026-12-31T21:07:45Z",
       "score": -92,
       "label": "bearish"
     },
     {
-      "id": "b001be50dc9c",
+      "id": "c601349d8c34",
       "source": "news",
-      "publisher": "Yahoo Finance Video",
-      "title": "The AI race is becoming a custom chip race",
-      "url": "https://finance.yahoo.com/video/the-ai-race-is-becoming-a-custom-chip-race-211552261.html",
-      "published_at": "2026-12-30T21:15:52Z",
+      "publisher": "TIKR",
+      "title": "Opinion: \u201cThe Next Bailout\u201d Will Be for Altman, Huang and Nadella, per Scott Galloway. Nvidia and Microsoft Holders Should Worry",
+      "url": "https://www.tikr.com/blog/opinion-the-next-bailout-will-be-for-altman-huang-and-nadella-per-scott-galloway-nvidia-and-microsoft-holders-should-worry?ref=yahoofinance&tlnk=yf-261231-pg2xf73c",
+      "published_at": "2026-12-31T21:07:14Z",
+      "score": -18,
+      "label": "neutral"
+    },
+    {
+      "id": "11fe809bc52a",
+      "source": "news",
+      "publisher": "BeInCrypto",
+      "title": "Nvidia Stock Ends Its Worst Year Since 2022 With a $95 Warning",
+      "url": "https://beincrypto.com/nvidia-stock-worst-year-95-warning/?utm_source=yahoo&utm_medium=syndication",
+      "published_at": "2026-12-31T21:00:40Z",
+      "score": -95,
+      "label": "bearish"
+    },
+    {
+      "id": "34fe39c0de1f",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Prediction: A $10,000 Investment in Nvidia on the First Trading Day of 2027 Will Be Worth This Much by Year's End",
+      "url": "https://www.fool.com/investing/2026/12/31/prediction-a-usd10-000-investment-in-nvidia-on-the-first-trading-day-of-2027-will-be-worth-this-much-by-year-s-end/",
+      "published_at": "2026-12-31T20:44:02Z",
+      "score": 54,
+      "label": "bullish"
+    },
+    {
+      "id": "642f794f6e58",
+      "source": "news",
+      "publisher": "Investing.com",
+      "title": "Beyond Nvidia and Anthropic: 6 stocks to keep on your radar in 2027",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/beyond-nvidia-anthropic-6-stocks-201228939.html",
+      "published_at": "2026-12-31T20:12:28Z",
+      "score": 11,
+      "label": "neutral"
+    },
+    {
+      "id": "d674e33e3421",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "My Top 3 Dividend Stocks to Buy for 2027 and Hold Forever",
+      "url": "https://www.fool.com/investing/2026/12/31/my-top-3-dividend-stocks-to-buy-for-2027-and-hold-forever/",
+      "published_at": "2026-12-31T20:08:02Z",
+      "score": 3,
+      "label": "neutral"
+    },
+    {
+      "id": "1dd633d10312",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Rocket Lab's Biggest Business Isn't Rockets",
+      "url": "https://www.fool.com/investing/2026/12/31/rocket-lab-s-biggest-business-isn-t-rockets/",
+      "published_at": "2026-12-31T20:08:02Z",
+      "score": 1,
+      "label": "neutral"
+    },
+    {
+      "id": "9d17b43ed3cb",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Millions of Kids Just Got 2 Free Shares of SpaceX. Here's What Parents Should Do Next.",
+      "url": "https://www.fool.com/investing/2026/12/31/millions-of-kids-just-got-2-free-shares-of-spacex-here-s-what-parents-should-do-next/",
+      "published_at": "2026-12-31T19:50:02Z",
+      "score": 1,
+      "label": "neutral"
+    },
+    {
+      "id": "f098f0186205",
+      "source": "news",
+      "publisher": "Yahoo Finance",
+      "title": "In 2026, geopolitics took a front seat for investors",
+      "url": "https://finance.yahoo.com/markets/article/in-2026-geopolitics-took-a-front-seat-for-investors-193155610.html",
+      "published_at": "2026-12-31T19:31:55Z",
+      "score": 10,
+      "label": "neutral"
+    },
+    {
+      "id": "06dfb4f7214c",
+      "source": "news",
+      "publisher": "Benzinga",
+      "title": "Congresswoman Bought and Sold Millions in Stocks Since 2019 and She\u2019s Only Just Now Sharing What She Traded",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/congresswoman-bought-sold-millions-stocks-193008474.html",
+      "published_at": "2026-12-31T19:30:08Z",
+      "score": 7,
+      "label": "neutral"
+    },
+    {
+      "id": "aa583a581172",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Palantir Stock Just Hit a Record High. Here's the Big Software Stock I Think Has an Easier 2027 Ahead.",
+      "url": "https://www.fool.com/investing/2026/12/31/palantir-stock-just-hit-a-record-high-here-s-the-big-software-stock-i-think-has-an-easier-2027-ahead/",
+      "published_at": "2026-12-31T19:07:01Z",
+      "score": 14,
+      "label": "neutral"
+    },
+    {
+      "id": "14d15592c15c",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "The Stock Market Repeats a Pattern Not Seen in 27 Years. History Says This Could Come Next.",
+      "url": "https://www.fool.com/investing/2026/12/31/the-stock-market-repeats-a-pattern-not-seen-in-27-years-history-says-this-could-come-next/",
+      "published_at": "2026-12-31T19:07:01Z",
       "score": 4,
+      "label": "neutral"
+    },
+    {
+      "id": "6b37baeacee5",
+      "source": "news",
+      "publisher": "Zacks",
+      "title": "NVIDIA & D-Wave: 2 Explosive Tech Stocks to Buy in 2027",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-d-wave-2-explosive-190500184.html",
+      "published_at": "2026-12-31T19:05:00Z",
+      "score": 7,
       "label": "neutral"
     }
   ]
