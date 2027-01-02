@@ -2,19 +2,15 @@
   "schema_version": "1.1",
   "symbol": "TSLA",
   "name": "Tesla, Inc.",
-  "generated_at": "2027-01-01T02:23:49Z",
+  "generated_at": "2027-01-02T02:24:40Z",
   "is_demo_data": false,
   "quote": {
-    "price": 387.54,
-    "change_pct": 0.86,
-    "as_of": "2026-12-30",
+    "price": 389.99,
+    "change_pct": 0.63,
+    "as_of": "2026-12-31",
     "currency": "USD"
   },
   "prices": [
-    {
-      "date": "2026-07-13",
-      "close": 394.76
-    },
     {
       "date": "2026-07-14",
       "close": 396.18
@@ -490,17 +486,21 @@
     {
       "date": "2026-12-30",
       "close": 387.54
+    },
+    {
+      "date": "2026-12-31",
+      "close": 389.99
     }
   ],
   "forecast": {
     "horizon_days": 5,
     "move": "large",
-    "prob_large": 0.6401,
-    "typical_move_pct": 3.5228,
-    "confidence": 0.6401,
-    "made_at": "2027-01-01T02:23:49Z",
-    "as_of_date": "2026-12-30",
-    "target_date": "2027-01-07",
+    "prob_large": 0.5944,
+    "typical_move_pct": 3.458,
+    "confidence": 0.5944,
+    "made_at": "2027-01-02T02:24:40Z",
+    "as_of_date": "2026-12-31",
+    "target_date": "2027-01-08",
     "model_name": "move-xgb",
     "model_version": "22"
   },
@@ -542,9 +542,239 @@
       "publisher": "Yahoo Finance",
       "title": "Consensus: 21 buy, 23 hold, 3 sell (Jan 2027)",
       "url": null,
-      "published_at": "2027-01-01T02:23:49Z",
+      "published_at": "2027-01-02T02:24:40Z",
       "score": 23,
       "label": "bullish"
+    },
+    {
+      "id": "0617918fc1dd",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
+      "url": "https://www.fool.com/investing/2027/01/01/the-worst-performing-magnificent-seven-stock-of-2026-could-be-the-list-s-best-in-2027/",
+      "published_at": "2027-01-01T19:15:01Z",
+      "score": -88,
+      "label": "bearish"
+    },
+    {
+      "id": "aa2268908e7d",
+      "source": "news",
+      "publisher": "BeInCrypto",
+      "title": "Tesla Stock Had Its Worst Year Since 2022, Despite Growing Sales. Why?",
+      "url": "https://beincrypto.com/why-tesla-stock-fell-despite-big-sales/?utm_source=yahoo&utm_medium=syndication",
+      "published_at": "2027-01-01T19:08:51Z",
+      "score": -93,
+      "label": "bearish"
+    },
+    {
+      "id": "65f456b69468",
+      "source": "news",
+      "publisher": "TheStreet",
+      "title": "Tesla faces a looming test that could redefine its future",
+      "url": "https://www.thestreet.com/investing/tesla-2027-ai-spending-test",
+      "published_at": "2027-01-01T19:03:00Z",
+      "score": -26,
+      "label": "bearish"
+    },
+    {
+      "id": "83f3289aeec1",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Robots Will Have \u201c10 Times the Memory\u201d of Today\u2019s Self-Driving Cars, Says Micron\u2019s CEO. That\u2019s Micron\u2019s Next Wave",
+      "url": "https://www.tikr.com/blog/robots-will-have-10-times-the-memory-of-todays-self-driving-cars-says-microns-ceo-thats-microns-next-wave?ref=yahoofinance&tlnk=yf-270101-gv3q94j7",
+      "published_at": "2027-01-01T17:56:32Z",
+      "score": 17,
+      "label": "neutral"
+    },
+    {
+      "id": "958c1dc81558",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Tesla Is About to Do Something It Hasn't Done in 3 Years. Is the Stock a Buy?",
+      "url": "https://www.fool.com/investing/2027/01/01/tesla-is-about-to-do-something-it-hasn-t-done-in-3-years-is-the-stock-a-buy/",
+      "published_at": "2027-01-01T17:50:02Z",
+      "score": 5,
+      "label": "neutral"
+    },
+    {
+      "id": "8d7ac578691d",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Rivian Lost 35% in 2026. Now Its Q4 Deliveries Have to Beat a Record by 31%",
+      "url": "https://www.tikr.com/blog/rivian-lost-35-in-2026-now-its-q4-deliveries-have-to-beat-a-record-by-31?ref=yahoofinance&tlnk=yf-270101-4x683499",
+      "published_at": "2027-01-01T16:42:49Z",
+      "score": -81,
+      "label": "bearish"
+    },
+    {
+      "id": "02618574b252",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock.",
+      "url": "https://www.fool.com/investing/2027/01/01/i-m-picking-the-best-stock-in-every-sector-for-2027-here-s-my-top-communications-services-stock/",
+      "published_at": "2027-01-01T16:35:02Z",
+      "score": 10,
+      "label": "neutral"
+    },
+    {
+      "id": "31abccf718ad",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors",
+      "url": "https://www.fool.com/investing/2027/01/01/elon-musk-just-delivered-fantastic-news-for-nvidia-stock-investors/",
+      "published_at": "2027-01-01T16:20:03Z",
+      "score": 60,
+      "label": "bullish"
+    },
+    {
+      "id": "2d7b989f4692",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Lucid Lost 75% in 2026. Its Q4 Delivery Report Is 2027\u2019s First Test",
+      "url": "https://www.tikr.com/blog/lucid-lost-75-in-2026-its-q4-delivery-report-is-2027s-first-test?ref=yahoofinance&tlnk=yf-270101-wg32rj47",
+      "published_at": "2027-01-01T16:08:12Z",
+      "score": -86,
+      "label": "bearish"
+    },
+    {
+      "id": "561ccdad4ea5",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "Lucid Tumbled 73% in 2026 Ahead of Its Fourth-Quarter Delivery Report. What Will It Take to Get LCID Stock Back to $3.50?",
+      "url": "https://247wallst.com/investing/2027/01/01/lucid-tumbled-73-in-2026-ahead-of-its-fourth-quarter-delivery-report-what-will-it-take-to-get-lcid-stock-back-to-3-50/",
+      "published_at": "2027-01-01T16:05:44Z",
+      "score": -64,
+      "label": "bearish"
+    },
+    {
+      "id": "b29960488cb9",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Tesla's European Comeback Could Get Another Boost",
+      "url": "https://www.fool.com/investing/2027/01/01/tesla-s-european-comeback-could-get-another-boost/",
+      "published_at": "2027-01-01T16:05:01Z",
+      "score": 90,
+      "label": "bullish"
+    },
+    {
+      "id": "cfea674ebecb",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Grok 5 \u201cFeels Underappreciated by the Market,\u201d per Gavin Baker. That\u2019s Great News for Nvidia",
+      "url": "https://www.tikr.com/blog/grok-5-feels-underappreciated-by-the-market-per-gavin-baker-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-270101-234c7v8m",
+      "published_at": "2027-01-01T15:20:35Z",
+      "score": -72,
+      "label": "bearish"
+    },
+    {
+      "id": "3174a93ea53e",
+      "source": "news",
+      "publisher": "Trefis",
+      "title": "Retiring From Tesla? Your Stock Becomes Your Paycheck",
+      "url": "https://www.trefis.com/stock/tsla/articles/640895/leaving-tesla-s-payroll-1-million-became-853-000-in-a-year/2026-12-31",
+      "published_at": "2027-01-01T13:31:45Z",
+      "score": -2,
+      "label": "neutral"
+    },
+    {
+      "id": "0b2819b072b6",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Tesla Says \u201cEverything You See Is Autonomous\u201d in Optimus Gen 3. At 182x Forward Earnings, It Had Better Be",
+      "url": "https://www.tikr.com/blog/tesla-says-everything-you-see-is-autonomous-in-optimus-gen-3-at-181x-forward-earnings-it-had-better-be?ref=yahoofinance&tlnk=yf-270101-77x8f24g",
+      "published_at": "2027-01-01T13:21:26Z",
+      "score": 5,
+      "label": "neutral"
+    },
+    {
+      "id": "a0655594f88f",
+      "source": "news",
+      "publisher": "Trefis",
+      "title": "Is Your Advisor Worth 1% A Year?",
+      "url": "https://www.trefis.com/stock/vti/articles/640944/is-your-advisor-worth-1-a-year/2027-01-01",
+      "published_at": "2027-01-01T13:15:34Z",
+      "score": 1,
+      "label": "neutral"
+    },
+    {
+      "id": "be290314f0e6",
+      "source": "news",
+      "publisher": "Yahoo Finance",
+      "title": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
+      "url": "https://finance.yahoo.com/markets/article/nvidia-tesla-anthropic-and-crypto-taught-me-5-investing-lessons-for-the-new-year-130000861.html",
+      "published_at": "2027-01-01T13:00:00Z",
+      "score": 6,
+      "label": "neutral"
+    },
+    {
+      "id": "75460713bc77",
+      "source": "news",
+      "publisher": "Trefis",
+      "title": "Pay Cash For A $50,000 Car, Or Borrow?",
+      "url": "https://www.trefis.com/stock/spy/articles/638821/pay-cash-for-a-50-000-car-or-borrow/2027-01-01",
+      "published_at": "2027-01-01T12:45:29Z",
+      "score": -5,
+      "label": "neutral"
+    },
+    {
+      "id": "bae3cde11d19",
+      "source": "news",
+      "publisher": "Yahoo Finance Video",
+      "title": "8 bold AI predictions for 2027",
+      "url": "https://finance.yahoo.com/video/8-bold-ai-predictions-2027-120000017.html",
+      "published_at": "2027-01-01T12:00:00Z",
+      "score": 1,
+      "label": "neutral"
+    },
+    {
+      "id": "17491c651a93",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Is a $29,990 Cybercab a Better Investment Than $29,990 of Tesla Stock?",
+      "url": "https://www.fool.com/investing/2027/01/01/is-a-29990-cybercab-a-better-investment-than-29990-of-tesla-stock/",
+      "published_at": "2027-01-01T10:46:01Z",
+      "score": 20,
+      "label": "bullish"
+    },
+    {
+      "id": "20aef1fc7f74",
+      "source": "news",
+      "publisher": "Simply Wall St.",
+      "title": "What Does Tesla (TSLA) Face From The 15 Year China Car Ban?",
+      "url": "https://finance.yahoo.com/economy/policy/articles/does-tesla-tsla-face-15-050859706.html",
+      "published_at": "2027-01-01T05:08:59Z",
+      "score": -31,
+      "label": "bearish"
+    },
+    {
+      "id": "8943780da6e9",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Uber Is Down 11% in a Month. What Will It Take to Get UBER Stock Back to $65?",
+      "url": "https://www.tikr.com/blog/uber-is-down-11-in-a-month-what-will-it-take-to-get-uber-stock-back-to-65?ref=yahoofinance&tlnk=yf-270101-vc7xm6p8",
+      "published_at": "2027-01-01T04:28:18Z",
+      "score": -85,
+      "label": "bearish"
+    },
+    {
+      "id": "ab3846361dab",
+      "source": "news",
+      "publisher": "TheStreet",
+      "title": "China just handed Tesla a battery problem",
+      "url": "https://www.thestreet.com/automotive/china-just-handed-tesla-a-battery-problem",
+      "published_at": "2027-01-01T04:07:00Z",
+      "score": -21,
+      "label": "bearish"
+    },
+    {
+      "id": "9e02fff8f0a5",
+      "source": "news",
+      "publisher": "Barchart",
+      "title": "This Mag 7 Dividend Stock Whipsawed in 2026. How to Play It in 2027.",
+      "url": "https://www.barchart.com/story/news/9500241/this-mag-7-dividend-stock-whipsawed-in-2026-how-to-play-it-in-2027",
+      "published_at": "2027-01-01T00:30:03Z",
+      "score": -1,
+      "label": "neutral"
     },
     {
       "id": "c093551ef3ea",
@@ -605,236 +835,6 @@
       "published_at": "2026-12-31T19:25:55Z",
       "score": -6,
       "label": "neutral"
-    },
-    {
-      "id": "9e940b160428",
-      "source": "news",
-      "publisher": "Yahoo Finance",
-      "title": "Tesla debuts Optimus V3 in action",
-      "url": "https://finance.yahoo.com/technology/article/tesla-debuts-optimus-v3-in-action-190518232.html",
-      "published_at": "2026-12-31T19:05:18Z",
-      "score": 20,
-      "label": "bullish"
-    },
-    {
-      "id": "20734e287589",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Musk Calls Cybercab \u201ca Gamechanger.\u201d Gary Marcus\u2019s No Highways and 50 MPH Cap Say It\u2019s Still Early",
-      "url": "https://www.tikr.com/blog/musk-calls-cybercab-a-gamechanger-gary-marcuss-no-highways-and-50-mph-cap-say-its-still-early?ref=yahoofinance&tlnk=yf-261231-g632g7g7",
-      "published_at": "2026-12-31T18:20:04Z",
-      "score": 4,
-      "label": "neutral"
-    },
-    {
-      "id": "4e04aedaf699",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Tom Lee Has a New Favorite Magnificent 7 Stock for 2027 and It\u2019s Not Tesla",
-      "url": "https://247wallst.com/investing/2026/12/31/tom-lee-has-a-new-favorite-magnificent-7-stock-for-2027-and-its-not-tesla/",
-      "published_at": "2026-12-31T18:17:04Z",
-      "score": 1,
-      "label": "neutral"
-    },
-    {
-      "id": "480cf204ae4d",
-      "source": "news",
-      "publisher": "Insider Monkey",
-      "title": "Tesla\u2019s (TSLA) Global EV and Charging Infrastructure Supports Its Competitive Position",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-global-ev-charging-181104800.html",
-      "published_at": "2026-12-31T18:11:04Z",
-      "score": 87,
-      "label": "bullish"
-    },
-    {
-      "id": "35c743b1e8a7",
-      "source": "news",
-      "publisher": "Insider Monkey",
-      "title": "Fund Highlights Nvidia\u2019s (NVDA) Unappreciated Free Cash Flow Growth Potential",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/fund-highlights-nvidia-nvda-unappreciated-180716424.html",
-      "published_at": "2026-12-31T18:07:16Z",
-      "score": 93,
-      "label": "bullish"
-    },
-    {
-      "id": "6ac54de6efc2",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "The Road Ahead for Uber Stock Looks More Interesting Than Ever",
-      "url": "https://247wallst.com/investing/2026/12/31/the-road-ahead-for-uber-stock-looks-more-interesting-than-ever/",
-      "published_at": "2026-12-31T18:04:37Z",
-      "score": 16,
-      "label": "neutral"
-    },
-    {
-      "id": "aa07f4b5b537",
-      "source": "news",
-      "publisher": "Insider Monkey",
-      "title": "Meta Platforms\u2019 (META) New AI Agent Muse Is Reinforcing Investor Confidence in Its AI Strategy",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-ai-agent-180220372.html",
-      "published_at": "2026-12-31T18:02:20Z",
-      "score": 81,
-      "label": "bullish"
-    },
-    {
-      "id": "ea314cb74fd0",
-      "source": "news",
-      "publisher": "Insider Monkey",
-      "title": "Microsoft Corporation (MSFT) Beats Expectations, Powered by Cloud Momentum",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-corporation-msft-beats-expectations-175837091.html",
-      "published_at": "2026-12-31T17:58:37Z",
-      "score": 88,
-      "label": "bullish"
-    },
-    {
-      "id": "4a7dd8244085",
-      "source": "news",
-      "publisher": "Yahoo Finance Video",
-      "title": "Watch Telsa\u2019s Optimus Gen 3 robots face off in a soccer match",
-      "url": "https://finance.yahoo.com/video/watch-telsas-optimus-gen-3-robots-face-off-in-a-soccer-match-175813517.html",
-      "published_at": "2026-12-31T17:58:13Z",
-      "score": 4,
-      "label": "neutral"
-    },
-    {
-      "id": "402ab3bff6ce",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Cathie Wood\u2019s ARK Owns About 1.6 Million Anthropic Shares. Today the Stock Is Falling 7%, Cutting Into Its 34% One-Month Rally",
-      "url": "https://247wallst.com/investing/2026/12/31/cathie-woods-ark-owns-about-1-6-million-anthropic-shares-today-the-stock-is-falling-7-cutting-into-its-34-one-month-rally/",
-      "published_at": "2026-12-31T17:54:08Z",
-      "score": -97,
-      "label": "bearish"
-    },
-    {
-      "id": "1d007ee3d580",
-      "source": "news",
-      "publisher": "Stocktwits",
-      "title": "Ford Cut Its Recalls In 2026 And Still Had More Than Any Other Automaker",
-      "url": "https://stocktwits.com/news-articles/markets/equity/ford-cut-its-recalls-in-2026-and-still-had-more-than-any-other-automaker/cN3bg8QRagj",
-      "published_at": "2026-12-31T17:34:47Z",
-      "score": -80,
-      "label": "bearish"
-    },
-    {
-      "id": "266ded5f0bdf",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "SpaceX Has Been Paying Its Rival Anthropic to Help Run Grok Bot",
-      "url": "https://247wallst.com/investing/2026/12/31/spacex-has-been-paying-its-rival-anthropic-to-help-run-grok-bot/",
-      "published_at": "2026-12-31T16:57:58Z",
-      "score": 9,
-      "label": "neutral"
-    },
-    {
-      "id": "f0868cd5b986",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Musk: \u201cNext Few Years Will Be Big for Giga Berlin.\u201d Tesla\u2019s European Rebound Has to Fill It",
-      "url": "https://www.tikr.com/blog/musk-next-few-years-will-be-big-for-giga-berlin-teslas-european-rebound-has-to-fill-it?ref=yahoofinance&tlnk=yf-261231-h7p5q2fc",
-      "published_at": "2026-12-31T16:42:07Z",
-      "score": 18,
-      "label": "neutral"
-    },
-    {
-      "id": "f0e222e3a16f",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Rivian Is Betting on Technology Tesla Has Long Dismissed. Here's Why.",
-      "url": "https://www.fool.com/investing/2026/12/31/rivian-is-betting-on-technology-tesla-has-long-dismissed-here-s-why/",
-      "published_at": "2026-12-31T16:35:02Z",
-      "score": -2,
-      "label": "neutral"
-    },
-    {
-      "id": "3d38701294e1",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Tesla Could Be Closer to Its Next Big Move Than Investors Realize",
-      "url": "https://247wallst.com/investing/2026/12/31/tesla-could-be-closer-to-its-next-big-move-than-investors-realize/",
-      "published_at": "2026-12-31T16:33:04Z",
-      "score": 21,
-      "label": "bullish"
-    },
-    {
-      "id": "928523f401a7",
-      "source": "news",
-      "publisher": "MT Newswires",
-      "title": "Top Midday Stories: Trump Signs China Vehicle Ban, Imposes 15% Tariff on Copper Imports; Anthropic Targeted by Hackers",
-      "url": "https://finance.yahoo.com/economy/policy/articles/top-midday-stories-trump-signs-162340324.html",
-      "published_at": "2026-12-31T16:23:40Z",
-      "score": -86,
-      "label": "bearish"
-    },
-    {
-      "id": "8d59c3cbd8e1",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Musk Promised a Grok Beta Right After the Holiday. Grok 5 Beat the Year-End Clock, but the Public Still Waits",
-      "url": "https://www.tikr.com/blog/musk-promised-a-grok-beta-right-after-the-holiday-grok-5-beat-the-year-end-clock-but-the-public-still-waits?ref=yahoofinance&tlnk=yf-261231-78vvmjxc",
-      "published_at": "2026-12-31T16:20:56Z",
-      "score": 26,
-      "label": "bullish"
-    },
-    {
-      "id": "856bb9e922dd",
-      "source": "news",
-      "publisher": "Trefis",
-      "title": "Retiring Early? Leaving Too Soon Can Cost $30,000",
-      "url": "https://www.trefis.com/stock/vti/articles/640540/retiring-early-leaving-too-soon-can-cost-30-000/2026-12-31",
-      "published_at": "2026-12-31T16:15:05Z",
-      "score": -79,
-      "label": "bearish"
-    },
-    {
-      "id": "91ad1be5d8cc",
-      "source": "news",
-      "publisher": "Barchart",
-      "title": "TSLA Stock Alert: What Investors Need to Know Amid a Probe That Could Force Tesla to Recall Millions of Vehicles",
-      "url": "https://www.barchart.com/story/news/9495720/tsla-stock-alert-what-investors-need-to-know-amid-a-probe-that-could-force-tesla-to-recall-millions-of-vehicles",
-      "published_at": "2026-12-31T15:56:37Z",
-      "score": -69,
-      "label": "bearish"
-    },
-    {
-      "id": "6a5a25587a57",
-      "source": "news",
-      "publisher": "Yahoo Finance",
-      "title": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta",
-      "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-as-ceo-prioritizes-security-and-musk-releases-grok-5-beta-155117857.html",
-      "published_at": "2026-12-31T15:51:17Z",
-      "score": 0,
-      "label": "neutral"
-    },
-    {
-      "id": "2b3b50754192",
-      "source": "news",
-      "publisher": "GuruFocus.com",
-      "title": "Tesla Stock Has Fallen 16% From Its High. History Offers a Warning for 2027",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-fallen-16-high-154241181.html",
-      "published_at": "2026-12-31T15:42:41Z",
-      "score": -95,
-      "label": "bearish"
-    },
-    {
-      "id": "29aea64f6a53",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Investors Are \u201cWay Too Optimistic About Per Mile Economics\u201d on Tesla\u2019s Robotaxi, Warns Jim Chanos",
-      "url": "https://www.tikr.com/blog/investors-are-way-too-optimistic-about-per-mile-economics-on-teslas-robotaxi-warns-jim-chanos?ref=yahoofinance&tlnk=yf-261231-mm5xmfj5",
-      "published_at": "2026-12-31T15:42:15Z",
-      "score": -31,
-      "label": "bearish"
-    },
-    {
-      "id": "cc739d0d1daf",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Slate Builds a $24,950 Truck as the Cybertruck Winds Down. That\u2019s Bad News for Ford",
-      "url": "https://www.tikr.com/blog/slate-builds-a-24950-truck-as-the-cybertruck-winds-down-thats-bad-news-for-ford?ref=yahoofinance&tlnk=yf-261231-wjc9qq4c",
-      "published_at": "2026-12-31T15:38:53Z",
-      "score": -95,
-      "label": "bearish"
     }
   ]
 }

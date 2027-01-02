@@ -2,19 +2,15 @@
   "schema_version": "1.1",
   "symbol": "AAPL",
   "name": "Apple Inc.",
-  "generated_at": "2027-01-01T02:23:49Z",
+  "generated_at": "2027-01-02T02:24:40Z",
   "is_demo_data": false,
   "quote": {
-    "price": 339.98,
-    "change_pct": -1.0,
-    "as_of": "2026-12-30",
+    "price": 337.33,
+    "change_pct": -0.78,
+    "as_of": "2026-12-31",
     "currency": "USD"
   },
   "prices": [
-    {
-      "date": "2026-07-13",
-      "close": 316.8
-    },
     {
       "date": "2026-07-14",
       "close": 314.35
@@ -490,17 +486,21 @@
     {
       "date": "2026-12-30",
       "close": 339.98
+    },
+    {
+      "date": "2026-12-31",
+      "close": 337.33
     }
   ],
   "forecast": {
     "horizon_days": 5,
     "move": "quiet",
-    "prob_large": 0.3379,
-    "typical_move_pct": 3.5228,
-    "confidence": 0.6621,
-    "made_at": "2027-01-01T02:23:49Z",
-    "as_of_date": "2026-12-30",
-    "target_date": "2027-01-07",
+    "prob_large": 0.2418,
+    "typical_move_pct": 3.458,
+    "confidence": 0.7582,
+    "made_at": "2027-01-02T02:24:40Z",
+    "as_of_date": "2026-12-31",
+    "target_date": "2027-01-08",
     "model_name": "move-xgb",
     "model_version": "22"
   },
@@ -520,7 +520,7 @@
       {
         "source": "news",
         "display_name": "News media",
-        "score": -2,
+        "score": 8,
         "label": "neutral",
         "doc_count": 50,
         "note": "50 articles, last 7 days",
@@ -529,10 +529,10 @@
       }
     ],
     "gap": {
-      "points": 28,
+      "points": 18,
       "most_bullish": "analysts",
       "most_bearish": "news",
-      "summary": "Wall Street analysts lean bullish while News media are neutral."
+      "summary": "The available groups are close together."
     }
   },
   "headlines": [
@@ -542,9 +542,199 @@
       "publisher": "Yahoo Finance",
       "title": "Consensus: 26 buy, 12 hold, 6 sell (Jan 2027)",
       "url": null,
-      "published_at": "2027-01-01T02:23:49Z",
+      "published_at": "2027-01-02T02:24:40Z",
       "score": 26,
       "label": "bullish"
+    },
+    {
+      "id": "90b37cf458cc",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Corning Will \u201cTriple Production\u201d at Harrodsburg and Grow Its Workforce 50%, Says Its CEO",
+      "url": "https://www.tikr.com/blog/corning-will-triple-production-at-harrodsburg-and-grow-its-workforce-50-says-its-ceo?ref=yahoofinance&tlnk=yf-270101-98m939jh",
+      "published_at": "2027-01-02T00:19:24Z",
+      "score": 92,
+      "label": "bullish"
+    },
+    {
+      "id": "85e3f031fcce",
+      "source": "news",
+      "publisher": "Simply Wall St.",
+      "title": "Apple (AAPL) Stock Could Be 31% Overvalued After Memory Cost Warning",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-could-31-210645981.html",
+      "published_at": "2027-01-01T21:06:45Z",
+      "score": -2,
+      "label": "neutral"
+    },
+    {
+      "id": "0617918fc1dd",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
+      "url": "https://www.fool.com/investing/2027/01/01/the-worst-performing-magnificent-seven-stock-of-2026-could-be-the-list-s-best-in-2027/",
+      "published_at": "2027-01-01T19:15:01Z",
+      "score": -88,
+      "label": "bearish"
+    },
+    {
+      "id": "9c80e84f3fef",
+      "source": "news",
+      "publisher": "Kiplinger",
+      "title": "How Much Risk is AI Market Concentration Posing?",
+      "url": "https://www.kiplinger.com/investing/tech-stocks/how-much-risk-is-ai-market-concentration-posing",
+      "published_at": "2027-01-01T18:00:00Z",
+      "score": -11,
+      "label": "neutral"
+    },
+    {
+      "id": "f4f2e95578d3",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "Everyone Is Chasing Flashy AI While Apple Collects a Toll on Two Billion Devices\u2014I\u2019m Still Buying",
+      "url": "https://247wallst.com/investing/2027/01/01/everyone-is-chasing-flashy-ai-while-apple-collects-a-toll-on-two-billion-devices-im-still-buying/",
+      "published_at": "2027-01-01T17:45:43Z",
+      "score": -8,
+      "label": "neutral"
+    },
+    {
+      "id": "f95bdaf2d3b5",
+      "source": "news",
+      "publisher": "Barchart",
+      "title": "Apple Stock Is Treading Water - But This AAPL Play Has Made Serious Money",
+      "url": "https://www.barchart.com/story/news/9506594/apple-stock-is-treading-water-but-this-aapl-play-has-made-serious-money",
+      "published_at": "2027-01-01T17:29:44Z",
+      "score": 16,
+      "label": "neutral"
+    },
+    {
+      "id": "20c4989ad490",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027",
+      "url": "https://247wallst.com/investing/2027/01/01/micron-surged-139-in-2026-as-ai-demand-delivered-record-revenue-and-sold-out-its-high-bandwidth-memory-for-2027/",
+      "published_at": "2027-01-01T16:07:44Z",
+      "score": 93,
+      "label": "bullish"
+    },
+    {
+      "id": "c1edbdcc936a",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+      "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/",
+      "published_at": "2027-01-01T15:12:44Z",
+      "score": 76,
+      "label": "bullish"
+    },
+    {
+      "id": "71d371013e64",
+      "source": "news",
+      "publisher": "24/7 Wall St.",
+      "title": "A Congressman on the Panel Investigating Nvidia Just Sold Nvidia Stock",
+      "url": "https://247wallst.com/investing/2027/01/01/a-congressman-on-the-panel-investigating-nvidia-just-sold-nvidia-stock/",
+      "published_at": "2027-01-01T14:22:47Z",
+      "score": -4,
+      "label": "neutral"
+    },
+    {
+      "id": "798dbcfc7158",
+      "source": "news",
+      "publisher": "Trefis",
+      "title": "$100,000 In Micron Became $811,000. Hold A Third Year?",
+      "url": "https://www.trefis.com/stock/mu/articles/638192/100-000-in-micron-became-811-000-hold-a-third-year/2027-01-01",
+      "published_at": "2027-01-01T13:31:45Z",
+      "score": -1,
+      "label": "neutral"
+    },
+    {
+      "id": "368d3b3b0f68",
+      "source": "news",
+      "publisher": "Trefis",
+      "title": "Stocks Rose Four Years Running. Should You Sell Some?",
+      "url": "https://www.trefis.com/stock/spy/articles/640966/stocks-rose-four-years-running-should-you-sell-some/2027-01-01",
+      "published_at": "2027-01-01T13:25:19Z",
+      "score": 9,
+      "label": "neutral"
+    },
+    {
+      "id": "89f93b4b5a45",
+      "source": "news",
+      "publisher": "Trefis",
+      "title": "Death Cross: Should You Sell Your Stocks?",
+      "url": "https://www.trefis.com/stock/spy/articles/640963/death-cross-should-you-sell-your-stocks/2027-01-01",
+      "published_at": "2027-01-01T13:20:33Z",
+      "score": -14,
+      "label": "neutral"
+    },
+    {
+      "id": "6f4b292a376b",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "Meet the Unstoppable Vanguard ETF With 44.8% of Its Portfolio Parked in Apple, Nvidia, and Microsoft",
+      "url": "https://www.fool.com/investing/2027/01/01/meet-unstoppable-vanguard-etf-44-8-portfolio-parked-apple-nvidia-microsoft/",
+      "published_at": "2027-01-01T12:51:01Z",
+      "score": 71,
+      "label": "bullish"
+    },
+    {
+      "id": "6e3e314a7845",
+      "source": "news",
+      "publisher": "Trefis",
+      "title": "Living On AOM? One Fall Took $200,000 Off $1M",
+      "url": "https://www.trefis.com/stock/aom/articles/640860/living-on-aom-one-fall-took-200-000-off-1-million/2026-12-31",
+      "published_at": "2027-01-01T12:40:31Z",
+      "score": -58,
+      "label": "bearish"
+    },
+    {
+      "id": "d9ebc8b9660c",
+      "source": "news",
+      "publisher": "Simply Wall St.",
+      "title": "Cloud AI Today - NexusTek Gains Recognition in Secure AI Productivity",
+      "url": "https://finance.yahoo.com/technology/ai/articles/cloud-ai-today-nexustek-gains-123749552.html",
+      "published_at": "2027-01-01T12:37:49Z",
+      "score": 93,
+      "label": "bullish"
+    },
+    {
+      "id": "12eb7ea6ff56",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "Apple Reportedly Agreed to Samsung\u2019s 30% Phone DRAM Hike Despite a Record $14.5 Billion Inventory. Micron\u2019s Phone Memory Pricing Holds",
+      "url": "https://www.tikr.com/blog/apple-reportedly-agreed-to-samsungs-30-phone-dram-hike-despite-a-record-14-5-billion-inventory-microns-phone-memory-pricing-holds?ref=yahoofinance&tlnk=yf-270101-rvrxxx7w",
+      "published_at": "2027-01-01T10:51:46Z",
+      "score": 76,
+      "label": "bullish"
+    },
+    {
+      "id": "257aa0df5ad8",
+      "source": "news",
+      "publisher": "TIKR",
+      "title": "\u201c20% of the World\u201d Will Access AI Through an Apple Device, per Dan Ives. That\u2019s Great News for Apple\u2019s Services",
+      "url": "https://www.tikr.com/blog/20-of-the-world-will-access-ai-through-an-apple-device-per-dan-ives-thats-great-news-for-apples-services?ref=yahoofinance&tlnk=yf-270101-288pp85m",
+      "published_at": "2027-01-01T10:05:10Z",
+      "score": 68,
+      "label": "bullish"
+    },
+    {
+      "id": "a5e9049a8849",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock.",
+      "url": "https://www.fool.com/investing/2027/01/01/i-m-picking-the-best-stock-in-every-sector-for-2027-here-s-my-top-technology-stock/",
+      "published_at": "2027-01-01T08:35:01Z",
+      "score": 9,
+      "label": "neutral"
+    },
+    {
+      "id": "6456d3b397ce",
+      "source": "news",
+      "publisher": "Motley Fool",
+      "title": "My Top 5 Stocks to Buy for 2027 Include Only 1 Tech Stock",
+      "url": "https://www.fool.com/investing/2027/01/01/my-top-5-stocks-to-buy-for-2027-include-only-1-tech-stock/",
+      "published_at": "2027-01-01T06:42:02Z",
+      "score": -1,
+      "label": "neutral"
     },
     {
       "id": "66c28ee642c9",
@@ -645,196 +835,6 @@
       "published_at": "2026-12-31T16:30:04Z",
       "score": -47,
       "label": "bearish"
-    },
-    {
-      "id": "2f077b2c6286",
-      "source": "news",
-      "publisher": "Yahoo Finance",
-      "title": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.",
-      "url": "https://finance.yahoo.com/markets/article/ai-was-supposed-to-kill-cybersecurity-stocks-now-theyre-2026s-top-ai-trade-155536391.html",
-      "published_at": "2026-12-31T15:55:36Z",
-      "score": -17,
-      "label": "neutral"
-    },
-    {
-      "id": "2fe5bc513c09",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Inflation-Protected Treasuries Now Yield More Than IBM and Qualcomm Before Inflation Is Even Factored In",
-      "url": "https://247wallst.com/investing/2026/12/31/inflation-protected-treasuries-now-yield-more-than-ibm-and-qualcomm-before-inflation-is-even-factored-in/",
-      "published_at": "2026-12-31T15:47:35Z",
-      "score": 48,
-      "label": "bullish"
-    },
-    {
-      "id": "daae1e64e313",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "This Technology Stock Could Have More Upside Than Wall Street Currently Expects",
-      "url": "https://247wallst.com/investing/2026/12/31/this-technology-stock-could-have-more-upside-than-wall-street-currently-expects/",
-      "published_at": "2026-12-31T15:33:27Z",
-      "score": 32,
-      "label": "bullish"
-    },
-    {
-      "id": "e3d29b2c2412",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Qualcomm vs. Western Digital: Which Technology Stock Is a Better Buy for 2027?",
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/31/qualcomm-vs-western-digital-which-technology-stock-is-a-better-buy-for-2027/",
-      "published_at": "2026-12-31T15:33:01Z",
-      "score": 7,
-      "label": "neutral"
-    },
-    {
-      "id": "39d18663700b",
-      "source": "news",
-      "publisher": "NY Post",
-      "title": "Verizon hiking prices on 11 cellphone plans starting next week \u2014 some families could pay $240 more a year",
-      "url": "https://nypost.com/2026/12/31/business/verizon-hiking-prices-on-11-cellphone-plans-starting-next-week-some-families-could-pay-240-more-a-year/",
-      "published_at": "2026-12-31T15:00:47Z",
-      "score": -78,
-      "label": "bearish"
-    },
-    {
-      "id": "83758bf60dc4",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "NVIDIA Is Down 27% in 2026 as the Megaspeed Chip Probe Hangs Over the Stock. What Will It Take to Get NVDA Stock Back to $175?",
-      "url": "https://247wallst.com/investing/2026/12/31/nvidia-is-down-27-in-2026-as-the-megaspeed-chip-probe-hangs-over-the-stock-what-will-it-take-to-get-nvda-stock-back-to-175/",
-      "published_at": "2026-12-31T14:55:56Z",
-      "score": -94,
-      "label": "bearish"
-    },
-    {
-      "id": "5e3db3029752",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "George Soros and 6 Other Big Funds Bought IREN Last Quarter. Stanley Druckenmiller and 9 Others Sold. Who\u2019s Right?",
-      "url": "https://www.tikr.com/blog/george-soros-and-6-other-big-funds-bought-iren-last-quarter-stanley-druckenmiller-and-9-others-sold-whos-right?ref=yahoofinance&tlnk=yf-261231-4rj628c7",
-      "published_at": "2026-12-31T14:51:06Z",
-      "score": 3,
-      "label": "neutral"
-    },
-    {
-      "id": "a937acebb9fd",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Jim Cramer Says Apple\u2019s 2016 Selloff Shows the Danger of Confusing a Falling Stock With a Failing Business",
-      "url": "https://247wallst.com/investing/2026/12/31/jim-cramer-says-apples-2016-selloff-shows-the-danger-of-confusing-a-falling-stock-with-a-failing-business/",
-      "published_at": "2026-12-31T14:47:31Z",
-      "score": -92,
-      "label": "bearish"
-    },
-    {
-      "id": "4409fd8cc950",
-      "source": "news",
-      "publisher": "Yahoo Finance",
-      "title": "What Apple needs to do \u2014 and not just say \u2014 about AI\u00a0in 2027",
-      "url": "https://finance.yahoo.com/technology/article/what-apple-needs-to-do--and-not-just-say--about-ai-in-2027-140000496.html",
-      "published_at": "2026-12-31T14:00:00Z",
-      "score": 3,
-      "label": "neutral"
-    },
-    {
-      "id": "58e30d3b391b",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "These 2 ETFs Offer Very Different Ways to Play Apple in 2027",
-      "url": "https://247wallst.com/investing/etf/2026/12/31/these-2-etfs-offer-very-different-ways-to-play-apple-in-2027/",
-      "published_at": "2026-12-31T13:53:22Z",
-      "score": 3,
-      "label": "neutral"
-    },
-    {
-      "id": "b25f26738f66",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "Dan Ives Sees Up to 51% Upside in Microsoft From Here",
-      "url": "https://247wallst.com/investing/2026/12/31/dan-ives-sees-up-to-51-upside-in-microsoft-from-here/",
-      "published_at": "2026-12-31T13:52:27Z",
-      "score": 90,
-      "label": "bullish"
-    },
-    {
-      "id": "8ca0c1c0de26",
-      "source": "news",
-      "publisher": "24/7 Wall St.",
-      "title": "JEPI Paid About $162,700 on $500,000 Over Four Years. SPYI Paid About $264,100, and Its Shares Grew More Too",
-      "url": "https://247wallst.com/personal-finance/2026/12/31/jepi-paid-about-162700-on-500000-over-four-years-spyi-paid-about-264100-and-its-shares-grew-more-too/",
-      "published_at": "2026-12-31T13:38:54Z",
-      "score": 17,
-      "label": "neutral"
-    },
-    {
-      "id": "42be3e8b86b5",
-      "source": "news",
-      "publisher": "GuruFocus.com",
-      "title": "Apple Reportedly Agrees to Pay Samsung 30% More for Memory Chips",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-reportedly-agrees-pay-samsung-133045886.html",
-      "published_at": "2026-12-31T13:30:45Z",
-      "score": 84,
-      "label": "bullish"
-    },
-    {
-      "id": "6467c059f7d5",
-      "source": "news",
-      "publisher": "Motley Fool",
-      "title": "Amazon, Alphabet, or Microsoft: Which Is the Best Pick for 2027?",
-      "url": "https://www.fool.com/investing/2026/12/31/amazon-alphabet-or-microsoft-which-is-the-best-pick-for-2027/",
-      "published_at": "2026-12-31T12:45:01Z",
-      "score": 2,
-      "label": "neutral"
-    },
-    {
-      "id": "22a153bcdf0e",
-      "source": "news",
-      "publisher": "Trefis",
-      "title": "Which Magnificent Seven Stock Should You Own In 2027?",
-      "url": "https://www.trefis.com/stock/nvda/articles/638633/which-magnificent-seven-stock-should-you-own-in-2027/2026-12-31",
-      "published_at": "2026-12-31T12:10:47Z",
-      "score": 0,
-      "label": "neutral"
-    },
-    {
-      "id": "cbde41fc02b2",
-      "source": "news",
-      "publisher": "TIKR",
-      "title": "Warning for Micron: Apple\u2019s Inventory Just Hit a Record $14.5 Billion. Memory Buyers May Have Bought Ahead",
-      "url": "https://www.tikr.com/blog/warning-for-micron-apples-inventory-just-hit-a-record-14-5-billion-memory-buyers-may-have-bought-ahead?ref=yahoofinance&tlnk=yf-261231-rfpxq6mc",
-      "published_at": "2026-12-31T12:06:52Z",
-      "score": 46,
-      "label": "bullish"
-    },
-    {
-      "id": "0a8bbadc802c",
-      "source": "news",
-      "publisher": "Trefis",
-      "title": "Should You Buy Qualcomm Stock For Its Cash Yield?",
-      "url": "https://www.trefis.com/stock/qcom/articles/640647/should-you-buy-qualcomm-stock-for-its-cash-yield/2026-12-31",
-      "published_at": "2026-12-31T12:00:15Z",
-      "score": 3,
-      "label": "neutral"
-    },
-    {
-      "id": "a7abed67e20e",
-      "source": "news",
-      "publisher": "Trefis",
-      "title": "Google Stock At $282: What If Search Keeps Slowing?",
-      "url": "https://www.trefis.com/stock/googl/articles/640359/google-stock-at-286-what-if-search-keeps-slowing/2026-12-31",
-      "published_at": "2026-12-31T11:40:14Z",
-      "score": -60,
-      "label": "bearish"
-    },
-    {
-      "id": "e3d01e243107",
-      "source": "news",
-      "publisher": "Trefis",
-      "title": "At 57 With $800,000 In An Old 401(k)? Leave $150,000 There Before Moving The Rest To VOO",
-      "url": "https://www.trefis.com/stock/voo/articles/640040/at-57-with-800-000-in-an-old-401-k-leave-150-000-there-before-moving-the-rest-to-voo/2026-12-30",
-      "published_at": "2026-12-31T11:30:42Z",
-      "score": -4,
-      "label": "neutral"
     }
   ]
 }
